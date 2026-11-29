@@ -86,6 +86,18 @@ test('female and male ingredient selectors follow their own catalogs and retain 
   assert.equal(male.saved(settingsKey).ingredient,'レチノール');
 });
 
+test('old isoprene and chemical names migrate to the same choice without sharing settings between variants',async()=>{
+  const maleKey='skincare-lab-men-settings-jan';
+  const female=await openApp('female-isopentyldiol-alias',{[settingsKey]:{ingredient:'3-メチル-1,3-ブタンジオール'}});
+  assert.equal(female.saved(settingsKey).ingredient,'イソペンチルジオール');
+  assert.match(female.app.markup,/<option value="イソペンチルジオール" selected>/);
+  const male=await openApp('male-isoprene-alias',{[maleKey]:{ingredient:'イソプレングリコール'},[settingsKey]:{ingredient:'3-メチル-1,3-ブタンジオール'}},true);
+  assert.equal(male.saved(maleKey).ingredient,'イソペンチルジオール');
+  assert.equal(male.saved(settingsKey).ingredient,'3-メチル-1,3-ブタンジオール');
+  assert.match(male.app.markup,/<option value="イソペンチルジオール" selected>/);
+  assert(male.app.markup.includes('ingredients.html#'+ingredientGuideId('イソプレングリコール')));
+});
+
 test('saved ingredient spellings migrate to a family while product chips retain manufacturer names',async()=>{
   const moisturizer=catalog.find(p=>p.category==='moisturizer'&&p.ingredients.includes('ヒアルロン酸Na-2'));
   assert(moisturizer);

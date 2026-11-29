@@ -283,6 +283,34 @@ Object.assign(specific,{
   },
 });
 
+// v0.9.40: 化学名の別表記と、原料液・高分子の名称対応を追加。
+Object.assign(specific,{
+  'イソペンチルジオール':{
+    use:'保湿・溶剤',
+    summary:'水になじむ多価アルコールで、うるおいを保つ保湿基剤や、ほかの成分を溶かす溶剤として使われます。',
+    note:'イソプレングリコール、3-メチル-1,3-ブタンジオールは同じ成分の別名です。原料メーカーと試薬メーカーのCAS番号2568-33-4を照合しています。ペンチレングリコールやプロピレングリコールなど、別の構造のジオールは含めません。',
+    refs:[{label:'クラレ・イソプレングリコール（表示名称・CAS）',url:'https://isoprene.kuraray.com/ja/products/ipg/'},{label:'東京化成工業・3-メチル-1,3-ブタンジオール（CAS）',url:'https://www.tcichemicals.com/JP/ja/p/M0818'}],
+  },
+  'ポリクオタニウム-39':{
+    use:'洗浄製品などの感触の調整',
+    summary:'カチオン性の高分子で、洗浄製品などの感触を整えるために使われます。',
+    note:'原料名アクリルアミド・アクリル酸・塩化ジメチルジアリルアンモニウム共重合体液は、ポリクオタニウム-39を含む原料液に対応するため選択用にまとめています。原料液の水や濃度まで同じという意味ではありません。ポリクオタニウム-7・51など番号の異なる高分子は別項目です。',
+    refs:[{label:'東邦化学工業・MEポリマー T-343PF（原料液と主成分の対応）',url:'https://www.toho-chem.co.jp/products/industry/6/detail/104'}],
+  },
+  'ポリエチレングリコール・デシルテトラデセス-20・ヘキサメチレンジイソシアネート共重合体':{
+    use:'増粘・乳化や分散の安定化',
+    summary:'製品の粘度やゲルの質感を整え、油分や粉体を安定に保つためなどに使われる高分子です。',
+    note:'化粧品名の(PEG-240/デシルテトラデセス-20/HDI)コポリマーとの名称対応が確認できる原料です。略称を展開した名称で表示しています。鎖長・結合相手が違う別の高分子や、ポリエチレングリコールそのものをまとめるものではありません。原料液の水・BGや有効分濃度も推定しません。',
+    refs:[{label:'富士フイルム・特許 JP2022086863A（化粧品名と部外品名の対応）',url:'https://patents.google.com/patent/JP2022086863A/en'},{label:'ADEKA・化粧品原料カタログ（GT-700・GT-730）',url:'https://www.adeka.co.jp/chemical/catalog/pdf/1904_Cosmetic_Materials_JPN.pdf'}],
+  },
+  '(メタクリル酸グリセリルアミドエチル/メタクリル酸ステアリル)コポリマー':{
+    use:'保湿・皮膜や感触の調整',
+    summary:'肌のうるおいや製品の感触を保つために使われる高分子です。',
+    note:'グリセリル-N-(2-メタクリロイルオキシエチル)カルバメート・メタクリル酸ステアリル共重合体との名称対応を原料メーカーの表で照合しています。原料液のグリセリン・BGは別成分です。セラミドを参考に設計された高分子でも、セラミドそのものとは区別し、薬用のシワ改善効能を示すものとは扱いません。',
+    refs:[{label:'日油・化粧品総合カタログ（CERACUTEの化粧品名・部外品名対応）',url:'https://www.nof.co.jp/contents/cosmeticlounge/pdf/20230701.pdf'}],
+  },
+});
+
 // 旧表示名に付いていた解説・一次資料を新見出しにも引き継ぐ。
 for(const [oldName,newName] of INGREDIENT_DISPLAY_NAMES){if(specific[oldName])specific[newName]={...specific[oldName],...specific[newName],refs:[...(specific[oldName].refs||[]),...(specific[newName]?.refs||[])]};}
 Object.assign(specific,{
