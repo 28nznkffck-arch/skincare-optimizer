@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import {guides} from '../data/ingredient-guide.mjs';
 import {dictionaryEntries,dictionaryForCatalog,dictionaryKanaRow} from '../data/ingredient-dictionary.mjs';
@@ -181,5 +182,22 @@ test('all newly confirmed polysorbate, PVP and conchiolin names lead to existing
   ]){
     assert.equal(ingredientGuideId(oldLabel),ingredientGuideId(head),oldLabel);
     assert(html.includes('id="'+ingredientGuideId(head)+'"'));
+  }
+});
+
+
+test('a saved blend bookmark opens its first constituent even when another constituent appears earlier',()=>{
+  const cases=[
+    ['グリコシルトレハロース・水添デンプン分解物混合溶液','グリコシルトレハロース','加水分解水添デンプン'],
+    ['アラキルグルコシド・アラキルアルコール・ベヘニルアルコール','アラキジルグルコシド','ベヘニルアルコール'],
+  ];
+  for(const [blend,first,other] of cases){
+    const oldId='ingredient-'+createHash('sha256').update(blend).digest('hex').slice(0,12);
+    for(const labels of [[other,blend],[blend,other]]){
+      const entries=dictionaryForCatalog(labels.map(label=>({ingredients:[label]})));
+      const owner=entries.find(entry=>entry.legacyIds.includes(oldId));
+      assert.equal(owner?.name,first);
+      assert.equal(ingredientGuideId(blend),owner.id);
+    }
   }
 });

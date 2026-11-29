@@ -71,6 +71,7 @@ export const INGREDIENT_ALIASES=[
     'ヒドロキシエチルセルロースヒドロキシプロピルステアリルエーテルヒドロキシプロピルスルホン酸ナトリウム',
   ]],
   ['ポリメチルシルセスキオキサン',['メチルシロキサン網状重合体']],
+  ['ジメトキシジ-p-クレゾール',['デヒドロジクレオソール']],
 ];
 const aliases=new Map(INGREDIENT_ALIASES.flatMap(([name,values])=>[name,...values].map(value=>[normalizeName(value),name])));
 export function canonicalIngredient(value){
@@ -224,10 +225,17 @@ const families=new Map(INGREDIENT_FAMILIES.flatMap(([name,members])=>members.map
 export const INGREDIENT_COMPOSITES=[
   ['アクリル酸ナトリウム・アクリロイルジメチルタウリン酸ナトリウム共重合体/イソヘキサデカン/ポリソルベート80',
     ['アクリル酸ナトリウム・アクリロイルジメチルタウリン酸ナトリウム共重合体','イソヘキサデカン','ポリソルベート80']],
+  ['グリコシルトレハロース・水添デンプン分解物混合溶液',
+    ['グリコシルトレハロース','加水分解水添デンプン']],
+  ['アラキルグルコシド・アラキルアルコール・ベヘニルアルコール',
+    ['アラキジルグルコシド','アラキジルアルコール','ベヘニルアルコール']],
 ];
 const ingredientComposites=new Map(INGREDIENT_COMPOSITES.map(([name,parts])=>[normalizeName(name),parts]));
 // 選択・解説用の読みやすい名前。化学的な同義語とは別管理し、旧選択値も受け付ける。
 export const INGREDIENT_DISPLAY_NAMES=[
+  ["長鎖分岐脂肪酸コレステリル","分岐脂肪酸(C12-31)コレステリル"],
+  ["長鎖分岐脂肪酸(12~31)コレステリル","分岐脂肪酸(C12-31)コレステリル"],
+  ["長鎖分岐脂肪酸(12〜31)コレステリル","分岐脂肪酸(C12-31)コレステリル"],
   ["ヒスチジンHCl","ヒスチジン"],
   ["ヒスチジンHCI","ヒスチジン"],
   ["L-ヒスチジン塩酸塩","ヒスチジン"],

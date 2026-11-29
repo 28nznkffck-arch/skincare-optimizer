@@ -98,6 +98,21 @@ test('old isoprene and chemical names migrate to the same choice without sharing
   assert(male.app.markup.includes('ingredients.html#'+ingredientGuideId('イソプレングリコール')));
 });
 
+test('saved blend selections open on their first constituent in each edition',async()=>{
+  for(const [male,oldName,display] of [
+    [false,'グリコシルトレハロース・水添デンプン分解物混合溶液','グリコシルトレハロース'],
+    [true,'アラキルグルコシド・アラキルアルコール・ベヘニルアルコール','アラキジルグルコシド'],
+  ]){
+    const key=male?'skincare-lab-men-settings-jan':settingsKey;
+    const {app,saved}=await openApp('saved-blend-'+male,{[key]:{ingredient:oldName,ingredientMode:'required'}},male);
+    assert.equal(saved(key).ingredient,display);
+    assert.equal(saved(key).ingredientMode,'required');
+    assert(app.markup.includes('<option value="'+display+'" selected>'));
+    assert(!app.markup.includes('<option value="'+oldName+'">'));
+    assert(app.markup.includes('ingredients.html#'+ingredientGuideId(display)));
+  }
+});
+
 test('saved ingredient spellings migrate to a family while product chips retain manufacturer names',async()=>{
   const moisturizer=catalog.find(p=>p.category==='moisturizer'&&p.ingredients.includes('ヒアルロン酸Na-2'));
   assert(moisturizer);

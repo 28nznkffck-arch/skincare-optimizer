@@ -172,7 +172,7 @@ test('registered products with the specified mixed polymer raw label remain sear
   for(const folder of ['../catalog/','../catalog-men/']){
     const {products}=await loadCatalog(url=>readFile(url,'utf8'),folder);
     for(const product of products){
-      const premix=product.ingredients.find(name=>ingredientSelections(name).length===3);
+      const premix=product.ingredients.find(name=>name.normalize('NFKC')===INGREDIENT_COMPOSITES[0][0]);
       if(!premix)continue;
       seen++;
       for(const part of INGREDIENT_COMPOSITES[0][1]){
@@ -406,6 +406,55 @@ test('chain length, botanical species, cellulose substituents and ambiguous sili
     for(const other of others){
       assert(!matchesIngredientSelection(label,other),other);
       assert(!matchesIngredientSelection(other,label),label);
+    }
+  }
+});
+
+
+test('new label correspondences return the exact union of their catalog products',async()=>{
+  const groups=[
+    ['分岐脂肪酸(C12-31)コレステリル','長鎖分岐脂肪酸コレステリル'],
+    ['ジメトキシジ-p-クレゾール','デヒドロジクレオソール'],
+  ];
+  for(const folder of ['../catalog/','../catalog-men/']){
+    const {products}=await loadCatalog(url=>readFile(url,'utf8'),folder);
+    const choices=ingredientChoices(products);
+    for(const labels of groups){
+      const [display,old]=labels;
+      const expected=products.filter(p=>p.ingredients.some(raw=>labels.includes(raw.normalize('NFKC'))));
+      assert.equal(choices.includes(display),expected.some(p=>!p.archived));
+      assert(!choices.includes(old));
+      for(const selected of labels){
+        assert.equal(ingredientSelection(selected),display);
+        const actual=products.filter(p=>meetsIngredientRequirement([p],{ingredient:selected,ingredientMode:'required'}));
+        assert.deepEqual(actual.map(p=>p.jan),expected.map(p=>p.jan));
+      }
+    }
+  }
+  assert(!matchesIngredientSelection('イソステアリン酸コレステリル',groups[0][0]));
+  assert(!matchesIngredientSelection('コレステロール',groups[0][0]));
+  assert(!matchesIngredientSelection('p-クレゾール',groups[1][0]));
+});
+
+test('sugar and emulsifier blends match their individual constituents without making them synonyms',async()=>{
+  const blends=[
+    ['グリコシルトレハロース・水添デンプン分解物混合溶液',['グリコシルトレハロース','加水分解水添デンプン']],
+    ['アラキルグルコシド・アラキルアルコール・ベヘニルアルコール',['アラキジルグルコシド','アラキジルアルコール','ベヘニルアルコール']],
+  ];
+  const catalogs=await Promise.all(['../catalog/','../catalog-men/'].map(folder=>loadCatalog(url=>readFile(url,'utf8'),folder)));
+  for(const [blend,parts] of blends){
+    assert.deepEqual(ingredientSelections(blend),parts);
+    assert.equal(canonicalIngredient(blend),blend);
+    for(const part of parts)for(const other of parts)
+      assert.equal(matchesIngredientSelection(part,other),part===other);
+    assert(!matchesIngredientSelection(blend,'トレハロース'));
+    for(const {products} of catalogs){
+      assert(!ingredientChoices(products).includes(blend));
+      for(const part of parts){
+        const expected=products.filter(p=>p.ingredients.includes(blend)||p.ingredients.includes(part)).map(p=>p.jan);
+        const actual=products.filter(p=>meetsIngredientRequirement([p],{ingredient:part,ingredientMode:'required'}));
+        assert.deepEqual(actual.map(p=>p.jan),expected,part);
+      }
     }
   }
 });

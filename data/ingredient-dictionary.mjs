@@ -349,6 +349,41 @@ Object.assign(specific,{
   },
 });
 
+const tornare={label:'ナガセグループ・トルナーレの構成成分と表示名',url:'https://www.nagase.com/jp/ja/products/tornare'};
+const montanov={label:'不二化成・MONTANOV 202の構成成分と部外品名',url:'https://fuji-kasei-database.com/materials/1125/'};
+Object.assign(specific,{
+  '分岐脂肪酸(C12-31)コレステリル':{
+    use:'エモリエント',summary:'炭素数12～31の分岐脂肪酸とコレステロールからなるエステルで、肌をしっとりさせる油性成分です。',
+    note:'「長鎖分岐脂肪酸コレステリル」はこの部外品原料の別名です。イソステアリン酸コレステリルなど、個々の脂肪酸のエステルは別の項目で選べます。',
+    refs:[{label:'厚生労働省・医薬部外品原料規格2021（長鎖分岐脂肪酸コレステリル）',url:'https://www.mhlw.go.jp/content/000839905.pdf'},
+      {label:'日本精化・Ecolano CLE-NHの化粧品表示名称と部外品名称',url:'https://nipponseika-cosme.com/products/ecolano-cle-nh'}],
+  },
+  'ジメトキシジ-p-クレゾール':{
+    use:'酸化防止',summary:'酸化防止の目的で使われるビフェニル化合物です。',
+    note:'デヒドロジクレオソールは同じ化合物の別名です。CAS登録番号は13990-86-8です。',
+    refs:[{label:'大韓化粧品協会・成分辞典（INCI名・CAS・配合目的）',url:'https://kcia.or.kr/cid/search/ingd_view.php?no=14114'},
+      {label:'Kolevaほか（2018）・デヒドロジクレオソールの構造と合成',url:'https://bcc.bas.bg/BCC_Volumes/Volume_50_Special_C_2018/pdf/BCC-50-C-2018-238-246-Kolevai-41.pdf'},
+      {label:'Indagoo Research Chemicals・化学名とCAS登録番号',url:'https://static.cymitquimica.com/products/IN/pdf/sds-DA001BS9.pdf'}],
+  },
+  'グリコシルトレハロース':{
+    use:'保湿',summary:'トレハロースにブドウ糖が結合した糖質で、保湿原料に使われます。',
+    note:'部外品の「グリコシルトレハロース・水添デンプン分解物混合溶液」には、加水分解水添デンプンも含まれます。',refs:[tornare],
+  },
+  '加水分解水添デンプン':{
+    note:'グリコシルトレハロースと一緒に混合原料として配合されることもあります。',refs:[tornare],
+  },
+  'アラキジルグルコシド':{
+    use:'乳化',summary:'油と水を混ぜ合わせるための乳化剤に使われます。',
+    note:'部外品の「アラキルグルコシド・アラキルアルコール・ベヘニルアルコール」には、アラキジルグルコシドと2種類の高級アルコールが含まれます。',refs:[montanov],
+  },
+  'アラキジルアルコール':{
+    use:'乳化基剤の構成成分',summary:'高級アルコールの一種です。アラキジルグルコシドやベヘニルアルコールとともに乳化基剤に用いられます。',refs:[montanov],
+  },
+  'ベヘニルアルコール':{
+    use:'乳化基剤の構成成分',summary:'高級アルコールの一種です。クリームや乳液で使われる乳化基剤にも含まれます。',refs:[montanov],
+  },
+});
+
 // 旧表示名に付いていた解説・一次資料を新見出しにも引き継ぐ。
 for(const [oldName,newName] of INGREDIENT_DISPLAY_NAMES){if(specific[oldName])specific[newName]={...specific[oldName],...specific[newName],refs:[...(specific[oldName].refs||[]),...(specific[newName]?.refs||[])]};}
 Object.assign(specific,{
@@ -427,13 +462,18 @@ export function dictionaryForCatalog(catalog){
   const entries=new Map(dictionaryEntries.map(entry=>[entry.name,{...entry,members:[...entry.members],legacyIds:[...entry.legacyIds]}]));
   const occupiedIds=new Set([...entries.values()].flatMap(e=>[e.id,...e.legacyIds]));
   const groups=new Map();
-  for(const product of catalog)for(const value of product.ingredients||[])for(const name of ingredientSelections(value)){
-    if(!name||!/[A-Za-zぁ-んァ-ヶ一-龯]/u.test(name))continue;
-    if(!groups.has(name))groups.set(name,{members:new Set(),rawNames:new Set(),urls:new Set()});
-    // 複合原料は構成成分それぞれへ登録するが、原料全体を化学的同義語とは扱わない。
-    groups.get(name).members.add(ingredientSelections(value).length===1?canonicalIngredient(value):name);
-    groups.get(name).rawNames.add(value.normalize('NFKC').trim());
-    const url=product.ingredientSourceUrl||product.sourceUrl;if(url)groups.get(name).urls.add(url);
+  for(const product of catalog)for(const value of product.ingredients||[]){
+    const names=ingredientSelections(value);
+    for(const name of names){
+      if(!name||!/[A-Za-zぁ-んァ-ヶ一-龯]/u.test(name))continue;
+      if(!groups.has(name))groups.set(name,{members:new Set(),rawNames:new Set(),urls:new Set()});
+      const group=groups.get(name);
+      group.members.add(names.length===1?canonicalIngredient(value):name);
+      // 旧URLは保存設定と同じ先頭成分へ。商品の登録順に左右されないようにする。
+      if(name===names[0])group.rawNames.add(value.normalize('NFKC').trim());
+      const url=product.ingredientSourceUrl||product.sourceUrl;
+      if(url)group.urls.add(url);
+    }
   }
 
   // 選択カテゴリ名を変更した場合、旧カテゴリ名のハッシュリンクも維持する。
