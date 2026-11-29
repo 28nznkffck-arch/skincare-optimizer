@@ -382,3 +382,29 @@ v0.9.37：表示名称・同系列原料を28群・37対応追加整理。女性
 - [厚生労働省 医薬部外品の添加物リスト](https://www.mhlw.go.jp/web/t_doc?dataId=00tb3720&dataType=1&pageNo=1)
 - [成分名対応](https://www.ishampoo.jp/kaiseki/ingredients/1962)
 - [油性化粧料 特許 JP5927328B2](https://patents.google.com/patent/JP5927328B2/ja)
+
+
+## v0.9.38 同義表示と原料規格の区別
+
+v0.9.38：確認済みの別名・同一規格表記を14群追加整理。女性928・男性395・共通索引1005項目。異なる原料の誤統合防止テスト23組追加。メーカー全成分原文・採点・価格を維持。
+
+同じ規格の括弧・ハイフン表記だけを統合する。海藻エキスの番号違い、明示された海藻種、カモミラETと通常のカミツレエキス、プロパンジオールの異性体、異なる脂肪酸由来の界面活性剤は区別する。ポリソルベート20とラウリン酸PEG-80ソルビタン等の付加モル数が大きく異なるものも今回は統合しない。ノバラはカニナバラ、エイジツはノイバラとして選択名を分ける。粘度違いの流動パラフィンは選択用の系列であり同一組成とは限らない。曖昧な原料名は対応が確認できるまで保留。
+
+| 選択名 | 旧表示名 | 参照 |
+| --- | --- | --- |
+| 海藻エキス(1) | 海藻エキス-1 | [一丸ファルコス ヒバマタ](https://www.ichimaru.co.jp/dev/cosmetics/96) |
+| 海藻エキス(4) | 海藻エキス-4 | [一丸ファルコス アルジェレックス](https://www.ichimaru.co.jp/cosmetics/75) |
+| 海藻エキス(5) | 海藻エキス-5 | [厚生労働省 医薬部外品添加物リスト](https://www.mhlw.go.jp/web/t_doc?dataId=00tc7231&dataType=1&pageNo=1) |
+| ナツメ果実エキス | タイソウエキス | [丸善製薬 化粧品原料一覧（タイソウ）](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/) |
+| セイヨウオトギリソウ花/葉/茎エキス | オトギリソウエキス | [丸善製薬 化粧品原料一覧（オトギリソウ）](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/) |
+| クズ根エキス | カッコンエキス | [テクノーブル 濃縮葛根イソフラボン](https://technoble.co.jp/catalog/products/detail/138) |
+| ジオウエキス | アカヤジオウ根エキス | [一丸ファルコス ジオウ](https://www.ichimaru.co.jp/cosmetics/103) |
+| アセチルグルコサミン | 酢酸キトサミン | [カネボウ DEW ブライトニングエマルジョン](https://www.kanebo-cosmetics.jp/dew/products/brightening/emulsion/) |
+| ペンチレングリコール | 1,2-ペンタンジオール | [高級アルコール工業 ジオールPD](https://www.kak.co.jp/product/petroleum-based_polyol/item_80) |
+| プロパンジオール | 1,3-プロパンジオール | 化粧品表示名称の定義（1,3-プロパンジオール） |
+| トロメタミン | アミノヒドロキシメチルプロパンジオール | [化粧品成分表示名対応](https://cosme-hub.com/ingredients/3080) |
+| トリシロキサン | オクタメチルトリシロキサン | [厚生労働省 医薬部外品添加物リスト](https://www.mhlw.go.jp/web/t_doc?dataId=00tc7231&dataType=1&pageNo=1) |
+| カニナバラ果実エキス | ノバラエキス | [一丸ファルコス エコファーム ノバラB](https://www.ichimaru.co.jp/cosmetics/365) |
+| ミネラルオイル | 軽質流動パラフィン | [日本化粧品技術者会 流動パラフィン](https://www.sccj-ifscc.com/library/glossary_detail/1879) |
+
+カモミラETの区別：[花王 機能性素材の開発](https://www.kao.com/jp/innovation/research-development/fundamental/biological-science/functional-material/)。
