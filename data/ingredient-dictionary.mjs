@@ -243,6 +243,46 @@ const rice={
 };
 for(const [name,[use,summary]] of Object.entries(rice))specific[name]={use,summary};
 
+// v0.9.39: 同一原料の名称対応と、近い名前でも分ける成分を明記する。
+Object.assign(specific,{
+  'ココイルメチルタウリンタウリンナトリウム':{
+    use:'洗浄',
+    summary:'ココイルメチルタウリンを主骨格とし、タウリンナトリウムを対イオンに持つ洗浄成分です。',
+    note:'タウリンが2回現れるのは誤記ではありません。ココイルメチルタウリンナトリウムとは原料の組成・表示名称が異なるため、選択項目を分けています。配合製品で同じ刺激性や使用感になるとは限りません。',
+    refs:[{label:'日油・ダイヤポン K-SG（対イオンと表示名称の説明）',url:'https://www.nof.co.jp/contents/cosmeticlounge/newsletter/letrter_20200617.html'},{label:'NOF America・DIAPON K-SG（INCI）',url:'https://nofamerica.com/products/diapon-k-sg'}],
+  },
+  'イソステアリルグリセリル':{
+    use:'乳化・処方の安定化',
+    summary:'グリセリンとイソステアリルアルコールからなるエーテルで、水と油をなじませる乳化剤として使われます。',
+    note:'医薬部外品名のイソステアリルグリセリルエーテルと表示を統一しています。イソステアリン酸グリセリルというエステルや、ペンタエリスリトールを含む別のエーテルは含めません。',
+    refs:[{label:'花王・ペネトール GE-IS（成分名と表示名の対応）',url:'https://chemical.kao.com/ja/products/Z0000250_ja/'}],
+  },
+  'ヒドロキシステアリン酸水添ヒマシ油':{
+    use:'油分を補う・感触や粘度の調整',
+    summary:'水添ヒマシ油の脂肪酸エステルで、製品の感触や粘度、乳化の安定性を整えるために使われます。',
+    note:'部外品名のモノヒドロキシステアリン酸硬化ヒマシ油に対応します。水添ヒマシ油そのもの、ステアリン酸水添ヒマシ油、イソステアリン酸水添ヒマシ油は別項目です。',
+    refs:[{label:'ナショナル美松・キャストライド MH（化粧品名・部外品名・INCIの対応）',url:'https://nationalmimatsu.co.jp/product-details-ester1.html'}],
+  },
+  'コハク酸ジグリコールグアニジン':{
+    use:'保湿',
+    summary:'肌のうるおいを保つために配合される成分です。',
+    note:'製品メーカーが示すコハク酸2-(2-ヒドロキシエトキシ)エチルグアニジンとの名称対応を反映しています。コハク酸そのものや別のコハク酸エステルとは区別します。この名称対応だけで薬用有効成分や効能とは判断しません。',
+    refs:[{label:'花王・エストの成分説明（化粧品名と部外品名の対応）',url:'https://www.kao.com/jp/newsroom/news/release/2025/20250807-001/'}],
+  },
+  'ステアロキシプロピレングリコールヒドロキシエチルセルローススルホン酸ナトリウム':{
+    use:'増粘・質感の調整',
+    summary:'ヒドロキシエチルセルロースに疎水基とスルホン酸塩の構造を導入した高分子で、製品の粘度などを調整するために使われます。',
+    note:'花王の特許に示された長い原料名とステアロキシPGヒドロキシエチルセルローススルホン酸Naの対応を反映し、PG・Naは選択欄では日本語で表示しています。無変性のヒドロキシエチルセルロースや、スルホン酸塩を持たない別のセルロース誘導体とは区別します。',
+    refs:[{label:'花王・特許 JP6514872B2（成分(A)の名称対応）',url:'https://patents.google.com/patent/JP6514872B2/ja'}],
+  },
+  'ポリメチルシルセスキオキサン':{
+    use:'感触の調整',
+    summary:'シリコーン系の粉体で、製品の感触を整えるために使われます。',
+    note:'部外品名のメチルシロキサン網状重合体に対応します。トリメチルシロキシケイ酸、ジメチコン、架橋型メチルポリシロキサンは別成分です。',
+    refs:[{label:'信越化学工業・化粧品用シリコーン（冊子36ページ KMP-590・591）',url:'https://www.silicone.jp/catalog/pdf/pc_j.pdf'}],
+  },
+});
+
 // 旧表示名に付いていた解説・一次資料を新見出しにも引き継ぐ。
 for(const [oldName,newName] of INGREDIENT_DISPLAY_NAMES){if(specific[oldName])specific[newName]={...specific[oldName],...specific[newName],refs:[...(specific[oldName].refs||[]),...(specific[newName]?.refs||[])]};}
 Object.assign(specific,{

@@ -6,6 +6,7 @@ import {createSavedPlan, savedPlanTotals} from '../dist/plans.js';
 import {mergeCatalogData} from '../dist/catalog-data.js';
 import {monthlyCost, optimize, usesOf} from '../dist/optimizer.js';
 import {ingredientChoices} from '../dist/ingredient-options.js';
+import {ingredientGuideId} from '../dist/ingredient-guide-index.js';
 
 const settingsKey = 'skincare-lab-settings-jan';
 const plansKey = 'skincare-lab-saved-routines-jan';
@@ -53,7 +54,7 @@ test('ingredient choices use Japanese reading order while preserving guide desti
   const select=app.markup.match(/<select[^>]*id="ingredient"[\s\S]*?<\/select>/)[0];
   const choices=[...select.matchAll(/<option value="([^"]+)"/g)].map(match=>match[1]);
   assert.deepEqual(choices,ingredientChoices(catalog));
-  for(const name of ['トラネキサム酸','レチノール','ビタミンC','ヘパリン類似物質'])assert(choices.includes(name));
+  for(const name of ['トラネキサム酸','レチノール(ビタミンA)','ビタミンC','ヘパリン類似物質'])assert(choices.includes(name),name);
   assert(choices.indexOf('アラントイン')<choices.indexOf('グリチルリチン酸ジカリウム'));
   assert(choices.indexOf('グリチルリチン酸ジカリウム')<choices.indexOf('セラミド'));
   assert.match(app.markup,/ingredients\.html#niacinamide/);
@@ -65,8 +66,9 @@ test('ingredient choices use Japanese reading order while preserving guide desti
 
 test('female and male ingredient selectors follow their own catalogs and retain saved selections',async()=>{
   const female=await openApp('female-retinol-selection',{[settingsKey]:{ingredient:'レチノール'}});
-  assert.match(female.app.markup,/<option value="レチノール" selected>/);
-  assert.match(female.app.markup,/ingredients\.html#retinol/);
+  assert.match(female.app.markup,/<option value="レチノール\(ビタミンA\)" selected>/);
+  assert.equal(female.saved(settingsKey).ingredient,'レチノール(ビタミンA)');
+  assert(female.app.markup.includes('ingredients.html#'+ingredientGuideId('レチノール')));
   female.change({dataset:{field:'ingredient'},value:'トラネキサム酸'});
   assert.equal(female.saved(settingsKey).ingredient,'トラネキサム酸');
   assert.match(female.app.markup,/<option value="トラネキサム酸" selected>/);
@@ -76,7 +78,8 @@ test('female and male ingredient selectors follow their own catalogs and retain 
   const select=male.app.markup.match(/<select[^>]*id="ingredient"[\s\S]*?<\/select>/)[0];
   assert.match(select,/<option value="トラネキサム酸" selected>/);
   assert.match(select,/<option value="グリシルグリシン"/);
-  assert.doesNotMatch(select,/value="レチノール"|value="ヘパリン類似物質"|value="セラミド機能成分"/);
+  assert.match(select,/<option value="レチノール\(ビタミンA\)"/);
+  assert.doesNotMatch(select,/value="アルブチン"|value="ヘパリン類似物質"|value="セラミド機能成分"/);
   assert.match(male.app.markup,/href="\.\.\/dist\/ingredients\.html#tranexamic"/);
   male.change({dataset:{field:'ingredient'},value:'ナイアシンアミド'});
   assert.equal(male.saved(maleKey).ingredient,'ナイアシンアミド');

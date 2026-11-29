@@ -43,6 +43,33 @@ test('all selectable ingredients and their aliases lead to an existing, sourced 
   assert.equal(dictionaryKanaRow('ヒアルロン酸'),'ha');assert.equal(dictionaryKanaRow('グリセリン'),'ka');
 });
 
+test('new verified label groups retain old bookmarks, source names and primary references',async()=>{
+  const catalog=[];
+  for(const folder of ['../catalog/','../catalog-men/'])catalog.push(...(await loadCatalog(url=>readFile(url,'utf8'),folder)).products);
+  const entries=dictionaryForCatalog(catalog);
+  const html=await readFile(new URL('../dist/ingredients.html',import.meta.url),'utf8');
+  const cases=[
+    ['イソステアリルグリセリル','イソステアリルグリセリルエーテル','https://chemical.kao.com/ja/products/Z0000250_ja/'],
+    ['ヒドロキシステアリン酸水添ヒマシ油','モノヒドロキシステアリン酸硬化ヒマシ油','https://nationalmimatsu.co.jp/product-details-ester1.html'],
+    ['コハク酸ジグリコールグアニジン','コハク酸2-(2-ヒドロキシエトキシ)エチルグアニジン','https://www.kao.com/jp/newsroom/news/release/2025/20250807-001/'],
+    ['ステアロキシプロピレングリコールヒドロキシエチルセルローススルホン酸ナトリウム','ヒドロキシエチルセルロースヒドロキシプロピルステアリルエーテルヒドロキシプロピルスルホン酸ナトリウム','https://patents.google.com/patent/JP6514872B2/ja'],
+    ['ポリメチルシルセスキオキサン','メチルシロキサン網状重合体','https://www.silicone.jp/catalog/pdf/pc_j.pdf'],
+  ];
+  const {createHash}=await import('node:crypto');
+  for(const [name,oldName,url] of cases){
+    const entry=entries.find(e=>e.name===name);
+    assert(entry,name);
+    assert.notEqual(entry.use,'用途の確認中',name);
+    assert(entry.refs.some(ref=>ref.url===url),name);
+    assert(entry.note,name);
+    const oldId='ingredient-'+createHash('sha256').update(oldName).digest('hex').slice(0,12);
+    const card=html.slice(html.indexOf(`<article class="panel ingredient-card" id="${entry.id}"`)).split('</article>')[0];
+    assert(card.includes(`id="${oldId}"`),oldName);
+    assert(card.includes(oldName),oldName);
+    assert.equal(ingredientGuideId(oldName),entry.id);
+  }
+});
+
 test('new complete-label ingredients stay selectable even before their purpose is explained',()=>{
   const entries=dictionaryForCatalog([{ingredients:['未解説成分XYZ'],sourceUrl:'https://example.com/product/'}]);
   const entry=entries.find(item=>item.name==='未解説成分XYZ');
