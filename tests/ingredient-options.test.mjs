@@ -367,3 +367,45 @@ test('v0.9.38 confirmed label aliases and distinct ingredient safeguards',()=>{
  for(const [a,b] of [["海藻エキス-1","海藻エキス(1)"],["海藻エキス-4","海藻エキス(4)"],["海藻エキス-5","海藻エキス(5)"],["タイソウエキス","ナツメ果実エキス"],["オトギリソウエキス","セイヨウオトギリソウ花/葉/茎エキス"],["カッコンエキス","クズ根エキス"],["アカヤジオウ根エキス","ジオウエキス"],["酢酸キトサミン","アセチルグルコサミン"],["1,2-ペンタンジオール","ペンチレングリコール"],["1,3-プロパンジオール","プロパンジオール"],["アミノヒドロキシメチルプロパンジオール","トロメタミン"],["オクタメチルトリシロキサン","トリシロキサン"],["ノバラエキス","カニナバラ果実エキス"],["軽質流動パラフィン","ミネラルオイル"]]){assert.equal(ingredientSelection(a),ingredientSelection(b),a);assert(matchesIngredientSelection(a,b),a);assert(matchesIngredientSelection(b,a),b);}
  for(const [a,b] of [["海藻エキス(1)","海藻エキス(4)"],["海藻エキス(1)","海藻エキス(5)"],["海藻エキス(4)","海藻エキス(5)"],["海藻エキス(1)","ヒバマタエキス"],["海藻エキス(1)","ガゴメエキス"],["海藻エキス(4)","アルゲエキス"],["カモミラET","カミツレエキス"],["カニナバラ果実エキス","ノイバラ果実エキス"],["カニナバラ果実エキス","ローズヒップ油"],["プロパンジオール","プロピレングリコール"],["ペンチレングリコール","1,2-ヘキサンジオール"],["アセチルグルコサミン","グルコサミン塩酸塩"],["トロメタミン","アミノメチルプロパンジオール"],["トリシロキサン","デカメチルテトラシロキサン"],["トリシロキサン","シクロペンタシロキサン"],["ミネラルオイル","パラフィン"],["ミネラルオイル","流動イソパラフィン"],["ミネラルオイル","ワセリン"],["ポリソルベート20","ラウリン酸ポリエチレングリコール-80ソルビタン"],["ポリソルベート60","ステアリン酸ポリエチレングリコール-6ソルビタン"],["ニンジン根エキス","高麗人参エキス"],["ラウリン酸","ラウレス硫酸ナトリウム"],["ラウリル硫酸ナトリウム","ラウレス硫酸ナトリウム"]]){assert.notEqual(ingredientSelection(a),ingredientSelection(b),a);assert(!matchesIngredientSelection(a,b),a);assert(!matchesIngredientSelection(b,a),b);}
 });
+
+test('required matches cover exactly the registered products carrying either label in each catalog',async()=>{
+  const groups=[
+    ['カプリリルグリコール','1,2-オクタンジオール','1、2-オクタンジオール'],
+    ['メントキシプロパンジオール','l-メンチルグリセリルエーテル'],
+    ['ワイルドタイムエキス','タイムエキス(1)'],
+    ['ヒドロキシプロピルメチルセルロースステアロキシエーテル','疎水化ヒドロキシプロピルメチルセルロース'],
+    ['ビスメトキシプロピルアミドイソドコサン','長鎖二塩基酸ビス3-メトキシプロピルアミド'],
+  ];
+  for(const folder of ['../catalog/','../catalog-men/']){
+    const {products}=await loadCatalog(url=>readFile(url,'utf8'),folder);
+    const choices=ingredientChoices(products);
+    for(const [display,...oldNames] of groups){
+      const labels=[display,...oldNames];
+      const expected=products.filter(p=>p.ingredients.some(raw=>labels.includes(raw.normalize('NFKC'))));
+      assert.equal(choices.includes(display),expected.some(p=>!p.archived),display);
+      for(const oldName of oldNames)assert(!choices.includes(oldName),oldName);
+      for(const selected of labels){
+        assert.equal(ingredientSelection(selected),display);
+        const matches=products.filter(p=>meetsIngredientRequirement([p],{ingredient:selected,ingredientMode:'required'}));
+        assert.deepEqual(matches.map(p=>p.jan),expected.map(p=>p.jan),folder+selected);
+      }
+    }
+  }
+});
+
+test('chain length, botanical species, cellulose substituents and ambiguous silicone names stay distinct',()=>{
+  const cases=[
+    ['カプリリルグリコール',['1,2-ヘキサンジオール','1,8-オクタンジオール','アマニ脂肪酸カプリリルグリコール']],
+    ['メントキシプロパンジオール',['メントール','プロパンジオール','グリセリン']],
+    ['ワイルドタイムエキス',['タイムエキス(2)','タチジャコウソウ花/葉エキス','タイムエキス']],
+    ['疎水化ヒドロキシプロピルメチルセルロース',['ヒドロキシプロピルメチルセルロース','ヒドロキシプロピルセルロース','ステアロキシPGヒドロキシエチルセルローススルホン酸Na']],
+    ['長鎖二塩基酸ビス3-メトキシプロピルアミド',['セチルPGヒドロキシエチルパルミタミド','セラミドNP']],
+    ['メチルハイドロジェンポリシロキサン',['メチコン','ハイドロゲンジメチコン']],
+  ];
+  for(const [label,others] of cases){
+    for(const other of others){
+      assert(!matchesIngredientSelection(label,other),other);
+      assert(!matchesIngredientSelection(other,label),label);
+    }
+  }
+});

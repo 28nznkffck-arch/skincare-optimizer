@@ -311,6 +311,44 @@ Object.assign(specific,{
   },
 });
 
+Object.assign(specific,{
+  'カプリリルグリコール':{
+    use:'製品の品質保持',
+    summary:'炭素が8個並んだ鎖の1番目と2番目に水酸基があるジオールです。抗菌性を生かし、製品の品質を保つために使われます。',
+    note:'医薬部外品の表示名は1,2-オクタンジオールです。1,2-ヘキサンジオールは炭素が6個の別成分です。',
+    refs:[{label:'オーケム通商・OC-ジオール（化粧品名・部外品名・CAS）',url:'https://www.ohchem.net/oc-diol'}],
+  },
+  'メントキシプロパンジオール':{
+    use:'清涼感の付与',
+    summary:'肌につけたときに、ひんやりした感触を与える清涼成分です。',
+    note:'医薬部外品のl-メンチルグリセリルエーテルに対応します。メントールは別の清涼成分です。',
+    refs:[{label:'PMDA・医薬部外品原料規格（l-メンチルグリセリルエーテル）',url:'https://www.pmda.go.jp/files/000240227.pdf'},
+      {label:'マンダム・清涼成分の化粧品表示名',url:'https://www.mandom.co.jp/release/pdf/2021052801.pdf'}],
+  },
+  'ワイルドタイムエキス':{
+    use:'整肌',
+    summary:'ワイルドタイム（Thymus serpyllum）の地上部から得られる植物エキスです。',
+    note:'部外品のタイムエキス(1)に対応します。タイムエキス(2)はタチジャコウソウ（Thymus vulgaris）由来で、原料植物が異なります。',
+    refs:[{label:'厚生労働省・医薬部外品原料規格2021（タイムエキス）',url:'https://www.mhlw.go.jp/content/000839905.pdf'},
+      {label:'丸善製薬・ワイルドタイム抽出液の表示名称',url:'https://www.maruzenpcy.co.jp/productguide/list/cosmetics/'}],
+  },
+  'ヒドロキシプロピルメチルセルロースステアロキシエーテル':{
+    use:'増粘',
+    summary:'セルロース誘導体にステアリル基を含む側鎖を導入した高分子で、製品にとろみをつけます。',
+    note:'部外品の規格名「疎水化ヒドロキシプロピルメチルセルロース」はこの誘導体を指します。原料によって粘度や側鎖の割合に幅があります。',
+    refs:[{label:'厚生労働省・医薬部外品添加物規格集 IB-0020',url:'https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/291206kikaku_1.pdf'},
+      {label:'特許 JP7587928B2（規格名・別名・CAS）',url:'https://patents.google.com/patent/JP7587928B2/ja'}],
+  },
+  'ビスメトキシプロピルアミドイソドコサン':{
+    use:'保湿',
+    summary:'花王が保湿処方に用いるアミド系の成分です。',
+    note:'キュレルの「長鎖二塩基酸ビス3-メトキシプロピルアミド」に対応します。同じ製品に配合されることがあるセチルPGヒドロキシエチルパルミタミドは別成分です。',
+    refs:[{label:'皮膚科の臨床（2020年）・同じ成分の和名と英名',url:'https://doi.org/10.18888/hi.0000002062'},
+      {label:'花王・キュレル皮脂トラブルケア 保湿ジェルの配合成分',url:'https://www.kao-kirei.com/ja/item/kbb/curel/4901301264350/'},
+      {label:'花王・キュレル皮脂トラブルケアの成分解説',url:'https://web.kao.com/my/curel/products/face_sebum/features/'}],
+  },
+});
+
 // 旧表示名に付いていた解説・一次資料を新見出しにも引き継ぐ。
 for(const [oldName,newName] of INGREDIENT_DISPLAY_NAMES){if(specific[oldName])specific[newName]={...specific[oldName],...specific[newName],refs:[...(specific[oldName].refs||[]),...(specific[newName]?.refs||[])]};}
 Object.assign(specific,{

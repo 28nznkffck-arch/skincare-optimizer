@@ -1,5 +1,5 @@
-import {prepareConcernBound} from './concern-bound.js?v=0.9.40';
-import {matchesIngredientSelection} from './ingredient-options.js?v=0.9.40';
+import {prepareConcernBound} from './concern-bound.js?v=0.9.41';
+import {matchesIngredientSelection} from './ingredient-options.js?v=0.9.41';
 
 export const CATEGORIES = ["makeupRemover", "cleanser", "toner", "serum", "moisturizer", "eyeCare"];
 export const CATEGORY_LABELS = {
