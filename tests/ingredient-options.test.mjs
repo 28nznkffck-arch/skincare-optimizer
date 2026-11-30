@@ -458,3 +458,17 @@ test('sugar and emulsifier blends match their individual constituents without ma
     }
   }
 });
+
+test('numbered colorants are selectable as one family while other pigments remain separate',async()=>{
+  const group='合成着色料（タール色素）';
+  const rawDye=/^(?:黄(?:4|203|205)|青(?:1|404)|赤(?:225|227|401|504)|緑(?:3|201)|黄色4号|青色1号|赤色227号)$/;
+  for(const folder of ['../catalog/','../catalog-men/']){
+    const {products}=await loadCatalog(url=>readFile(url,'utf8'),folder);
+    const expected=products.filter(p=>p.ingredients.some(v=>rawDye.test(v.normalize('NFKC'))));
+    const matching=products.filter(p=>meetsIngredientRequirement([p],{ingredient:group,ingredientMode:'required'}));
+    assert.deepEqual(matching.map(p=>p.jan),expected.map(p=>p.jan));
+    assert.equal(ingredientChoices(products).includes(group),expected.length>0);
+  }
+  assert.notEqual(canonicalIngredient('黄４'),canonicalIngredient('赤色２２７号'));
+  for(const pigment of ['黄酸化鉄','酸化チタン','カラメル','赤999'])assert(!matchesIngredientSelection(pigment,group));
+});

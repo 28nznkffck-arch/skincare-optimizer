@@ -1,6 +1,6 @@
-import {monthlyCost} from './optimizer.js?v=0.9.43';
-import {ingredientSelection,ingredientChoices} from './ingredient-options.js?v=0.9.43';
-export {DIPOTASSIUM_GLYCYRRHIZATE} from './ingredient-options.js?v=0.9.43';
+import {monthlyCost} from './optimizer.js?v=0.9.44';
+import {ingredientSelection,ingredientChoices} from './ingredient-options.js?v=0.9.44';
+export {DIPOTASSIUM_GLYCYRRHIZATE} from './ingredient-options.js?v=0.9.44';
 
 export const DEFAULT_BUDGET = 5000;
 
