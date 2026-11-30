@@ -49,7 +49,7 @@ test('nearby diols, different polymer structures and carrier solvents remain dis
     [hydrophilicPolymer,'ポリエチレングリコール'],
     [hydrophilicPolymer,'(PEG-150/デシルテトラデセス-20/HDI)コポリマー'],
     [hydrophilicPolymer,'(PEG-240/デシルテトラデセス-10/HDI)コポリマー'],
-    [hydrophilicPolymer,'ポリオキシエチレンデシルテトラデシルエーテル・ヘキサメチレンジイソシアネート・ポリエチレングリコール11000共重合体'],
+    [hydrophilicPolymer,'ポリオキシエチレンデシルテトラデシルエーテル・ヘキサメチレンジイソシアネート・ポリエチレングリコール6000共重合体'],
     [ceracute,'セラミド'],
     [ceracute,'ポリクオタニウム-51'],
     [ceracute,'メタクリル酸ステアリル'],

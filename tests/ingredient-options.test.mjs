@@ -228,7 +228,7 @@ test('distinct cosmetic and quasi-drug names map to the same chemical without ch
     const item={jan:'alias',category:'serum',ingredients:[a],scores:{}};
     assert(meetsIngredientRequirement([item],{ingredient:b,ingredientMode:'required'}));
   }
-  for(const [a,b] of [['ニコチン酸','ナイアシンアミド'],['PCA','PCA-Na'],['シクロペンタシロキサン','ジメチコン'],['トリエチルヘキサノイン','トリオクタン酸グリセリル'],['ヒアルロン酸','グリセリン']])
+  for(const [a,b] of [['ニコチン酸','ナイアシンアミド'],['PCA','PCA-Na'],['シクロペンタシロキサン','ジメチコン'],['トリエチルヘキサノイン','トリカプリリン'],['ヒアルロン酸','グリセリン']])
     assert.notEqual(ingredientSelection(a),ingredientSelection(b));
 });
 
@@ -353,7 +353,7 @@ test('similar esters, ethers, polymers and unspecified names remain separate',()
     ['ポリメチルシルセスキオキサン','(メチル/フェニル)ポリシルセスキオキサン'],
     ['ジ(カプリル酸/カプリン酸)プロパンジオール','ジ(カプリル酸/カプリン酸)PG'],
     ['フェノールスルホン酸Na','パラフェノールスルホン酸ナトリウム(二水和物)'],
-    ['メロスリアエキス','メロスリアエキスHC'],
+    ['メロスリアエキスHC','キュウリ果実エキス'],
   ];
   for(const [a,b] of distinct){
     assert.notEqual(ingredientSelection(a),ingredientSelection(b),a);

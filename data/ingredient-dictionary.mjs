@@ -151,7 +151,7 @@ Object.assign(specific,{
   '水':{use:'水性の基剤・溶剤',summary:'化粧品の水性の基剤となる水です。「精製水」「常水」も選択用にまとめています。',note:'精製度や水質が同一であるという意味ではありません。温泉水など由来が異なる原料は別にしています。'},
   'エタノール':{use:'溶剤・使用感調整',summary:'製品中の成分を溶かしたり、さらっとした感触をつくったりするアルコールです。',note:'「無水エタノール」は原料の水分規格を示す名称です。製品中の配合濃度は分かりません。'},
   'ジステアリン酸グリコール':{use:'乳化・製品の外観調整',summary:'エチレングリコールにステアリン酸が2つ結び付いたエステルで、乳白色や光沢の調整に使われます。',note:'「ジステアリン酸エチレングリコール」は同じ原料の別表記です。グリセリンとは別の成分です。'},
-  'トリエチルヘキサン酸グリセリル':{use:'油分補給・感触調整',summary:'グリセリンと2-エチルヘキサン酸による油性エステルです。トリ2-エチルヘキサン酸グリセリルの表示も含めます。',note:'直鎖オクタン酸由来のトリオクタン酸グリセリルとは同一と断定できないため別にしています。'},
+  'トリエチルヘキサン酸グリセリル':{use:'油分補給・感触調整',summary:'グリセリンと2-エチルヘキサン酸による油性エステルです。トリ2-エチルヘキサン酸グリセリルの表示も含めます。',note:'医薬部外品の旧規格名「トリオクタン酸グリセリル」もこの成分に対応します。'},
   'EDTA':{use:'金属イオンの捕捉・品質保持',summary:'EDTA（エデト酸）とそのナトリウム塩をまとめ、製品中の金属イオンを捕捉するための用途を説明します。',note:'2Na・3Na・4Naなどの中和度、水和物、配合規格には違いがあります。グリセリン類とは別の処方補助成分です。',refs:[{label:'エデト酸二ナトリウムとEDTA-2Naの対応（マツモト交商）',url:'https://matsumoto-trd.com/material/materialdetail.php?materialid=12'}]},
 });
 
@@ -202,7 +202,7 @@ Object.assign(specific,{
   },
   'トリエチルヘキサン酸グリセリル':{
     ...(specific['トリエチルヘキサン酸グリセリル']||{}),
-    note:'「トリエチルヘキサノイン」と「トリ2-エチルヘキサン酸グリセリル」は同一のトリエステルの名称です。直鎖のトリオクタン酸グリセリルとは区別します。',
+    note:'「トリエチルヘキサノイン」と「トリ2-エチルヘキサン酸グリセリル」は同一のトリエステルの名称です。医薬部外品にある「トリオクタン酸グリセリル」も、この分岐型エステルの旧規格名です。直鎖型のトリカプリリンは別の成分です。',
     refs:[...((specific['トリエチルヘキサン酸グリセリル']||{}).refs||[]),{label:'トリエチルヘキサノインの別名（東京化成工業）',url:'https://www.tcichemicals.com/JP/ja/p/T4161'}],
   },
   'シクロペンタシロキサン':{use:'使用感調整・揮発性シリコーン油',summary:'揮発性の環状シリコーン油で、のびやさらっとした使用感をつくるために用いられます。',note:'医薬部外品名「デカメチルシクロペンタシロキサン」は同じD5を指します。ジメチコンやシクロヘキサシロキサンは別の成分です。',refs:[{label:'シリコーン原料メーカーの化粧品・部外品表示対応（不二化成）',url:'https://fuji-kasei-database.com/materials/00108/'}]},
@@ -401,6 +401,65 @@ for(const [name,info] of Object.entries({"トリイソステアリン酸グリ�
 for(const [name,info] of Object.entries({"イソステアリン酸ポリグリセリル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"阪本薬品工業 化粧原料一覧","url":"https://www.sy-kogyo.co.jp/division/cosmetic/product/"}]},"ジイソステアリン酸ポリグリセリル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"ナショナル美松 原料名称対応","url":"https://nationalmimatsu.co.jp/product-details-ester3.html"}]},"ステアリン酸ポリグリセリル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"不二化成 原料検索","url":"https://fuji-kasei-database.com/materials/00433/"}]},"ラウリン酸ポリグリセリル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"(ジメチコン/ビニルジメチコン)クロスポリマー":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"信越シリコーン KSG-15","url":"https://www.silicone.jp/guide/cosme/products/ksg-15/"}]},"ジメチコンクロスポリマー":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"化粧品ビジネスハブ 表示名称","url":"https://cosme-hub.com/ingredients/3015"}]},"水添リゾレシチン":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"日本精化 LP70H","url":"https://nipponseika-cosme.com/products/lp70h"}]},"水酸化レシチン":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"成分名対応","url":"https://www.ishampoo.jp/kaiseki/ingredients/484"}]},"セルロースガム":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"成分名対応","url":"https://www.ishampoo.jp/kaiseki/ingredients/1226"}]},"トウキ根エキス":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"一丸ファルコス トウキ B","url":"https://www.ichimaru.co.jp/cosmetics/180"}]},"シクロヘキサンジカルボン酸ビスエトキシジグリコール":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"厚生労働省 医薬部外品の添加物リスト","url":"https://www.mhlw.go.jp/web/t_doc?dataId=00tb3720&dataType=1&pageNo=1"}]},"オレンジ果皮油":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"成分名対応","url":"https://www.ishampoo.jp/kaiseki/ingredients/1962"}]},"ポリオキシエチレン・ポリオキシプロピレンジメチルエーテル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。","refs":[{"label":"油性化粧料 特許 JP5927328B2","url":"https://patents.google.com/patent/JP5927328B2/ja"}]},"ポリオキシエチレンラウリルエーテルリン酸":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"ポリオキシエチレンセテアリルエーテル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"ポリオキシエチレンアラキジルエーテル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"ポリオキシエチレン・ポリオキシプロピレンセチルエーテル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"(スチレン/ビニルピロリドン)コポリマー":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"トリイソノナン酸グリセリル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"トリベヘン酸グリセリル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"アスパラゴプシスアルマタエキス":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"クリサンテルムインジクムエキス":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"テトラペプチド-5":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"1,2-オクタンジオール":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"ビタミンB12(シアノコバラミン)":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"アルガンオイル":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"チアシード油":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"},"サチャインチ油":{"note":"旧表示名・別名または同系列の原料規格を選択上まとめています。付加モル数、組成、原料規格まで同じという意味ではありません。"}}))specific[name]={...specific[name],...info,refs:[...(specific[name]?.refs||[]),...(info.refs||[])]};
 // v0.9.38 確認済みの別名と同一規格の表記整理。
 for(const [name,info] of Object.entries({"海藻エキス(1)":{"use":"保湿・整肌","summary":"医薬部外品の海藻エキス(1)に該当する褐藻由来の抽出原料。","note":"原料規格の番号を保持する。個々の海藻種はこの表示だけでは特定できない。","refs":[{"label":"一丸ファルコス ヒバマタ","url":"https://www.ichimaru.co.jp/dev/cosmetics/96"}]},"海藻エキス(4)":{"use":"保湿・整肌","summary":"褐藻・紅藻・緑藻由来の抽出原料に対応する医薬部外品規格。","note":"原料規格の番号を保持する。(1)や(5)とは分ける。","refs":[{"label":"一丸ファルコス アルジェレックス","url":"https://www.ichimaru.co.jp/cosmetics/75"}]},"海藻エキス(5)":{"note":"番号は原料規格の区分であり、他番号や特定の海藻種とは統合しない。","refs":[{"label":"厚生労働省 医薬部外品添加物リスト","url":"https://www.mhlw.go.jp/web/t_doc?dataId=00tc7231&dataType=1&pageNo=1"}]},"ナツメ果実エキス":{"use":"保湿・整肌","summary":"ナツメの果実から得られるエキス。","refs":[{"label":"丸善製薬 化粧品原料一覧（タイソウ）","url":"https://www.maruzenpcy.co.jp/productguide/list/cosmetics/"}]},"セイヨウオトギリソウ花/葉/茎エキス":{"use":"整肌","summary":"セイヨウオトギリソウ由来のエキス。部外品のオトギリソウエキスという名称に対応する原料がある。","note":"日本産オトギリソウなど別種のエキスが明示された場合は区別する。","refs":[{"label":"丸善製薬 化粧品原料一覧（オトギリソウ）","url":"https://www.maruzenpcy.co.jp/productguide/list/cosmetics/"}]},"クズ根エキス":{"use":"保湿・整肌","summary":"クズの根（葛根）から得られるエキス。","refs":[{"label":"テクノーブル 濃縮葛根イソフラボン","url":"https://technoble.co.jp/catalog/products/detail/138"}]},"ジオウエキス":{"use":"保湿・整肌","summary":"アカヤジオウの根に由来する抽出物。","note":"抽出法などの違いはメーカー原文で保持する。","refs":[{"label":"一丸ファルコス ジオウ","url":"https://www.ichimaru.co.jp/cosmetics/103"}]},"アセチルグルコサミン":{"use":"保湿・整肌","summary":"N-アセチルグルコサミン。ヒアルロン酸などを構成するアミノ糖の誘導体。","refs":[{"label":"カネボウ DEW ブライトニングエマルジョン","url":"https://www.kanebo-cosmetics.jp/dew/products/brightening/emulsion/"}]},"ペンチレングリコール":{"use":"保湿・製品の安定化","summary":"1,2-ペンタンジオール。多価アルコールであり、保湿などに使用される。","refs":[{"label":"高級アルコール工業 ジオールPD","url":"https://www.kak.co.jp/product/petroleum-based_polyol/item_80"}]},"プロパンジオール":{"use":"保湿・溶剤","summary":"化粧品表示名称のプロパンジオールは1,3-プロパンジオール。","note":"1,2-プロパンジオール（プロピレングリコール）は別成分。"},"トロメタミン":{"use":"pH調整","summary":"トリス(ヒドロキシメチル)アミノメタン。","refs":[{"label":"化粧品成分表示名対応","url":"https://cosme-hub.com/ingredients/3080"}]},"トリシロキサン":{"use":"油性基剤・使用感調整","summary":"揮発性のある低分子の直鎖シロキサン。","refs":[{"label":"厚生労働省 医薬部外品添加物リスト","url":"https://www.mhlw.go.jp/web/t_doc?dataId=00tc7231&dataType=1&pageNo=1"}]},"カニナバラ果実エキス":{"use":"保湿・整肌","summary":"カニナバラ（ローズヒップ）の果実から得られるエキス。","note":"ノイバラ果実エキス、バラエキス、ローズヒップ油は別項目。","refs":[{"label":"一丸ファルコス エコファーム ノバラB","url":"https://www.ichimaru.co.jp/cosmetics/365"}]},"ミネラルオイル":{"use":"油性基剤・エモリエント","summary":"流動パラフィン。飽和炭化水素の混合物で、粘度の異なる規格がある。","note":"選択用に粘度違いをまとめる。固形パラフィン、イソパラフィン、ワセリンとは別項目。","refs":[{"label":"日本化粧品技術者会 流動パラフィン","url":"https://www.sccj-ifscc.com/library/glossary_detail/1879"}]}}))specific[name]={...specific[name],...info,refs:[...(specific[name]?.refs||[]),...(info.refs||[])]};
+// 現行カタログで再照合した表示名。原料の用途と個々の商品の効能は区別する。
+const officialNames = {label:'厚生労働省・医薬部外品原料の旧名と新名',url:'https://www.mhlw.go.jp/web/t_doc?dataId=00tb3089&dataType=1&pageNo=1'};
+const quasiDrugSpecs = {label:'厚生労働省・医薬部外品原料規格',url:'https://www.mhlw.go.jp/content/000839905.pdf'};
+const quasiDrugLabels = {label:'日本化粧品工業会・医薬部外品の成分名と簡略名',url:'https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf'};
+const oliveMixture = {label:'ミキ薬局・オリーブ由来の混合乳化剤の表示',url:'https://miki-ph.jp/tabe_info/tabe07/2024/9695'};
+const bloomioCream = {label:'ロート製薬・ブルーミオ モイストリペアクリームの全成分',url:'https://www.shop.rohto.co.jp/category/skincare/bloomio/174560.html'};
+const bloomioSeparated = {label:'楽天24・同クリームの成分表示（サンプル付きセット）',url:'https://item.rakuten.co.jp/rakuten24/302346/'};
+const reviewedLabels = {
+  'トリエチルヘキサン酸グリセリル':{refs:[officialNames]},
+  'エチルヘキサン酸セチル':{note:'部外品で使われる「オクタン酸セチル」は、2-エチルヘキサン酸セチルの旧規格名です。',refs:[officialNames]},
+  'テトラエチルヘキサン酸ペンタエリスリチル':{note:'部外品の旧規格名「テトラオクタン酸ペンタエリスリット」を含みます。分岐型の2-エチルヘキサン酸とペンタエリトリトールのエステルです。',refs:[quasiDrugSpecs]},
+  'イソステアリルグリセリルペンタエリスリチル':{
+    summary:'イソステアリルアルコール、グリセリン、ペンタエリトリトールに由来するエーテルです。ビオレとキュレルのクレンジングオイルに、それぞれ化粧品名と医薬部外品名で記載されています。',
+    refs:[quasiDrugSpecs,{label:'花王・キュレルの英語成分表示',url:'https://www.curel.com/en-gb/products/makeup-cleansing-oil/'}]},
+  'ポリエチレングリコール・デシルテトラデセス-20・ヘキサメチレンジイソシアネート共重合体':{
+    refs:[{label:'特許 JP4889795B2・実施例6のPEG11000共重合体とGT-700の対応',url:'https://patents.google.com/patent/JP4889795B2/ja'}]},
+  'アクリレーツコポリマー':{
+    use:'皮膜形成',summary:'アクリル酸・メタクリル酸やそれらのエステルを組み合わせた高分子で、化粧品の皮膜を作る目的などに使われます。',
+    note:'部外品の「アクリル酸アルキル共重合体エマルション-1」は主成分の系列に含めています。原料ごとにモノマーの組成や分散液の濃度が異なります。',
+    refs:[{label:'マツモト交商・DERMACRYL AQFの表示名と原料規格',url:'https://matsumoto-trd.com/material/materialdetail.php?materialid=1439'},{label:'マツモト交商・BALANCE CRの表示名と原料規格',url:'https://matsumoto-trd.com/material/materialdetail.php?materialid=2851'}]},
+  'ポリオキシエチレン・ポリオキシプロピレンジメチコン共重合体':{
+    use:'乳化・感触調整',summary:'シリコーンにポリオキシエチレン・ポリオキシプロピレンの部分を持たせた原料です。油と水を乳化する目的などに使われます。',
+    note:'部外品名とその簡略名をまとめています。この表示だけでは各部分の長さや末端の構造を特定できません。',
+    refs:[quasiDrugLabels,{label:'信越化学工業・KF-6012の用途と表示名',url:'https://www.silicone.jp/guide/cosme/products/kf-6012/'}]},
+  'ポリクオタニウム-52':{
+    use:'感触調整',summary:'化粧品の使用感を調整する高分子です。登録されたキュレルの2品では、ポリエチレングリコールとともに一つの混合原料名で表示されています。',
+    refs:[{label:'花王・ソフケア KG-301Wの構成成分・規格と用途',url:'https://chemical.kao.com/ja/products/A0002638_ja/'}]},
+  '加水分解シロガラシ種子エキス':{
+    use:'整肌',summary:'シロガラシの種子を抽出し、加水分解した成分です。「ハクガイシ」はこの種子の生薬名です。',
+    refs:[quasiDrugLabels,{label:'テクノーブル・シナブランカ-WHの原植物・部位と名称対応',url:'https://technoble.co.jp/catalog/pdf/SINABLANCA-WH_leaf.pdf'}]},
+  'ハトムギ発酵液':{
+    use:'保湿・整肌',summary:'登録商品では、ハトムギの種子を酵母で発酵させて得た液をこの項目から選べます。化粧品名のサッカロミセスは発酵に使う酵母を示します。',
+    refs:[{label:'テクノーブル・白様雪-Wの化粧品名と医薬部外品名',url:'https://technoble.co.jp/catalog/products/detail/152'}]},
+  'ヨーロッパブナ芽エキス':{
+    use:'保湿・整肌',summary:'ヨーロッパブナの芽から得られるエキスです。部外品名「ブナエキス」には、幼芽から水で抽出し、濃縮後に有機酸を除く規格があります。',
+    refs:[quasiDrugSpecs,{label:'池田物産・ガチュリン RCの基原と名称対応',url:'https://www.ikedabussan.com/itemindex/itemdetail/35'}]},
+  'ショウガエキス':{note:'花王の「水溶性ショウキョウエキス（K）」を含みます。水溶性という原料の区別は商品の全成分に表示されます。',
+    refs:[{label:'花王・ショウキョウ（ショウガ）エキスと全成分の表示',url:'https://www.kao-kirei.com/ja/item/kbb/sofina-grace/4901301325532/'}]},
+  'メロスリアエキス':{note:'雪肌精のメロスリア根エキスと部外品表示のHCを、由来する植物・部位でまとめています。HCの抽出条件や濃度は商品表示から推定していません。',
+    refs:[{label:'雪肌精・ブライトニング エッセンス ローションの表示',url:'https://sekkisei.jp/site/blue/g/gMTSC/'},{label:'雪肌精・同シリーズの根由来成分のINCI表示',url:'https://sekkiseibeauty.com/products/brightening-essence-lotion'}]},
+  '加水分解エラスチン':{use:'保湿',summary:'エラスチンを加水分解して得られるペプチドを含む保湿原料です。ブリエラスチンはブリの心臓動脈球を酵素分解して得たペプチドの水溶液です。',
+    refs:[{label:'厚生労働省・ブリエラスチンの基原と製法（IB-0033）',url:'https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/291206kikaku_1.pdf'},{label:'コーセー・低分子エラスチンの配合表示',url:'https://maison.kose.co.jp/site/onebykose/g/gMUVP/'}]},
+  'ビオサッカリドガム-1':{use:'保湿・感触調整',summary:'ソルビトールを発酵させて得る多糖です。部外品の「ソルビトール発酵多糖液」は、この多糖を含む液として検索できます。',
+    refs:[quasiDrugSpecs,{label:'Solabia・FucogelのINCIと用途',url:'https://www.solabia.com/cosmetics/product/fucogel/'}]},
+  'リン酸セチル':{use:'乳化',summary:'セチルアルコールのリン酸エステルです。選択にはモノエステルとそのカリウム塩を含みます。原文では塩の形を確認できます。',
+    refs:[quasiDrugSpecs,{label:'MICトレーディング・ColaFax CPEとCPE-Kの表示名称',url:'https://mic-trd.co.jp/colonial-chem/'}]},
+  'エデト酸':{refs:[{label:'マツキヨココカラ・50の恵 養潤液プレミアムの「エデト酸塩」表示',url:'https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4987241171484'}]},
+  '安息香酸':{use:'防腐',summary:'安息香酸とその塩は、製品中の微生物の増殖を抑えるために使われます。「安息香酸塩」という表示もここに含みます。',
+    refs:[{label:'厚生省・安息香酸及びその塩類の成分例と略称',url:'https://www.mhlw.go.jp/web/t_doc?dataId=00ta6826&dataType=1'}]},
+  'オリーブ油脂肪酸セテアリル':{use:'乳化',summary:'オリーブ油由来の脂肪酸とセテアリルアルコールのエステルです。混合原料に記された「オリーブ油脂肪酸セトステアリル」も含みます。',refs:[oliveMixture]},
+  'オリーブ油脂肪酸ソルビット':{use:'混合乳化剤の構成成分',summary:'ロート製薬の2品にあるオリーブ油由来の混合乳化剤の構成成分です。選択名には、原料表示に記された「ソルビット」を用いています。',refs:[oliveMixture]},
+  'カルボマー':{refs:[bloomioCream,bloomioSeparated]},
+  '(C13,14)イソパラフィン':{refs:[bloomioCream,bloomioSeparated]},
+};
+for(const [name,{refs,...details}] of Object.entries(reviewedLabels)){
+  const prior=specific[name]||{};
+  specific[name]={...prior,...details,refs:[...(prior.refs||[]),...refs]};
+}
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],
