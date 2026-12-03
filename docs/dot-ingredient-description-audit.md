@@ -87,7 +87,7 @@
 | n-オクチルシリル化黒酸化鉄 | 解説追加済み | 暗い色の着色・顔料の分散 | https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8、https://miyoshiamerica.com/products/alt-treatment/、https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | n-オクチルシリル化酸化チタン | 解説追加済み | 粉体の分散・紫外線防御用原料 | https://miyoshiamerica.com/products/alt-treatment/、https://patents.google.com/patent/JPWO2003015723A1/en | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | N-ラウロイル-L-グルタミン酸ジ(コレステリル・ベヘニル・オクチルドデシル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
-| MA・ジイソブチレン共重合体ナトリウム液 | 解説追加済み | 皮膜形成 | https://www.pmda.go.jp/files/000240227.pdf#page=2819、https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out123cm_en.pdf#page=378 | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| MA・ジイソブチレン共重合体ナトリウム液 | 解説追加済み | 皮膜形成 | https://www.pmda.go.jp/files/000240227.pdf#page=2819、https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out123cm_en.pdf#page=378 | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | 塩化アルキルトリメチルアンモニウム | 未調査 | | | | | |
 | 塩化カリウム | 解説追加済み | 粘度調整 | https://cosmileeurope.eu/inci/detail/12641/potassium-chloride/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | 塩化亜鉛 | 解説追加済み | 収れん | https://cosmileeurope.eu/inci/detail/17098/zinc-chloride/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
@@ -259,7 +259,7 @@
 | シロツメクサエキス | 未調査 | | | | | |
 | スイカズラ花エキス | 未調査 | | | | | |
 | 水酸化アルミニウム | 解説追加済み | 不透明化・粘度調整 | https://cosmileeurope.eu/inci/detail/767/aluminum-hydroxide/ | 2026-12-04 | `5596cdb1666c20f23a33d72bee9512f76b670cfd` | |
-| 水酸化レシチン | 解説追加済み | 乳化・整肌 | https://cosmileeurope.eu/inci/detail/7124/hydroxylated-lecithin/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| 水酸化レシチン | 解説追加済み | 乳化・整肌 | https://cosmileeurope.eu/inci/detail/7124/hydroxylated-lecithin/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | スイゼンジノリ多糖体(サクラン) | 解説追加済み | 保湿 | https://www.gsmi.co.jp/product/ | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | 水添ココグリセリル | 未調査 | | | | | |
 | 水添ナタネ油アルコール | 解説追加済み | 乳化を安定させる・油分を補う | https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
@@ -271,7 +271,7 @@
 | 水添ポリイソブテン | 未調査 | | | | | |
 | 水添ヤシ油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | 水添リゾレシチン | 未調査 | | | | | |
-| 水添レシチン | 解説追加済み | 乳化・整肌 | https://cosmileeurope.eu/inci/detail/6653/hydrogenated-lecithin/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| 水添レシチン | 解説追加済み | 乳化・整肌 | https://cosmileeurope.eu/inci/detail/6653/hydrogenated-lecithin/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | 水添野菜油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | スーパーオキシドジスムターゼ | 未調査 | | | | | |
 | スギナエキス | 解説追加済み | 収れん・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/5271/equisetum-arvense-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
@@ -392,7 +392,7 @@
 | バチルアルコール | 解説追加済み | 乳化安定・油分の調整 | https://jp-surfactant.jp/proddb/product/30000088/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ハベルレアロドペンシス葉エキス | 未調査 | | | | | |
 | バラエキス | 未調査 | | | | | |
-| パラフィン | 解説追加済み | 硬さ・粘度調整 | https://cosmileeurope.eu/inci/detail/18766/paraffin/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| パラフィン | 解説追加済み | 硬さ・粘度調整 | https://cosmileeurope.eu/inci/detail/18766/paraffin/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | パラフェノールスルホン酸ナトリウム(二水和物) | 未調査 | | | | | |
 | パラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | バリン | 未調査 | | | | | |
@@ -424,7 +424,7 @@
 | ヒドロキシプロピルメチルセルロース | 解説追加済み | 粘度調整・皮膜形成 | https://cosmileeurope.eu/inci/detail/7169/hydroxypropyl-methylcellulose/ | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | ヒドロキシプロリン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/7143/hydroxyproline/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | ヒドロキシメトキシベンゾフェノンスルホン酸3水塩 | 未調査 | | | | | |
-| ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム | 解説追加済み | 紫外線吸収・光安定化 | https://cosmileeurope.eu/inci/detail/1579/benzophenone-5/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム | 解説追加済み | 紫外線吸収・光安定化 | https://cosmileeurope.eu/inci/detail/1579/benzophenone-5/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ヒバマタエキス | 未調査 | | | | | |
 | ピバリン酸イソデシル | 解説追加済み | 油分の感触を調整・顔料の分散 | https://www.mhlw.go.jp/content/001455270.pdf#page=2223、https://fuji-kasei-database.com/materials/00347/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ビブリオアルギノリチクス培養液 | 未調査 | | | | | |
@@ -444,7 +444,7 @@
 | フェニルアラニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | フェノールスルホン酸ナトリウム | 未調査 | | | | | |
 | フェノキシエタノール | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/11555/phenoxyethanol/ | 2026-12-04 | `5596cdb1666c20f23a33d72bee9512f76b670cfd` | |
-| ブチルカルバミン酸ヨウ化プロピニル | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/7307/iodopropynyl-butylcarbamate/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ブチルカルバミン酸ヨウ化プロピニル | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/7307/iodopropynyl-butylcarbamate/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ブチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | ブッチャーブルームエキス | 未調査 | | | | | |
 | ブドウ種子油 | 解説追加済み | 油分を補う・感触調整 | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
@@ -502,7 +502,7 @@
 | ポリオキシエチレンステアリルエーテルリン酸 | 未調査 | | | | | |
 | ポリオキシエチレンセチルエーテル | 解説追加済み | 乳化・可溶化 | https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
 | ポリオキシエチレンセチルエーテルリン酸 | 未調査 | | | | | |
-| ポリオキシエチレンセテアリルエーテル | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/2865/ceteareth-20/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ポリオキシエチレンセテアリルエーテル | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/2865/ceteareth-20/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ポリオキシエチレンフィトスタノール | 未調査 | | | | | |
 | ポリオキシエチレンフィトステロール | 解説追加済み | 乳化・可溶化 | https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
 | ポリオキシエチレンベヘニルエーテル | 解説追加済み | 乳化 | https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
@@ -513,13 +513,13 @@
 | ポリオキシエチレンラウリルエーテルリン酸 | 未調査 | | | | | |
 | ポリオキシブチレン(15)ポリオキシエチレン(44)ジメチルダイマージオールエーテル | 未調査 | | | | | |
 | ポリオキシブチレンポリグリセリンステアリルエーテル | 未調査 | | | | | |
-| ポリオキシプロピレン-2コカミド | 解説追加済み | 洗浄・粘度調整 | https://cosmileeurope.eu/inci/detail/12907/ppg-2-cocamide/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ポリオキシプロピレン-2コカミド | 解説追加済み | 洗浄・粘度調整 | https://cosmileeurope.eu/inci/detail/12907/ppg-2-cocamide/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ポリオキシプロピレンメチルグルコシド | 未調査 | | | | | |
 | ポリクオタニウム-6 | 解説追加済み | 帯電防止・皮膜形成 | https://www.cir-safety.org/sites/default/files/polyqu092021.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリクオタニウム-7 | 解説追加済み | 皮膜形成・帯電防止 | https://cosmileeurope.eu/inci/detail/12438/polyquaternium-7/ | 2026-12-04 | `5596cdb1666c20f23a33d72bee9512f76b670cfd` | |
 | ポリクオタニウム-10 | 解説追加済み | 髪の指通り・感触を整える | https://www.dow.com/ja-jp/pdp.ucare-polymer-jr-400.084959z.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリグリセリル-4ラウリルエーテル | 未調査 | | | | | |
-| ポリソルベート65 | 解説追加済み | 乳化 | https://cosmileeurope.eu/inci/detail/12496/polysorbate-65/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ポリソルベート65 | 解説追加済み | 乳化 | https://cosmileeurope.eu/inci/detail/12496/polysorbate-65/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ポリビニルアルコール | 解説追加済み | 皮膜形成・増粘 | https://www.m-chemical.co.jp/products/departments/mcc/food/product/1205825_9356.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリプロピレングリコール | 未調査 | | | | | |
 | ポリメタクリル酸メチル | 解説追加済み | 皮膜形成 | https://cosmileeurope.eu/inci/detail/12336/polymethyl-methacrylate/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
@@ -556,31 +556,31 @@
 | モモ葉エキス | 未調査 | | | | | |
 | ヤシ脂肪酸アルギニン | 未調査 | | | | | |
 | ヤシ脂肪酸スクロース | 未調査 | | | | | |
-| ヤシ油アルキルグルコシド | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/3641/coco-glucoside/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
-| ヤシ油脂肪酸N-メチルエタノールアミド | 解説追加済み | 起泡補助・粘度調整 | https://cosmileeurope.eu/inci/detail/3595/cocamide-methyl-mea/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ヤシ油アルキルグルコシド | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/3641/coco-glucoside/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
+| ヤシ油脂肪酸N-メチルエタノールアミド | 解説追加済み | 起泡補助・粘度調整 | https://cosmileeurope.eu/inci/detail/3595/cocamide-methyl-mea/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ヤシ油脂肪酸ジエタノールアミド | 解説追加済み | 起泡補助・増粘 | https://cosmileeurope.eu/inci/detail/3592/cocamide-dea/ | 2026-12-04 | `5596cdb1666c20f23a33d72bee9512f76b670cfd` | |
 | ヤシ油脂肪酸ポリオキシエチレンソルビタン | 未調査 | | | | | |
 | ユズ果実エキス | 未調査 | | | | | |
 | ユリエキス | 未調査 | | | | | |
 | ヨーグルト液(牛乳) | 未調査 | | | | | |
 | ライチー種子エキス | 未調査 | | | | | |
-| ラウラミドプロピルベタイン | 解説追加済み | 洗浄・起泡補助 | https://cosmileeurope.eu/inci/detail/8005/lauramidopropyl-betaine/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
-| ラウラミンオキシド | 解説追加済み | 洗浄・起泡補助 | https://cosmileeurope.eu/inci/detail/8012/lauramine-oxide/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ラウラミドプロピルベタイン | 解説追加済み | 洗浄・起泡補助 | https://cosmileeurope.eu/inci/detail/8005/lauramidopropyl-betaine/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
+| ラウラミンオキシド | 解説追加済み | 洗浄・起泡補助 | https://cosmileeurope.eu/inci/detail/8012/lauramine-oxide/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ラウリルグリコール酢酸ナトリウム | 未調査 | | | | | |
 | ラウリルグルコースカルボン酸ナトリウム | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/14902/sodium-lauryl-glucose-carboxylate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
-| ラウリルグルコシド | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/8133/lauryl-glucoside/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ラウリルグルコシド | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/8133/lauryl-glucoside/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ラウリル硫酸ナトリウム | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/14906/sodium-lauryl-sulfate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | ラウリン酸グリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/glyest122015FAR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ラウリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ラウリン酸プロピレングリコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
-| ラウリン酸ポリエチレングリコール-80ソルビタン | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/11128/peg-80-sorbitan-laurate/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ラウリン酸ポリエチレングリコール-80ソルビタン | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/11128/peg-80-sorbitan-laurate/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ラウリン酸ミリスチン酸ジエタノールアミド | 未調査 | | | | | |
 | ラウレス硫酸ナトリウム | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/14857/sodium-laureth-sulfate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | ラウロイルグルタミン酸ジ(オクチルドデシル/フィトステリル/ベヘニル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | ラウロイルグルタミン酸ジ(コレステリル・オクチルドデシル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | ラウロイルグルタミン酸ジ(フィトステリル/オクチルドデシル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | ラウロイルグルタミン酸ジオクチルドデセス-2 | 未調査 | | | | | |
-| ラウロイルリシン | 解説追加済み | 整肌・粘度調整 | https://cosmileeurope.eu/inci/detail/8096/lauroyl-lysine/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| ラウロイルリシン | 解説追加済み | 整肌・粘度調整 | https://cosmileeurope.eu/inci/detail/8096/lauroyl-lysine/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ラノリン | 解説追加済み | 油分を補い、肌をやわらかく保つ | https://www.yamakei.jp/product/lanolin/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ラノリンアルコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://cosmileeurope.eu/inci/detail/7962/lanolin-alcohol/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ラフィノース水和物 | 未調査 | | | | | |
@@ -606,11 +606,11 @@
 | ローズ水 | 未調査 | | | | | |
 | ローマカミツレ花油 | 未調査 | | | | | |
 | (C9-12)アルカン | 未調査 | | | | | |
-| (C12-20)アルキルグルコシド | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/2189/c12-20-alkyl-glucoside/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
-| (C13,14)イソパラフィン | 解説追加済み | 溶剤・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/2193/c13-14-isoparaffin/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| (C12-20)アルキルグルコシド | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/2189/c12-20-alkyl-glucoside/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
+| (C13,14)イソパラフィン | 解説追加済み | 溶剤・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/2193/c13-14-isoparaffin/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | (C14-22)アルコール | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | (C20-22)アルコール | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
-| (C20-40)パレス-10 | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/2258/c20-40-pareth-10/ | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| (C20-40)パレス-10 | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/2258/c20-40-pareth-10/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | (アクリルアミド/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (アクリル酸/アクリル酸アルキル(C10-30))コポリマー | 未調査 | | | | | |
 | (アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・乳化安定 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
@@ -631,7 +631,7 @@
 | 亜硫酸水素ナトリウム | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/14570/sodium-bisulfite/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | 異性化糖 | 解説追加済み | 保湿 | https://cosmileeurope.eu/inci/detail/13941/saccharide-isomerate/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | 雲母チタン | 未調査 | | | | | |
-| 液化石油ガス | 解説追加済み | 噴射剤 | https://patentimages.storage.googleapis.com/e9/dd/54/0b8de2299ab620/EP4331685A1.pdf#page=6 | 2026-12-04 | バッチ16（この変更を含むコミット） | |
+| 液化石油ガス | 解説追加済み | 噴射剤 | https://patentimages.storage.googleapis.com/e9/dd/54/0b8de2299ab620/EP4331685A1.pdf#page=6 | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | 架橋ポリスチレン | 未調査 | | | | | |
 | 架橋型アルキルポリエーテル変性シリコーン | 未調査 | | | | | |
 | 架橋型シリコーン・網状型シリコーンブロック共重合体 | 未調査 | | | | | |
