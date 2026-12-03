@@ -3,7 +3,7 @@
 - 基点: `54c0e5da1fd868cda3afd58f15c567b4969af75a`（v0.9.44）
 - 開始日: 2026-12-04（日本時間）
 - 対象: 男女両カタログを現行の `dictionaryForCatalog()` で展開した959項目のうち、用途が未確認だった643項目。既存解説316項目は維持。
-- 内訳: 未調査364 / 調査中0 / 解説追加済み279 / 判断保留0
+- 内訳: 未調査341 / 調査中0 / 解説追加済み302 / 判断保留0
 - 並び: 現行の成分索引と同じ順。次回は未調査先頭のMA・ジイソブチレン共重合体ナトリウム液から。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
 - 出典校正: バッチ04のアジピン酸・コハク酸ジエチルヘキシル・セバシン酸ジイソプロピル・アスパラゴプシスアルマタエキスについて、審議段階の資料から同じ定義・用途を確認した最終報告へリンクを更新。解説本文は不変。
 - 基点検証: `npm test` 187件合格（カタログ、成分監査、解説生成物検証を含む）。
@@ -132,7 +132,7 @@
 | カニナバラ果実油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | カノラ油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | カフェイン | 未調査 | | | | | |
-| カプリルヒドロキサム酸 | 未調査 | | | | | |
+| カプリルヒドロキサム酸 | 解説追加済み | キレート | https://cosmileeurope.eu/inci/detail/2579/caprylhydroxamic-acid/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | カプリル酸グリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/glyest122015FAR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | カプロオイルスフィンゴシン | 未調査 | | | | | |
 | カプロオイルフィトスフィンゴシン | 未調査 | | | | | |
@@ -172,7 +172,7 @@
 | グルコン酸亜鉛 | 未調査 | | | | | |
 | グルタミン酸ジ酢酸四ナトリウム | 解説追加済み | キレート | https://cosmileeurope.eu/inci/detail/17638/tetrasodium-glutamate-diacetate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | クロルヒドロキシアルミニウム | 未調査 | | | | | |
-| クロルフェネシン | 未調査 | | | | | |
+| クロルフェネシン | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/3114/chlorphenesin/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | クロレラエキス | 未調査 | | | | | |
 | グンジョウ | 未調査 | | | | | |
 | ケイ酸アルミニウム・マグネシウム | 解説追加済み | 増粘・分散安定 | https://www.vanderbiltminerals.com/products/veegum-pure/pc-veegum-magnesium-aluminum-silicate | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
@@ -181,9 +181,9 @@
 | ゲンチアナエキス | 未調査 | | | | | |
 | ゲンノショウコエキス | 未調査 | | | | | |
 | 酵母培養上澄液 | 未調査 | | | | | |
-| 香料 | 未調査 | | | | | |
+| 香料 | 解説追加済み | 着香・原料臭のマスキング | https://cosmileeurope.eu/inci/substancegroup/18/perfume-fragrances/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | コーン油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| コカミドプロピルベタイン | 未調査 | | | | | |
+| コカミドプロピルベタイン | 解説追加済み | 洗浄・起泡補助 | https://cosmileeurope.eu/inci/detail/3599/cocamidopropyl-betaine/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | ココイルアラニンナトリウム | 解説追加済み | 洗浄・起泡 | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMILITE-ACS-12-E-200729.pdf | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | ココイルアルギニンエチルPCA | 未調査 | | | | | |
 | ココイルイセチオン酸ナトリウム | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/14723/sodium-cocoyl-isethionate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
@@ -203,11 +203,11 @@
 | サトウカエデエキス | 未調査 | | | | | |
 | サトウキビエキス | 未調査 | | | | | |
 | サボンソウエキス | 未調査 | | | | | |
-| サリチル酸亜鉛 | 未調査 | | | | | |
+| サリチル酸亜鉛 | 解説追加済み | 微生物の増殖抑制 | https://cosmileeurope.eu/inci/detail/17143/zinc-salicylate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | 酸化クロム | 解説追加済み | 緑色の着色 | https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://cosmileeurope.eu/inci/detail/3298/ci-77288/ | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
-| 酸化スズ | 未調査 | | | | | |
+| 酸化スズ | 解説追加済み | 不透明化・基剤 | https://cosmileeurope.eu/inci/detail/16202/tin-oxide/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | 酸化鉄 | 解説追加済み | 着色・色味の調整 | https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
-| 酸化マグネシウム | 未調査 | | | | | |
+| 酸化マグネシウム | 解説追加済み | 吸収・pH調整 | https://cosmileeurope.eu/inci/detail/8548/magnesium-oxide/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | サンシュユ果実エキス | 未調査 | | | | | |
 | サンショウエキス | 未調査 | | | | | |
 | ジ(カプリル酸/カプリン酸)プロパンジオール | 未調査 | | | | | |
@@ -216,7 +216,7 @@
 | ジイソステアリン酸グリセリル | 解説追加済み | 肌をやわらかく保つ | https://pubmed.ncbi.nlm.nih.gov/18273450/ | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ジイソステアリン酸ポリエチレングリコール | 解説追加済み | 乳化・可溶化 | https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
 | ジイソステアリン酸ポリグリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
-| ジエチルアミノヒドロキシベンゾイル安息香酸ヘキシル | 未調査 | | | | | |
+| ジエチルアミノヒドロキシベンゾイル安息香酸ヘキシル | 解説追加済み | 紫外線吸収（UVA） | https://cosmileeurope.eu/inci/detail/4397/diethylamino-hydroxybenzoyl-hexyl-benzoate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | ジェランガム | 解説追加済み | 増粘・乳化安定 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | ジオレイン酸ポリグリセリル-10 | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ジオレス-8リン酸ナトリウム | 未調査 | | | | | |
@@ -229,7 +229,7 @@
 | シクロメチコン | 解説追加済み | 感触調整・溶剤 | https://cir-reports.cir-safety.org/view-attachment/?id=dfd2fe01-8d74-ec11-8943-0022482f06a6 | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | シスツスモンスペリエンシス花/葉/茎エキス | 未調査 | | | | | |
 | ジステアリルジモニウムクロリド | 未調査 | | | | | |
-| ジステアリン酸アルミニウム | 未調査 | | | | | |
+| ジステアリン酸アルミニウム | 解説追加済み | 粘度調整・乳化安定化 | https://cosmileeurope.eu/inci/detail/763/aluminum-distearate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | ジステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ジステアリン酸ポリエチレングリコール | 解説追加済み | 乳化・増粘 | https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
 | ジステアルジモニウムヘクトライト | 未調査 | | | | | |
@@ -255,10 +255,10 @@
 | ショ糖脂肪酸エステル | 未調査 | | | | | |
 | シラカバエキス | 未調査 | | | | | |
 | シリコーン樹脂 | 未調査 | | | | | |
-| シリル化処理無水ケイ酸 | 未調査 | | | | | |
+| シリル化処理無水ケイ酸 | 解説追加済み | 粘度調整・粉体の固まり防止 | https://cosmileeurope.eu/inci/detail/14428/silica-silylate/、https://products.evonik.com/assets/n_/us/AEROSIL_R_812_EN_TDS_GEN_52001199_en_US.pdf | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | シロツメクサエキス | 未調査 | | | | | |
 | スイカズラ花エキス | 未調査 | | | | | |
-| 水酸化アルミニウム | 未調査 | | | | | |
+| 水酸化アルミニウム | 解説追加済み | 不透明化・粘度調整 | https://cosmileeurope.eu/inci/detail/767/aluminum-hydroxide/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | 水酸化レシチン | 未調査 | | | | | |
 | スイゼンジノリ多糖体(サクラン) | 解説追加済み | 保湿 | https://www.gsmi.co.jp/product/ | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | 水添ココグリセリル | 未調査 | | | | | |
@@ -351,7 +351,7 @@
 | テトラヒドロキシプロピルエチレンジアミン | 未調査 | | | | | |
 | テトラヒドロテトラメチルシクロテトラシロキサン | 未調査 | | | | | |
 | テトラペプチド-5 | 未調査 | | | | | |
-| デヒドロ酢酸ナトリウム | 未調査 | | | | | |
+| デヒドロ酢酸ナトリウム | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/14746/sodium-dehydroacetate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | テンチャエキス | 未調査 | | | | | |
 | テンニンカ果実エキス | 未調査 | | | | | |
 | ドクダミエキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/6534/houttuynia-cordata-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
@@ -365,7 +365,7 @@
 | トリイソステアリン酸ポリオキシエチレングリセリル | 解説追加済み | 乳化・可溶化 | https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
 | トリイソステアリン酸ポリグリセリル-2 | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | トリイソステアリン酸水添ヒマシ油 | 解説追加済み | 油分・感触の調整 | https://nationalmimatsu.co.jp/product-details-ester1.html | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
-| トリエタノールアミン | 未調査 | | | | | |
+| トリエタノールアミン | 解説追加済み | pH調整・乳化補助 | https://cosmileeurope.eu/inci/detail/16384/triethanolamine/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | トリステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | トリセテアレス-4リン酸 | 未調査 | | | | | |
 | トリプロピレングリコール | 未調査 | | | | | |
@@ -443,7 +443,7 @@
 | フィトスフィンゴシン | 未調査 | | | | | |
 | フェニルアラニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | フェノールスルホン酸ナトリウム | 未調査 | | | | | |
-| フェノキシエタノール | 未調査 | | | | | |
+| フェノキシエタノール | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/11555/phenoxyethanol/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | ブチルカルバミン酸ヨウ化プロピニル | 未調査 | | | | | |
 | ブチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | ブッチャーブルームエキス | 未調査 | | | | | |
@@ -516,7 +516,7 @@
 | ポリオキシプロピレン-2コカミド | 未調査 | | | | | |
 | ポリオキシプロピレンメチルグルコシド | 未調査 | | | | | |
 | ポリクオタニウム-6 | 解説追加済み | 帯電防止・皮膜形成 | https://www.cir-safety.org/sites/default/files/polyqu092021.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
-| ポリクオタニウム-7 | 未調査 | | | | | |
+| ポリクオタニウム-7 | 解説追加済み | 皮膜形成・帯電防止 | https://cosmileeurope.eu/inci/detail/12438/polyquaternium-7/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | ポリクオタニウム-10 | 解説追加済み | 髪の指通り・感触を整える | https://www.dow.com/ja-jp/pdp.ucare-polymer-jr-400.084959z.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリグリセリル-4ラウリルエーテル | 未調査 | | | | | |
 | ポリソルベート65 | 未調査 | | | | | |
@@ -549,7 +549,7 @@
 | メチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | メチルフェニルポリシロキサン | 未調査 | | | | | |
 | メドウフォーム油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| メトキシケイヒ酸エチルヘキシル | 未調査 | | | | | |
+| メトキシケイヒ酸エチルヘキシル | 解説追加済み | 紫外線吸収（UVB） | https://cosmileeurope.eu/inci/detail/5484/ethylhexyl-methoxycinnamate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | メマツヨイグサ種子エキス | 未調査 | | | | | |
 | メリロートエキス | 未調査 | | | | | |
 | モノパルミチン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
@@ -558,7 +558,7 @@
 | ヤシ脂肪酸スクロース | 未調査 | | | | | |
 | ヤシ油アルキルグルコシド | 未調査 | | | | | |
 | ヤシ油脂肪酸N-メチルエタノールアミド | 未調査 | | | | | |
-| ヤシ油脂肪酸ジエタノールアミド | 未調査 | | | | | |
+| ヤシ油脂肪酸ジエタノールアミド | 解説追加済み | 起泡補助・増粘 | https://cosmileeurope.eu/inci/detail/3592/cocamide-dea/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | ヤシ油脂肪酸ポリオキシエチレンソルビタン | 未調査 | | | | | |
 | ユズ果実エキス | 未調査 | | | | | |
 | ユリエキス | 未調査 | | | | | |
@@ -587,12 +587,12 @@
 | ラベンダー花エキス | 未調査 | | | | | |
 | ラベンダー油 | 未調査 | | | | | |
 | リシノレイン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
-| 硫酸アルミニウムカリウム | 未調査 | | | | | |
+| 硫酸アルミニウムカリウム | 解説追加済み | 制汗・収れん | https://cosmileeurope.eu/inci/detail/12604/potassium-alum/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | 硫酸ナトリウム | 解説追加済み | 粘度調整・基剤 | https://cosmileeurope.eu/inci/detail/15123/sodium-sulfate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
-| 硫酸バリウム | 未調査 | | | | | |
-| 硫酸マグネシウム | 未調査 | | | | | |
-| 硫酸亜鉛 | 未調査 | | | | | |
-| 硫酸銅 | 未調査 | | | | | |
+| 硫酸バリウム | 解説追加済み | 白色着色・不透明化 | https://cosmileeurope.eu/inci/detail/1465/barium-sulfate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
+| 硫酸マグネシウム | 解説追加済み | 粘度調整・基剤 | https://cosmileeurope.eu/inci/detail/8562/magnesium-sulfate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
+| 硫酸亜鉛 | 解説追加済み | 収れん | https://cosmileeurope.eu/inci/detail/17146/zinc-sulfate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
+| 硫酸銅 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/3802/copper-sulfate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | リンゴ果実培養細胞エキス | 未調査 | | | | | |
 | リンゴ酸 | 未調査 | | | | | |
 | リンゴ酸ジイソステアリル | 解説追加済み | 肌をやわらかく保つ | https://www.cir-safety.org/sites/default/files/Malate092012rep.pdf#page=9 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
@@ -617,7 +617,7 @@
 | (アクリレーツ/アクリル酸アルキル(C10-30))クロスポリマー | 解説追加済み | 増粘・乳化安定 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (アクリロイルジメチルタウリンアンモニウム/メタクリル酸ベヘネス-25)クロスポリマー | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-hmb | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (エイコサン二酸/テトラデカン二酸)ポリグリセリル-10 | 解説追加済み | 肌の水分蒸発を抑える・髪の感触を整える | https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
-| (カプリル酸/カプリン酸)ヤシアルキル | 未調査 | | | | | |
+| (カプリル酸/カプリン酸)ヤシアルキル | 解説追加済み | エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/3639/coco-caprylate-caprate/ | 2026-12-04 | バッチ14（この変更を含むコミット） | |
 | (ジメチコン/ビニルジメチコン)クロスポリマー | 解説追加済み | 増粘・感触調整 | https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (ジメチルアクリルアミド/アクリロイルジメチルタウリンナトリウム)クロスポリマー | 未調査 | | | | | |
 | (スチレン/ビニルピロリドン)コポリマー | 未調査 | | | | | |
