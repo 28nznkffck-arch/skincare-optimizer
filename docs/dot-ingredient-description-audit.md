@@ -25,13 +25,13 @@
 | アスタキサンチンH | 解説追加済み | 保湿（メーカーの配合例） | https://koseholdings.co.jp/ja/media/2021/08/20210810-.pdf、https://www.nibn.go.jp/eiken/info/pdf/k026.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスパラギン酸 | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | アスパラゴプシスアルマタエキス | 解説追加済み | 整肌 | https://www.cir-safety.org/sites/default/files/redalg032021TR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
-| アスペルギルス/ツバキ種子発酵エキス液 | 解説追加済み | 保湿 | https://www.nite.go.jp/data/000123350.pdf#page=89、https://www.shiseido.co.jp/aqua/aquawellness/aqualotion/ | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| アスペルギルス/ツバキ種子発酵エキス液 | 解説追加済み | 保湿 | https://www.nite.go.jp/data/000123350.pdf#page=89、https://www.shiseido.co.jp/aqua/aquawellness/aqualotion/ | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | アセチルヒドロキシプロリン | 解説追加済み | 保湿 | https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_23.html、https://www.shinwa-seiyaku.co.jp/product/ahyplena_liposome_beautycream/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
-| アセチルヘキサペプチド-8 | 解説追加済み | 整肌 | https://www.lubrizol.com/-/media/Lubrizol/Personal-Care/Documents/Literature/Argireline-YOUth_E_23A.pdf | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| アセロラ果実エキス | 解説追加済み | 保湿 | https://www.kohgendo.com/brand/the_skinwake/ | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| アッケシソウエキス | 解説追加済み | 保湿・整肌 | https://technoble.co.jp/catalog/products/detail/90 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| アデノシン | 解説追加済み | 整肌 | https://pubmed.ncbi.nlm.nih.gov/38146080/、https://pubmed.ncbi.nlm.nih.gov/18489289/ | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| アボカドエキス | 解説追加済み | 保湿 | https://www.ichimaru.co.jp/cosmetics/179 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| アセチルヘキサペプチド-8 | 解説追加済み | 整肌 | https://www.lubrizol.com/-/media/Lubrizol/Personal-Care/Documents/Literature/Argireline-YOUth_E_23A.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| アセロラ果実エキス | 解説追加済み | 保湿 | https://www.kohgendo.com/brand/the_skinwake/ | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| アッケシソウエキス | 解説追加済み | 保湿・整肌 | https://technoble.co.jp/catalog/products/detail/90 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| アデノシン | 解説追加済み | 整肌 | https://pubmed.ncbi.nlm.nih.gov/38146080/、https://pubmed.ncbi.nlm.nih.gov/18489289/ | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| アボカドエキス | 解説追加済み | 保湿 | https://www.ichimaru.co.jp/cosmetics/179 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | アマニ脂肪酸カプリリルグリコール | 未調査 | | | | | |
 | アミノプロピルジメチコン | 未調査 | | | | | |
 | アミノメチルプロパノール | 未調査 | | | | | |
@@ -101,7 +101,7 @@
 | オクラ果実エキス | 未調査 | | | | | |
 | オドリコソウエキス | 未調査 | | | | | |
 | オノニスエキス | 未調査 | | | | | |
-| オリーブ油脂肪酸ソルビタン | 解説追加済み | 乳化安定・肌をやわらかく保つ | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| オリーブ油脂肪酸ソルビタン | 解説追加済み | 乳化安定・肌をやわらかく保つ | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | オリーブ葉エキス | 未調査 | | | | | |
 | オリゴペプチド-24 | 未調査 | | | | | |
 | オリザノール | 未調査 | | | | | |
@@ -210,7 +210,7 @@
 | サンシュユ果実エキス | 未調査 | | | | | |
 | サンショウエキス | 未調査 | | | | | |
 | ジ(カプリル酸/カプリン酸)プロパンジオール | 未調査 | | | | | |
-| ジ(カプリル酸/カプリン酸)プロピレングリコール | 解説追加済み | 肌の水分蒸発を抑える | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ジ(カプリル酸/カプリン酸)プロピレングリコール | 解説追加済み | 肌の水分蒸発を抑える | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | シア脂油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | ジイソステアリン酸グリセリル | 未調査 | | | | | |
 | ジイソステアリン酸ポリエチレングリコール | 未調査 | | | | | |
@@ -220,8 +220,8 @@
 | ジオレイン酸ポリグリセリル-10 | 未調査 | | | | | |
 | ジオレス-8リン酸ナトリウム | 未調査 | | | | | |
 | ジカプリリルエーテル | 未調査 | | | | | |
-| ジカプリン酸ネオペンチルグリコール | 解説追加済み | 油分の感触を調整 | https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/559/~/vistanol-npgc | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| ジカプリン酸プロピレングリコール | 解説追加済み | 肌の水分蒸発を抑える・乳化 | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ジカプリン酸ネオペンチルグリコール | 解説追加済み | 油分の感触を調整 | https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/559/~/vistanol-npgc | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| ジカプリン酸プロピレングリコール | 解説追加済み | 肌の水分蒸発を抑える・乳化 | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ジカプリン酸ポリグリセリル-6 | 未調査 | | | | | |
 | シクロデキストリン | 未調査 | | | | | |
 | シクロヘキサンジカルボン酸ビスエトキシジグリコール | 未調査 | | | | | |
@@ -229,7 +229,7 @@
 | シスツスモンスペリエンシス花/葉/茎エキス | 未調査 | | | | | |
 | ジステアリルジモニウムクロリド | 未調査 | | | | | |
 | ジステアリン酸アルミニウム | 未調査 | | | | | |
-| ジステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ジステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ジステアリン酸ポリエチレングリコール | 未調査 | | | | | |
 | ジステアルジモニウムヘクトライト | 未調査 | | | | | |
 | システイン | 未調査 | | | | | |
@@ -295,8 +295,8 @@
 | セイヨウシロヤナギ樹皮エキス | 未調査 | | | | | |
 | セイヨウニワトコエキス | 未調査 | | | | | |
 | セイヨウネズ果実エキス | 未調査 | | | | | |
-| セスキイソステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| セスキオレイン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| セスキイソステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| セスキオレイン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | セタノール | 未調査 | | | | | |
 | セチルエステルズ | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セチルジメチルブチル | 未調査 | | | | | |
@@ -365,7 +365,7 @@
 | トリイソステアリン酸ポリグリセリル-2 | 未調査 | | | | | |
 | トリイソステアリン酸水添ヒマシ油 | 未調査 | | | | | |
 | トリエタノールアミン | 未調査 | | | | | |
-| トリステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| トリステアリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | トリセテアレス-4リン酸 | 未調査 | | | | | |
 | トリプロピレングリコール | 未調査 | | | | | |
 | トリベヘン酸グリセリル | 未調査 | | | | | |
@@ -454,7 +454,7 @@
 | フルクトース | 未調査 | | | | | |
 | プルラン | 未調査 | | | | | |
 | プロピルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| プロピレングリコール | 解説追加済み | 保湿・溶剤 | https://www.dow.com/en-us/pdp.propylene-glycol-cosmetic-grade-jsqi.385174z.html | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| プロピレングリコール | 解説追加済み | 保湿・溶剤 | https://www.dow.com/en-us/pdp.propylene-glycol-cosmetic-grade-jsqi.385174z.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | プロポリスエキス | 未調査 | | | | | |
 | プロリン | 未調査 | | | | | |
 | ヘーゼルナッツ油 | 未調査 | | | | | |
@@ -514,12 +514,12 @@
 | ポリオキシブチレンポリグリセリンステアリルエーテル | 未調査 | | | | | |
 | ポリオキシプロピレン-2コカミド | 未調査 | | | | | |
 | ポリオキシプロピレンメチルグルコシド | 未調査 | | | | | |
-| ポリクオタニウム-6 | 解説追加済み | 帯電防止・皮膜形成 | https://www.cir-safety.org/sites/default/files/polyqu092021.pdf | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ポリクオタニウム-6 | 解説追加済み | 帯電防止・皮膜形成 | https://www.cir-safety.org/sites/default/files/polyqu092021.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリクオタニウム-7 | 未調査 | | | | | |
-| ポリクオタニウム-10 | 解説追加済み | 髪の指通り・感触を整える | https://www.dow.com/ja-jp/pdp.ucare-polymer-jr-400.084959z.html | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ポリクオタニウム-10 | 解説追加済み | 髪の指通り・感触を整える | https://www.dow.com/ja-jp/pdp.ucare-polymer-jr-400.084959z.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリグリセリル-4ラウリルエーテル | 未調査 | | | | | |
 | ポリソルベート65 | 未調査 | | | | | |
-| ポリビニルアルコール | 解説追加済み | 皮膜形成・増粘 | https://www.m-chemical.co.jp/products/departments/mcc/food/product/1205825_9356.html | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ポリビニルアルコール | 解説追加済み | 皮膜形成・増粘 | https://www.m-chemical.co.jp/products/departments/mcc/food/product/1205825_9356.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ポリプロピレングリコール | 未調査 | | | | | |
 | ポリメタクリル酸メチル | 未調査 | | | | | |
 | ポリメタクリロイルオキシエチルホスホリルコリン液 | 未調査 | | | | | |
@@ -551,7 +551,7 @@
 | メトキシケイヒ酸エチルヘキシル | 未調査 | | | | | |
 | メマツヨイグサ種子エキス | 未調査 | | | | | |
 | メリロートエキス | 未調査 | | | | | |
-| モノパルミチン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| モノパルミチン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | モモ葉エキス | 未調査 | | | | | |
 | ヤシ脂肪酸アルギニン | 未調査 | | | | | |
 | ヤシ脂肪酸スクロース | 未調査 | | | | | |
@@ -570,8 +570,8 @@
 | ラウリルグルコシド | 未調査 | | | | | |
 | ラウリル硫酸ナトリウム | 未調査 | | | | | |
 | ラウリン酸グリセリル | 未調査 | | | | | |
-| ラウリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ05（この変更を含むコミット） | |
-| ラウリン酸プロピレングリコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | バッチ05（この変更を含むコミット） | |
+| ラウリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
+| ラウリン酸プロピレングリコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ラウリン酸ポリエチレングリコール-80ソルビタン | 未調査 | | | | | |
 | ラウリン酸ミリスチン酸ジエタノールアミド | 未調査 | | | | | |
 | ラウレス硫酸ナトリウム | 未調査 | | | | | |
