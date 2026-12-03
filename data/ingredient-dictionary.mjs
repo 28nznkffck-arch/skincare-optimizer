@@ -59,6 +59,25 @@ const uses={
 
 // 共通の原料群の説明だけでは分かりにくいものは、成分ごとに用途を書く。
 const specific={
+  "MA・ジイソブチレン共重合体ナトリウム液":{"use":"皮膜形成","summary":"無水マレイン酸（MA）とジイソブチレンをつないで作った高分子を、ナトリウム塩の水溶液にした原料です。化粧品では塗布した表面に薄い膜を作るために用いられます。","refs":[{"label":"PMDA掲載の医薬部外品原料規格：成分の定義","url":"https://www.pmda.go.jp/files/000240227.pdf#page=2819"},{"label":"欧州委員会：化粧品成分インベントリの用途","url":"https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out123cm_en.pdf#page=378"}]},
+  "液化石油ガス":{"use":"噴射剤","summary":"LPGと略されるガスの混合物で、エアゾール容器から内容物を霧や泡として押し出すための噴射剤に使われます。肌に残して働かせる目的の成分ではありません。","refs":[{"label":"欧州特許庁 EP4331685A1：エアゾール化粧料での用途例","url":"https://patentimages.storage.googleapis.com/e9/dd/54/0b8de2299ab620/EP4331685A1.pdf#page=6"}]},
+  "パラフィン":{"use":"硬さ・粘度調整","summary":"石油から精製する固体の炭化水素の混合物です。油性の化粧品に硬さを出し、形やとろみを調整するために用いられます。液状の流動パラフィンとは性状が異なります。","refs":[{"label":"COSMILE Europe：PARAFFIN","url":"https://cosmileeurope.eu/inci/detail/18766/paraffin/"}]},
+  "ブチルカルバミン酸ヨウ化プロピニル":{"use":"防腐","summary":"ヨウ素を含む有機化合物で、IPBCとも呼ばれます。化粧品の中でカビなどの微生物が増えにくくなるように使われます。","refs":[{"label":"COSMILE Europe：IODOPROPYNYL BUTYLCARBAMATE","url":"https://cosmileeurope.eu/inci/detail/7307/iodopropynyl-butylcarbamate/"}]},
+  "ラウリルグルコシド":{"use":"洗浄","summary":"糖の一種のグルコースとラウリルアルコールを結びつけた界面活性剤です。肌や髪の表面の油汚れを水になじませ、すすぎやすくするために使われます。","refs":[{"label":"COSMILE Europe：LAURYL GLUCOSIDE","url":"https://cosmileeurope.eu/inci/detail/8133/lauryl-glucoside/"}]},
+  "ラウラミドプロピルベタイン":{"use":"洗浄・起泡補助","summary":"脂肪酸の一種のラウリン酸に由来する部分と、水になじむベタイン型の部分を持つ界面活性剤です。洗浄製品で油汚れをすすぎやすくし、泡立ちを助けます。","refs":[{"label":"COSMILE Europe：LAURAMIDOPROPYL BETAINE","url":"https://cosmileeurope.eu/inci/detail/8005/lauramidopropyl-betaine/"}]},
+  "ラウラミンオキシド":{"use":"洗浄・起泡補助","summary":"油になじむラウリル基と、水になじむアミンオキシド部分を持つ界面活性剤です。洗浄料で油汚れを落としやすくし、他の洗浄成分と組み合わせて泡立ちやとろみを整えます。","refs":[{"label":"COSMILE Europe：LAURAMINE OXIDE","url":"https://cosmileeurope.eu/inci/detail/8012/lauramine-oxide/"}]},
+  "ラウロイルリシン":{"use":"整肌・粘度調整","summary":"脂肪酸のラウリン酸と、アミノ酸のリシンを結びつけた成分です。肌の状態を整える用途のほか、製品の粘度を調整する用途があります。","refs":[{"label":"COSMILE Europe：LAUROYL LYSINE","url":"https://cosmileeurope.eu/inci/detail/8096/lauroyl-lysine/"}]},
+  "ポリソルベート65":{"use":"乳化","summary":"糖アルコールに由来するソルビタンを基に、水になじむ鎖と脂肪酸を組み合わせた界面活性剤です。製品中で油分と水分が分かれにくいように混ぜるために使われます。","refs":[{"label":"COSMILE Europe：POLYSORBATE 65","url":"https://cosmileeurope.eu/inci/detail/12496/polysorbate-65/"}]},
+  "(C12-20)アルキルグルコシド":{"use":"乳化・洗浄","summary":"炭素数12～20の脂肪族アルコールに、糖の一種のグルコースを結びつけた界面活性剤です。製品の水分と油分を混ぜるほか、洗い流す製品の洗浄にも使われます。","refs":[{"label":"COSMILE Europe：C12 20 ALKYL GLUCOSIDE","url":"https://cosmileeurope.eu/inci/detail/2189/c12-20-alkyl-glucoside/"}]},
+  "(C20-40)パレス-10":{"use":"乳化・洗浄","summary":"炭素数20～40のアルコールに、水になじむポリオキシエチレン鎖を結びつけた界面活性剤です。油分と水分の乳化や、汚れをすすぎやすくする洗浄用途に使われます。","refs":[{"label":"COSMILE Europe：C20 40 PARETH 10","url":"https://cosmileeurope.eu/inci/detail/2258/c20-40-pareth-10/"}]},
+  "水添レシチン":{"use":"乳化・整肌","summary":"リン脂質を含むレシチンに水素を付加して加工した成分です。水になじむ部分と油になじむ部分を持つため、製品中で油と水を乳化するために使われます。","refs":[{"label":"COSMILE Europe：HYDROGENATED LECITHIN","url":"https://cosmileeurope.eu/inci/detail/6653/hydrogenated-lecithin/"}]},
+  "水酸化レシチン":{"use":"乳化・整肌","summary":"レシチンに水酸基を加えた原料です。水と油の両方になじむ性質を利用して乳化に使われます。レシチンに水素を加えた水添レシチンとは加工が異なります。","refs":[{"label":"COSMILE Europe：HYDROXYLATED LECITHIN","url":"https://cosmileeurope.eu/inci/detail/7124/hydroxylated-lecithin/"}]},
+  "ラウリン酸ポリエチレングリコール-80ソルビタン":{"use":"洗浄","summary":"ソルビタンにラウリン酸と、水になじむポリオキシエチレン鎖を結びつけた成分です。洗い流す製品で、皮脂などの油分がすすぎの水になじむようにするために用いられます。","refs":[{"label":"COSMILE Europe：PEG 80 SORBITAN LAURATE","url":"https://cosmileeurope.eu/inci/detail/11128/peg-80-sorbitan-laurate/"}]},
+  "ポリオキシプロピレン-2コカミド":{"use":"洗浄・粘度調整","summary":"ヤシ油脂肪酸に由来するコカミドに、ポリオキシプロピレン鎖を付けた成分です。洗い流す製品で油汚れをすすぎやすくしたり、液のとろみを調整したりします。","refs":[{"label":"COSMILE Europe：PPG 2 COCAMIDE","url":"https://cosmileeurope.eu/inci/detail/12907/ppg-2-cocamide/"}]},
+  "ポリオキシエチレンセテアリルエーテル":{"use":"乳化・洗浄","summary":"セチルアルコールとステアリルアルコールの混合物に、水になじむポリオキシエチレン鎖を結びつけた成分です。例えばセテアレス-20は、油と水を乳化したり、洗浄を助けたりするために使われます。","refs":[{"label":"COSMILE Europe：CETEARETH 20","url":"https://cosmileeurope.eu/inci/detail/2865/ceteareth-20/"}]},
+  "ヤシ油脂肪酸N-メチルエタノールアミド":{"use":"起泡補助・粘度調整","summary":"ヤシ油の脂肪酸とN-メチルエタノールアミンを結びつけた成分です。洗い流す製品で泡立ちを助け、液のとろみを調整する目的で使われます。","refs":[{"label":"COSMILE Europe：COCAMIDE METHYL MEA","url":"https://cosmileeurope.eu/inci/detail/3595/cocamide-methyl-mea/"}]},
+  "ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム":{"use":"紫外線吸収・光安定化","summary":"ベンゾフェノン系の紫外線吸収剤に、水になじみやすいスルホン酸ナトリウムの部分が付いた成分です。紫外線を吸収し、製品が光で変化しにくくなるようにする用途もあります。","refs":[{"label":"COSMILE Europe：BENZOPHENONE 5","url":"https://cosmileeurope.eu/inci/detail/1579/benzophenone-5/"}]},
+  "ヤシ油アルキルグルコシド":{"use":"洗浄・起泡","summary":"ヤシ油由来の脂肪族アルコールとグルコースを結びつけた界面活性剤です。皮脂などの油分を水で落としやすくし、洗顔料やシャンプーの泡立ちを助けます。","refs":[{"label":"COSMILE Europe：COCO GLUCOSIDE","url":"https://cosmileeurope.eu/inci/detail/3641/coco-glucoside/"}]},
   "ヒドロキシエチルウレア":{"use":"保湿","summary":"尿素の構造に水となじむヒドロキシエチル基を加えた誘導体です。水分を引きつけて保ち、肌の乾燥を防ぐために使われます。尿素そのものとは別の原料です。","refs":[{"label":"COSMILE Europe：HYDROXYETHYL UREA","url":"https://cosmileeurope.eu/inci/detail/7106/hydroxyethyl-urea/"}]},
   "ヒドロキシプロピルグアーガム":{"use":"増粘・乳化安定化","summary":"グアー豆の種子から得るグアーガムを加工した多糖類です。製品にとろみをつけたり、乳液などで水と油の混ざった状態を保ったりするために使われます。","refs":[{"label":"COSMILE Europe：HYDROXYPROPYL GUAR","url":"https://cosmileeurope.eu/inci/detail/7166/hydroxypropyl-guar/"}]},
   "ヒドロキシプロピルデンプン":{"use":"粘度調整","summary":"デンプンにヒドロキシプロピル基を付けた加工デンプンです。液状の化粧品にとろみをつけるなど、製品の粘度を整えて扱いやすくする目的に使われます。","refs":[{"label":"COSMILE Europe：HYDROXYPROPYL STARCH","url":"https://cosmileeurope.eu/inci/detail/7176/hydroxypropyl-starch/"}]},
@@ -790,7 +809,7 @@ const reviewedLabels = {
   'オリーブ油脂肪酸セテアリル':{use:'乳化',summary:'オリーブ油由来の脂肪酸とセテアリルアルコールのエステルです。混合原料に記された「オリーブ油脂肪酸セトステアリル」も含みます。',refs:[oliveMixture]},
   'オリーブ油脂肪酸ソルビット':{use:'混合乳化剤の構成成分',summary:'ロート製薬の2品にあるオリーブ油由来の混合乳化剤の構成成分です。選択名には、原料表示に記された「ソルビット」を用いています。',refs:[oliveMixture]},
   'カルボマー':{refs:[bloomioCream,bloomioSeparated]},
-  '(C13,14)イソパラフィン':{refs:[bloomioCream,bloomioSeparated]},
+  '(C13,14)イソパラフィン':{use:"溶剤・エモリエント（肌を柔らかく保つ）",summary:"炭素数13～14の枝分かれした炭化水素の混合物です。油になじむ成分を溶かして混ぜやすくするほか、製品ののびを整え、肌を柔らかく保つ目的で配合されます。",refs:[{"label": "COSMILE Europe：C13 14 ISOPARAFFIN", "url": "https://cosmileeurope.eu/inci/detail/2193/c13-14-isoparaffin/"},bloomioCream,bloomioSeparated]},
 };
 for(const [name,{refs,...details}] of Object.entries(reviewedLabels)){
   const prior=specific[name]||{};
