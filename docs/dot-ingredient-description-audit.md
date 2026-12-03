@@ -3,8 +3,8 @@
 - 基点: `54c0e5da1fd868cda3afd58f15c567b4969af75a`（v0.9.44）
 - 開始日: 2026-12-04（日本時間）
 - 対象: 男女両カタログを現行の `dictionaryForCatalog()` で展開した959項目のうち、用途が未確認だった643項目。既存解説316項目は維持。
-- 内訳: 未調査410 / 調査中0 / 解説追加済み233 / 判断保留0
-- 並び: 現行の成分索引と同じ順。次回は未調査先頭のエナンチアクロランタ樹皮エキスから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
+- 内訳: 未調査387 / 調査中0 / 解説追加済み256 / 判断保留0
+- 並び: 現行の成分索引と同じ順。次回は未調査先頭のN-オクタノイルグリシンから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
 - 出典校正: バッチ04のアジピン酸・コハク酸ジエチルヘキシル・セバシン酸ジイソプロピル・アスパラゴプシスアルマタエキスについて、審議段階の資料から同じ定義・用途を確認した最終報告へリンクを更新。解説本文は不変。
 - 基点検証: `npm test` 187件合格（カタログ、成分監査、解説生成物検証を含む）。
 - デプロイ: READMEがGitHub Pagesの公開元としてmainのルートを指定。公開デプロイ履歴の取得分はmainのみ、基点にはリポジトリ内のデプロイワークフローなし。設定は変更しない。
@@ -81,7 +81,7 @@
 | エチルセルロース | 解説追加済み | 皮膜形成・粘度調整 | https://cosmileeurope.eu/inci/detail/5430/ethylcellulose/ | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | エチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | エチレンジアミンジコハク酸三ナトリウム | 解説追加済み | キレート（金属イオンをとらえる） | https://cosmileeurope.eu/inci/detail/16590/trisodium-ethylenediamine-disuccinate/ | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
-| エナンチアクロランタ樹皮エキス | 未調査 | | | | | |
+| エナンチアクロランタ樹皮エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/5234/enantia-chlorantha-bark-extract/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | N-オクタノイルグリシン | 未調査 | | | | | |
 | n-オクチルシリル化ベンガラ | 解説追加済み | 赤系の着色・顔料の分散 | https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8、https://miyoshiamerica.com/products/alt-treatment/、https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | n-オクチルシリル化黒酸化鉄 | 解説追加済み | 暗い色の着色・顔料の分散 | https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8、https://miyoshiamerica.com/products/alt-treatment/、https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
@@ -89,8 +89,8 @@
 | N-ラウロイル-L-グルタミン酸ジ(コレステリル・ベヘニル・オクチルドデシル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | MA・ジイソブチレン共重合体ナトリウム液 | 未調査 | | | | | |
 | 塩化アルキルトリメチルアンモニウム | 未調査 | | | | | |
-| 塩化カリウム | 未調査 | | | | | |
-| 塩化亜鉛 | 未調査 | | | | | |
+| 塩化カリウム | 解説追加済み | 粘度調整 | https://cosmileeurope.eu/inci/detail/12641/potassium-chloride/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
+| 塩化亜鉛 | 解説追加済み | 収れん | https://cosmileeurope.eu/inci/detail/17098/zinc-chloride/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | エンテロコッカスフェカリス | 未調査 | | | | | |
 | 黄酸化鉄 | 解説追加済み | 黄色系の着色 | https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | オオアザミ果実エキス | 未調査 | | | | | |
@@ -106,7 +106,7 @@
 | オリーブ葉エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/9694/olea-europaea-leaf-extract/ | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | オリゴペプチド-24 | 未調査 | | | | | |
 | オリザノール | 未調査 | | | | | |
-| オレアノール酸 | 未調査 | | | | | |
+| オレアノール酸 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/9720/oleanolic-acid/、https://www.ebi.ac.uk/chebi/CHEBI:37659 | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | オレイン酸(トリエチレングリコール/プロピレングリコール) | 未調査 | | | | | |
 | オレイン酸エチル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.crodabeauty.com/en-gb/products/product/507-crodamol_1_eo | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | オレイン酸オレイル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
@@ -115,7 +115,7 @@
 | オレイン酸デシル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | オレイン酸フィトステリル | 解説追加済み | 肌をやわらかく保つ | https://feelherb.s-herb.com/component_dictionary/c10050/、https://www.pmda.go.jp/files/000240227.pdf#page=825 | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | オレイン酸ポリオキシエチレン(6)ソルビタン | 解説追加済み | 乳化 | https://cosmileeurope.eu/inci/detail/10975/peg-6-sorbitan-oleate/ | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
-| オレフィン(C14-16)スルホン酸ナトリウム | 未調査 | | | | | |
+| オレフィン(C14-16)スルホン酸ナトリウム | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/14614/sodium-c14-16-olefin-sulfonate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | オレンジラフィー油 | 未調査 | | | | | |
 | オレンジ果実エキス | 未調査 | | | | | |
 | オレンジ果皮油 | 未調査 | | | | | |
@@ -170,7 +170,7 @@
 | グルコシルルチン | 未調査 | | | | | |
 | グルコマンナン | 未調査 | | | | | |
 | グルコン酸亜鉛 | 未調査 | | | | | |
-| グルタミン酸ジ酢酸四ナトリウム | 未調査 | | | | | |
+| グルタミン酸ジ酢酸四ナトリウム | 解説追加済み | キレート | https://cosmileeurope.eu/inci/detail/17638/tetrasodium-glutamate-diacetate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | クロルヒドロキシアルミニウム | 未調査 | | | | | |
 | クロルフェネシン | 未調査 | | | | | |
 | クロレラエキス | 未調査 | | | | | |
@@ -184,9 +184,9 @@
 | 香料 | 未調査 | | | | | |
 | コーン油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | コカミドプロピルベタイン | 未調査 | | | | | |
-| ココイルアラニンナトリウム | 未調査 | | | | | |
+| ココイルアラニンナトリウム | 解説追加済み | 洗浄・起泡 | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMILITE-ACS-12-E-200729.pdf | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ココイルアルギニンエチルPCA | 未調査 | | | | | |
-| ココイルイセチオン酸ナトリウム | 未調査 | | | | | |
+| ココイルイセチオン酸ナトリウム | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/14723/sodium-cocoyl-isethionate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | コハク酸ジエチルヘキシル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://journals.sagepub.com/doi/full/10.1177/1091581812447203、https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | コハク酸ジエトキシエチル | 解説追加済み | 製品の油分を構成する | https://www.pmda.go.jp/files/000240227.pdf#page=1199、https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf#page=9 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | コムギ胚芽油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
@@ -289,10 +289,10 @@
 | ステアリン酸マグネシウム | 未調査 | | | | | |
 | ステアリン酸水添ヒマシ油 | 解説追加済み | 油分に硬さや粘りを付ける | https://nationalmimatsu.co.jp/product-details-ester1.html | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | ステアロイルオキシステアリン酸イソセチル | 未調査 | | | | | |
-| ステアロイルメチルタウリンナトリウム | 未調査 | | | | | |
+| ステアロイルメチルタウリンナトリウム | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/14939/sodium-methyl-stearoyl-taurate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | スピルリナプラテンシスエキス | 未調査 | | | | | |
 | スフィンゴモナスエキス | 未調査 | | | | | |
-| スルホコハク酸セテアリル二ナトリウム | 未調査 | | | | | |
+| スルホコハク酸セテアリル二ナトリウム | 解説追加済み | 洗浄・起泡・乳化 | https://cosmileeurope.eu/inci/detail/4909/disodium-cetearyl-sulfosuccinate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | セイヨウシロヤナギ樹皮エキス | 未調査 | | | | | |
 | セイヨウニワトコエキス | 未調査 | | | | | |
 | セイヨウネズ果実エキス | 未調査 | | | | | |
@@ -302,7 +302,7 @@
 | セチルエステルズ | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セチルジメチルブチル | 未調査 | | | | | |
 | セチルポリエチレングリコール/ポリオキシプロピレン-10/1ジメチコン | 解説追加済み | 乳化 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
-| セチル硫酸ナトリウム | 未調査 | | | | | |
+| セチル硫酸ナトリウム | 解説追加済み | 洗浄・乳化 | https://cosmileeurope.eu/inci/detail/14674/sodium-cetyl-sulfate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | セテアリルアルコール | 解説追加済み | 油性の基剤 | https://chemical.kao.com/ja/products/B0002289_ja/ | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | セテアリルグルコシド | 未調査 | | | | | |
 | セテアレス-60ミリスチルグリコール | 未調査 | | | | | |
@@ -328,7 +328,7 @@
 | タマリンドシードガム | 解説追加済み | 増粘・泡の感触調整 | https://www.glyloid.com/report/kiso_1/ | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | タルク | 未調査 | | | | | |
 | 炭酸ジアルキル(14,15) | 解説追加済み | 製品の油分を構成する | https://www.mhlw.go.jp/content/001455270.pdf#page=1769、https://patents.google.com/patent/JP7907037B2/en | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
-| 炭酸ナトリウム | 未調査 | | | | | |
+| 炭酸ナトリウム | 解説追加済み | pH調整 | https://cosmileeurope.eu/inci/detail/14651/sodium-carbonate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | チアシード油 | 未調査 | | | | | |
 | チオタウリン | 未調査 | | | | | |
 | チャ種子油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
@@ -401,7 +401,7 @@
 | パルミチン酸グリコール | 未調査 | | | | | |
 | パルミチン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | パルミチン酸デキストリン | 未調査 | | | | | |
-| パルミトイルサルコシンナトリウム | 未調査 | | | | | |
+| パルミトイルサルコシンナトリウム | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/15002/sodium-palmitoyl-sarcosinate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | パルミトイルテトラペプチド-7 | 未調査 | | | | | |
 | パルミトイルトリペプチド-1 | 未調査 | | | | | |
 | バンブサアルンジナセア茎 | 未調査 | | | | | |
@@ -437,7 +437,7 @@
 | ピログルタミン酸イソステアリン酸ポリオキシエチレン水添ヒマシ油 | 未調査 | | | | | |
 | ピロリドンカルボン酸 | 未調査 | | | | | |
 | ピロロキノリンジオントリカルボン酸二ナトリウム | 未調査 | | | | | |
-| ピロ亜硫酸ナトリウム | 未調査 | | | | | |
+| ピロ亜硫酸ナトリウム | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/14925/sodium-metabisulfite/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ビワ葉エキス | 未調査 | | | | | |
 | フィトグリコーゲン | 未調査 | | | | | |
 | フィトスフィンゴシン | 未調査 | | | | | |
@@ -466,7 +466,7 @@
 | ベヘン酸グリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/glyest122015FAR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ペポカボチャ種子油 | 未調査 | | | | | |
 | ベンガラ | 未調査 | | | | | |
-| ペンテト酸5ナトリウム | 未調査 | | | | | |
+| ペンテト酸5ナトリウム | 解説追加済み | キレート | https://cosmileeurope.eu/inci/detail/11412/pentasodium-pentetate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ホオノキ抽出液 | 未調査 | | | | | |
 | ホスホリルオリゴ糖カルシウム | 未調査 | | | | | |
 | ボタンエキス | 未調査 | | | | | |
@@ -536,10 +536,10 @@
 | ミリスチン酸オクチルドデシル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ミリスチン酸ポリグリセリル-10 | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ミリスチン酸ミリスチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
-| ミリストイルメチルタウリンナトリウム | 未調査 | | | | | |
-| 無水亜硫酸ナトリウム | 未調査 | | | | | |
+| ミリストイルメチルタウリンナトリウム | 解説追加済み | 洗浄・起泡 | https://www.nikkol.cn/index.asp?categoryid=73&id=420&page=details | 2026-12-04 | バッチ12（この変更を含むコミット） | |
+| 無水亜硫酸ナトリウム | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/15126/sodium-sulfite/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ムラサキ根エキス | 未調査 | | | | | |
-| メタリン酸ナトリウム | 未調査 | | | | | |
+| メタリン酸ナトリウム | 解説追加済み | キレート・pHの安定化 | https://cosmileeurope.eu/inci/detail/14926/sodium-metaphosphate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | メチオニン | 未調査 | | | | | |
 | メチコン | 解説追加済み | 粉体の表面を水になじみにくくする | https://www.shinetsusilicone-global.com/guide/cosme/products/kf-99-p/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | メチル・トリフロロプロピルシクロポリシロキサン | 未調査 | | | | | |
@@ -567,15 +567,15 @@
 | ラウラミドプロピルベタイン | 未調査 | | | | | |
 | ラウラミンオキシド | 未調査 | | | | | |
 | ラウリルグリコール酢酸ナトリウム | 未調査 | | | | | |
-| ラウリルグルコースカルボン酸ナトリウム | 未調査 | | | | | |
+| ラウリルグルコースカルボン酸ナトリウム | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/14902/sodium-lauryl-glucose-carboxylate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ラウリルグルコシド | 未調査 | | | | | |
-| ラウリル硫酸ナトリウム | 未調査 | | | | | |
+| ラウリル硫酸ナトリウム | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/14906/sodium-lauryl-sulfate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ラウリン酸グリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/glyest122015FAR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ラウリン酸ソルビタン | 解説追加済み | 乳化 | https://cir-reports.cir-safety.org/view-attachment/?id=f1eeb9a7-8e74-ec11-8943-0022482f06a6 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ラウリン酸プロピレングリコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | ラウリン酸ポリエチレングリコール-80ソルビタン | 未調査 | | | | | |
 | ラウリン酸ミリスチン酸ジエタノールアミド | 未調査 | | | | | |
-| ラウレス硫酸ナトリウム | 未調査 | | | | | |
+| ラウレス硫酸ナトリウム | 解説追加済み | 洗浄・起泡 | https://cosmileeurope.eu/inci/detail/14857/sodium-laureth-sulfate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | ラウロイルグルタミン酸ジ(オクチルドデシル/フィトステリル/ベヘニル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | ラウロイルグルタミン酸ジ(コレステリル・オクチルドデシル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | ラウロイルグルタミン酸ジ(フィトステリル/オクチルドデシル) | 解説追加済み | 肌をやわらかく保つ | https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
@@ -588,7 +588,7 @@
 | ラベンダー油 | 未調査 | | | | | |
 | リシノレイン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | 硫酸アルミニウムカリウム | 未調査 | | | | | |
-| 硫酸ナトリウム | 未調査 | | | | | |
+| 硫酸ナトリウム | 解説追加済み | 粘度調整・基剤 | https://cosmileeurope.eu/inci/detail/15123/sodium-sulfate/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | 硫酸バリウム | 未調査 | | | | | |
 | 硫酸マグネシウム | 未調査 | | | | | |
 | 硫酸亜鉛 | 未調査 | | | | | |
@@ -628,7 +628,7 @@
 | (ラウリン酸/ミリスチン酸)トリエタノールアミン | 未調査 | | | | | |
 | (乳酸/グリコール酸)コポリマー | 未調査 | | | | | |
 | 1,2-ヘキサンジオール | 未調査 | | | | | |
-| 亜硫酸水素ナトリウム | 未調査 | | | | | |
+| 亜硫酸水素ナトリウム | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/14570/sodium-bisulfite/ | 2026-12-04 | バッチ12（この変更を含むコミット） | |
 | 異性化糖 | 未調査 | | | | | |
 | 雲母チタン | 未調査 | | | | | |
 | 液化石油ガス | 未調査 | | | | | |
