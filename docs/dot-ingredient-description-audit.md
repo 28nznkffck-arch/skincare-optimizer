@@ -32,8 +32,8 @@
 | アッケシソウエキス | 解説追加済み | 保湿・整肌 | https://technoble.co.jp/catalog/products/detail/90 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | アデノシン | 解説追加済み | 整肌 | https://pubmed.ncbi.nlm.nih.gov/38146080/、https://pubmed.ncbi.nlm.nih.gov/18489289/ | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | アボカドエキス | 解説追加済み | 保湿 | https://www.ichimaru.co.jp/cosmetics/179 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
-| アマニ脂肪酸カプリリルグリコール | 解説追加済み | 微生物の増殖を抑える・整肌用原料の一部 | https://cosmileeurope.eu/inci/detail/17227/caprylyl-glycol-linseedate/、https://www.avene.co.jp/products/bc/20/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
-| アミノプロピルジメチコン | 解説追加済み | 髪の感触を整える・整肌 | https://cir-safety.org/sites/default/files/FAR_Methicones_032022.pdf | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| アマニ脂肪酸カプリリルグリコール | 解説追加済み | 微生物の増殖を抑える・整肌用原料の一部 | https://cosmileeurope.eu/inci/detail/17227/caprylyl-glycol-linseedate/、https://www.avene.co.jp/products/bc/20/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
+| アミノプロピルジメチコン | 解説追加済み | 髪の感触を整える・整肌 | https://cir-safety.org/sites/default/files/FAR_Methicones_032022.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | アミノメチルプロパノール | 未調査 | | | | | |
 | アミノメチルプロパンジオール | 未調査 | | | | | |
 | アラニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
@@ -41,7 +41,7 @@
 | アルカリゲネス産生多糖体 | 未調査 | | | | | |
 | アルガンオイル | 解説追加済み | 油分を補う・感触調整 | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | アルキル-1,3-ジメチルブチルエーテル | 未調査 | | | | | |
-| アルキル(C20-22)リン酸 | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| アルキル(C20-22)リン酸 | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | アルキルグリコシド | 未調査 | | | | | |
 | アルギン酸ナトリウム | 解説追加済み | 増粘・結着 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アルゲエキス | 未調査 | | | | | |
@@ -52,7 +52,7 @@
 | アロエベラ葉エキス | 未調査 | | | | | |
 | アンズ核油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | イザヨイバラエキス | 未調査 | | | | | |
-| イソステアリルアルコール | 解説追加済み | 肌をやわらかく保つ・乳化を安定させる | https://cosmileeurope.eu/inci/detail/7589/isostearyl-alcohol/、https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| イソステアリルアルコール | 解説追加済み | 肌をやわらかく保つ・乳化を安定させる | https://cosmileeurope.eu/inci/detail/7589/isostearyl-alcohol/、https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | イソステアリルグリセリルペンタエリスリチル | 未調査 | | | | | |
 | イソステアリン酸イソステアリル | 解説追加済み | 肌をやわらかく保つ・粉体をまとめる | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | イソステアリン酸イソセチル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
@@ -225,7 +225,7 @@
 | ジカプリン酸ポリグリセリル-6 | 未調査 | | | | | |
 | シクロデキストリン | 未調査 | | | | | |
 | シクロヘキサンジカルボン酸ビスエトキシジグリコール | 未調査 | | | | | |
-| シクロメチコン | 解説追加済み | 感触調整・溶剤 | https://cir-reports.cir-safety.org/view-attachment/?id=dfd2fe01-8d74-ec11-8943-0022482f06a6 | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| シクロメチコン | 解説追加済み | 感触調整・溶剤 | https://cir-reports.cir-safety.org/view-attachment/?id=dfd2fe01-8d74-ec11-8943-0022482f06a6 | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | シスツスモンスペリエンシス花/葉/茎エキス | 未調査 | | | | | |
 | ジステアリルジモニウムクロリド | 未調査 | | | | | |
 | ジステアリン酸アルミニウム | 未調査 | | | | | |
@@ -238,7 +238,7 @@
 | ジヒドロキシプロピルアルギニン塩酸塩 | 未調査 | | | | | |
 | ジヒドロキシリグノセロイルフィトスフィンゴシン | 未調査 | | | | | |
 | ジピバリン酸トリプロピレングリコール | 未調査 | | | | | |
-| ジフェニルシロキシフェニルトリメチコン | 解説追加済み | 製品の油分を構成する | https://www.shinetsusilicone-global.com/guide/cosme/products/kf-56a/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| ジフェニルシロキシフェニルトリメチコン | 解説追加済み | 製品の油分を構成する | https://www.shinetsusilicone-global.com/guide/cosme/products/kf-56a/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ジブチルヒドロキシトルエン | 未調査 | | | | | |
 | ジペプチド-15 | 未調査 | | | | | |
 | ジベヘン酸グリセリル | 未調査 | | | | | |
@@ -261,11 +261,11 @@
 | 水酸化レシチン | 未調査 | | | | | |
 | スイゼンジノリ多糖体(サクラン) | 未調査 | | | | | |
 | 水添ココグリセリル | 未調査 | | | | | |
-| 水添ナタネ油アルコール | 解説追加済み | 乳化を安定させる・油分を補う | https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| 水添ナタネ油アルコール | 解説追加済み | 乳化を安定させる・油分を補う | https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | 水添ナタネ油脂肪酸グリセリズ | 未調査 | | | | | |
 | 水添パーム核油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | 水添パーム油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
-| 水添ヒマシ油 | 解説追加済み | 油分にとろみを付ける・肌の水分蒸発を抑える | https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6 | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| 水添ヒマシ油 | 解説追加済み | 油分にとろみを付ける・肌の水分蒸発を抑える | https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6 | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | 水添ホスファチジルコリン | 未調査 | | | | | |
 | 水添ポリイソブテン | 未調査 | | | | | |
 | 水添ヤシ油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
@@ -300,7 +300,7 @@
 | セタノール | 未調査 | | | | | |
 | セチルエステルズ | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セチルジメチルブチル | 未調査 | | | | | |
-| セチルポリエチレングリコール/ポリオキシプロピレン-10/1ジメチコン | 解説追加済み | 乳化 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| セチルポリエチレングリコール/ポリオキシプロピレン-10/1ジメチコン | 解説追加済み | 乳化 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | セチル硫酸ナトリウム | 未調査 | | | | | |
 | セテアリルアルコール | 解説追加済み | 油性の基剤 | https://chemical.kao.com/ja/products/B0002289_ja/ | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | セテアリルグルコシド | 未調査 | | | | | |
@@ -388,7 +388,7 @@
 | ハチミツ | 未調査 | | | | | |
 | ハチミツエキス | 未調査 | | | | | |
 | パチョリ葉油 | 未調査 | | | | | |
-| バチルアルコール | 解説追加済み | 乳化安定・油分の調整 | https://jp-surfactant.jp/proddb/product/30000088/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| バチルアルコール | 解説追加済み | 乳化安定・油分の調整 | https://jp-surfactant.jp/proddb/product/30000088/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ハベルレアロドペンシス葉エキス | 未調査 | | | | | |
 | バラエキス | 未調査 | | | | | |
 | パラフィン | 未調査 | | | | | |
@@ -409,7 +409,7 @@
 | ヒオウギエキス | 未調査 | | | | | |
 | ヒキオコシエキス(1) | 未調査 | | | | | |
 | ビサボロール | 未調査 | | | | | |
-| ビスポリエチレングリコール-18メチルエーテルジメチルシラン | 解説追加済み | 保湿・べたつきの調整 | https://www.dow.com/en-us/pdp.dowsil-2501-cosmetic-wax.02364352z.html | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| ビスポリエチレングリコール-18メチルエーテルジメチルシラン | 解説追加済み | 保湿・べたつきの調整 | https://www.dow.com/en-us/pdp.dowsil-2501-cosmetic-wax.02364352z.html | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ビターオレンジ花油 | 未調査 | | | | | |
 | ビターオレンジ葉/枝油 | 未調査 | | | | | |
 | ビタミンB12(シアノコバラミン) | 未調査 | | | | | |
@@ -427,7 +427,7 @@
 | ヒバマタエキス | 未調査 | | | | | |
 | ピバリン酸イソデシル | 解説追加済み | 油分の感触を調整・顔料の分散 | https://www.mhlw.go.jp/content/001455270.pdf#page=2223、https://fuji-kasei-database.com/materials/00347/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ビブリオアルギノリチクス培養液 | 未調査 | | | | | |
-| ヒマシ油 | 解説追加済み | 肌の水分蒸発を抑える | https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6 | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| ヒマシ油 | 解説追加済み | 肌の水分蒸発を抑える | https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6 | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ヒマシ油脂肪酸 | 未調査 | | | | | |
 | ヒメフウロエキス | 未調査 | | | | | |
 | ヒラマメ種子エキス | 未調査 | | | | | |
@@ -479,9 +479,9 @@
 | ポリアスパラギン酸ナトリウム | 未調査 | | | | | |
 | ポリイソブテン | 未調査 | | | | | |
 | ポリエチレン | 未調査 | | | | | |
-| ポリエチレングリコール-9ポリジメチルシロキシエチルジメチコン | 解説追加済み | 乳化 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| ポリエチレングリコール-9ポリジメチルシロキシエチルジメチコン | 解説追加済み | 乳化 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ポリエチレングリコール-20グリセリル | 未調査 | | | | | |
-| ポリエチレングリコール/ポリオキシプロピレン-20/22ブチルエーテルジメチコン | 解説追加済み | 乳化・感触調整 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| ポリエチレングリコール/ポリオキシプロピレン-20/22ブチルエーテルジメチコン | 解説追加済み | 乳化・感触調整 | https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ポリエチレングリコール/ポリオキシプロピレン-300/55コポリマー | 未調査 | | | | | |
 | ポリエチレングリコール/ポリオキシプロピレン/ポリブチレングリコール-8/5/3グリセリン | 未調査 | | | | | |
 | ポリエチレンワックス | 未調査 | | | | | |
@@ -540,10 +540,10 @@
 | ムラサキ根エキス | 未調査 | | | | | |
 | メタリン酸ナトリウム | 未調査 | | | | | |
 | メチオニン | 未調査 | | | | | |
-| メチコン | 解説追加済み | 粉体の表面を水になじみにくくする | https://www.shinetsusilicone-global.com/guide/cosme/products/kf-99-p/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| メチコン | 解説追加済み | 粉体の表面を水になじみにくくする | https://www.shinetsusilicone-global.com/guide/cosme/products/kf-99-p/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | メチル・トリフロロプロピルシクロポリシロキサン | 未調査 | | | | | |
 | メチルタウリンナトリウム | 未調査 | | | | | |
-| メチルトリメチコン | 解説追加済み | 感触調整・揮発性の基材 | https://www.shinetsusilicone-global.com/products/personalcare/pdf/TMF/TMF-1.5.pdf、https://www.shinetsusilicone-global.com/guide/cosme/products/kp-549/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| メチルトリメチコン | 解説追加済み | 感触調整・揮発性の基材 | https://www.shinetsusilicone-global.com/products/personalcare/pdf/TMF/TMF-1.5.pdf、https://www.shinetsusilicone-global.com/guide/cosme/products/kp-549/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | メチルハイドロジェンポリシロキサン | 未調査 | | | | | |
 | メチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | メチルフェニルポリシロキサン | 未調査 | | | | | |
@@ -580,8 +580,8 @@
 | ラウロイルグルタミン酸ジ(フィトステリル/オクチルドデシル) | 未調査 | | | | | |
 | ラウロイルグルタミン酸ジオクチルドデセス-2 | 未調査 | | | | | |
 | ラウロイルリシン | 未調査 | | | | | |
-| ラノリン | 解説追加済み | 油分を補い、肌をやわらかく保つ | https://www.yamakei.jp/product/lanolin/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
-| ラノリンアルコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://cosmileeurope.eu/inci/detail/7962/lanolin-alcohol/ | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| ラノリン | 解説追加済み | 油分を補い、肌をやわらかく保つ | https://www.yamakei.jp/product/lanolin/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
+| ラノリンアルコール | 解説追加済み | 肌をやわらかく保つ・乳化 | https://cosmileeurope.eu/inci/detail/7962/lanolin-alcohol/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ラフィノース水和物 | 未調査 | | | | | |
 | ラベンダー花エキス | 未調査 | | | | | |
 | ラベンダー油 | 未調査 | | | | | |
@@ -607,8 +607,8 @@
 | (C9-12)アルカン | 未調査 | | | | | |
 | (C12-20)アルキルグルコシド | 未調査 | | | | | |
 | (C13,14)イソパラフィン | 未調査 | | | | | |
-| (C14-22)アルコール | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | バッチ06（この変更を含むコミット） | |
-| (C20-22)アルコール | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| (C14-22)アルコール | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
+| (C20-22)アルコール | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | (C20-40)パレス-10 | 未調査 | | | | | |
 | (アクリルアミド/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (アクリル酸/アクリル酸アルキル(C10-30))コポリマー | 未調査 | | | | | |
@@ -638,7 +638,7 @@
 | 海塩 | 未調査 | | | | | |
 | 海藻エキス(5) | 未調査 | | | | | |
 | 甘草フラボノイド | 未調査 | | | | | |
-| 吸着精製ラノリン | 解説追加済み | クリームなどの油性基材 | https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/300329yakutenki_1.pdf#page=250、https://yamakei.b-smile.jp/item-detail/1634355 | 2026-12-04 | バッチ06（この変更を含むコミット） | |
+| 吸着精製ラノリン | 解説追加済み | クリームなどの油性基材 | https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/300329yakutenki_1.pdf#page=250、https://yamakei.b-smile.jp/item-detail/1634355 | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | 桑黄抽出液 | 未調査 | | | | | |
 | 軽質イソパラフィン | 未調査 | | | | | |
 | 軽質流動イソパラフィン | 未調査 | | | | | |
