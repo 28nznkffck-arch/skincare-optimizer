@@ -5,6 +5,7 @@
 - 対象: 男女両カタログを現行の `dictionaryForCatalog()` で展開した959項目のうち、用途が未確認だった643項目。既存解説316項目は維持。
 - 内訳: 未調査515 / 調査中0 / 解説追加済み128 / 判断保留0
 - 並び: 現行の成分索引と同じ順。次回は未調査先頭のアミノメチルプロパノールから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
+- 出典校正: バッチ04のアジピン酸・コハク酸ジエチルヘキシル・セバシン酸ジイソプロピル・アスパラゴプシスアルマタエキスについて、審議段階の資料から同じ定義・用途を確認した最終報告へリンクを更新。解説本文は不変。
 - 基点検証: `npm test` 187件合格（カタログ、成分監査、解説生成物検証を含む）。
 - デプロイ: READMEがGitHub Pagesの公開元としてmainのルートを指定。公開デプロイ履歴の取得分はmainのみ、基点にはリポジトリ内のデプロイワークフローなし。設定は変更しない。
 
@@ -20,11 +21,11 @@
 | アクリレーツクロスポリマー-2-ナトリウム | 解説追加済み | 吸収 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アクリロイルジメチルタウリンアンモニウム・ビニルピロリドン共重合体 | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-avc | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アケビ茎エキス | 解説追加済み | 保湿 | https://www.nof.co.jp/contents/cosmeticlounge/material/akebiabg.html、https://patents.google.com/patent/JP2003300818A/ja | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
-| アジピン酸 | 解説追加済み | pH調整・緩衝 | https://cosmileeurope.eu/inci/detail/494/adipic-acid/、https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| アジピン酸 | 解説追加済み | pH調整・緩衝 | https://cosmileeurope.eu/inci/detail/494/adipic-acid/、https://journals.sagepub.com/doi/full/10.1177/1091581812447203 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスコフィルムノドスムエキス | 解説追加済み | 整肌 | https://cir-safety.org/sites/default/files/broalg092019FR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスタキサンチンH | 解説追加済み | 保湿（メーカーの配合例） | https://koseholdings.co.jp/ja/media/2021/08/20210810-.pdf、https://www.nibn.go.jp/eiken/info/pdf/k026.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスパラギン酸 | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| アスパラゴプシスアルマタエキス | 解説追加済み | 整肌 | https://www.cir-safety.org/sites/default/files/redalg032021TR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| アスパラゴプシスアルマタエキス | 解説追加済み | 整肌 | https://www.cir-safety.org/sites/default/files/redalg092021FR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスペルギルス/ツバキ種子発酵エキス液 | 解説追加済み | 保湿 | https://www.nite.go.jp/data/000123350.pdf#page=89、https://www.shiseido.co.jp/aqua/aquawellness/aqualotion/ | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | アセチルヒドロキシプロリン | 解説追加済み | 保湿 | https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_23.html、https://www.shinwa-seiyaku.co.jp/product/ahyplena_liposome_beautycream/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アセチルヘキサペプチド-8 | 解説追加済み | 整肌 | https://www.lubrizol.com/-/media/Lubrizol/Personal-Care/Documents/Literature/Argireline-YOUth_E_23A.pdf | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
@@ -186,7 +187,7 @@
 | ココイルアラニンナトリウム | 未調査 | | | | | |
 | ココイルアルギニンエチルPCA | 未調査 | | | | | |
 | ココイルイセチオン酸ナトリウム | 未調査 | | | | | |
-| コハク酸ジエチルヘキシル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf、https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| コハク酸ジエチルヘキシル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://journals.sagepub.com/doi/full/10.1177/1091581812447203、https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | コハク酸ジエトキシエチル | 解説追加済み | 製品の油分を構成する | https://www.pmda.go.jp/files/000240227.pdf#page=1199、https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf#page=9 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | コムギ胚芽油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | コメデンプン | 未調査 | | | | | |
@@ -306,7 +307,7 @@
 | セテアリルグルコシド | 未調査 | | | | | |
 | セテアレス-60ミリスチルグリコール | 未調査 | | | | | |
 | ゼニアオイエキス | 未調査 | | | | | |
-| セバシン酸ジイソプロピル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| セバシン酸ジイソプロピル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://journals.sagepub.com/doi/full/10.1177/1091581812447203 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セリサイト | 未調査 | | | | | |
 | セリシン | 未調査 | | | | | |
 | セルロースガム | 未調査 | | | | | |
