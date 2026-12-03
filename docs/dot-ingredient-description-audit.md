@@ -3,8 +3,8 @@
 - 基点: `54c0e5da1fd868cda3afd58f15c567b4969af75a`（v0.9.44）
 - 開始日: 2026-12-04（日本時間）
 - 対象: 男女両カタログを現行の `dictionaryForCatalog()` で展開した959項目のうち、用途が未確認だった643項目。既存解説316項目は維持。
-- 内訳: 未調査515 / 調査中0 / 解説追加済み128 / 判断保留0
-- 並び: 現行の成分索引と同じ順。次回は未調査先頭のアミノメチルプロパノールから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
+- 内訳: 未調査494 / 調査中0 / 解説追加済み149 / 判断保留0
+- 並び: 現行の成分索引と同じ順。次回は未調査先頭のアルキルグリコシドから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
 - 出典校正: バッチ04のアジピン酸・コハク酸ジエチルヘキシル・セバシン酸ジイソプロピル・アスパラゴプシスアルマタエキスについて、審議段階の資料から同じ定義・用途を確認した最終報告へリンクを更新。解説本文は不変。
 - 基点検証: `npm test` 187件合格（カタログ、成分監査、解説生成物検証を含む）。
 - デプロイ: READMEがGitHub Pagesの公開元としてmainのルートを指定。公開デプロイ履歴の取得分はmainのみ、基点にはリポジトリ内のデプロイワークフローなし。設定は変更しない。
@@ -35,24 +35,24 @@
 | アボカドエキス | 解説追加済み | 保湿 | https://www.ichimaru.co.jp/cosmetics/179 | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | アマニ脂肪酸カプリリルグリコール | 解説追加済み | 微生物の増殖を抑える・整肌用原料の一部 | https://cosmileeurope.eu/inci/detail/17227/caprylyl-glycol-linseedate/、https://www.avene.co.jp/products/bc/20/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | アミノプロピルジメチコン | 解説追加済み | 髪の感触を整える・整肌 | https://cir-safety.org/sites/default/files/FAR_Methicones_032022.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
-| アミノメチルプロパノール | 未調査 | | | | | |
-| アミノメチルプロパンジオール | 未調査 | | | | | |
+| アミノメチルプロパノール | 解説追加済み | pH調整・処方の安定化 | https://www.advancionsciences.com/products/amp-ultra-pc/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
+| アミノメチルプロパンジオール | 解説追加済み | pH調整・顔料の分散安定 | https://www.advancionsciences.com/products/ampd-ultra-pc/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | アラニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | アラビアゴム | 解説追加済み | 増粘・処方安定 | https://www.seppic.com/sites/seppic/files/2023/07/11/2023%20Index%20-%20Seiwa%20_compressed.pdf#page=18 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
-| アルカリゲネス産生多糖体 | 未調査 | | | | | |
+| アルカリゲネス産生多糖体 | 解説追加済み | 増粘・保湿・分散安定 | https://www.hakuto.co.jp/products/chemicals/cosmetics/、https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | アルガンオイル | 解説追加済み | 油分を補う・感触調整 | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| アルキル-1,3-ジメチルブチルエーテル | 未調査 | | | | | |
+| アルキル-1,3-ジメチルブチルエーテル | 解説追加済み | 製品の油分を構成する | https://patents.google.com/patent/WO2024095918A1/en | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | アルキル(C20-22)リン酸 | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | アルキルグリコシド | 未調査 | | | | | |
 | アルギン酸ナトリウム | 解説追加済み | 増粘・結着 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
-| アルゲエキス | 未調査 | | | | | |
+| アルゲエキス | 解説追加済み | 保湿・整肌 | https://cosmileeurope.eu/inci/detail/627/algae-extract/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | アルテア根エキス | 未調査 | | | | | |
-| アルテロモナス発酵エキス | 未調査 | | | | | |
+| アルテロモナス発酵エキス | 解説追加済み | 保湿・整肌 | https://www.ips-cosmetics.co.jp/products/ingredients.html、https://www.shiseido.co.jp/dprogram/product/lotion_emulsion/vitalizing_clear_emulsion/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | α-グルカン | 未調査 | | | | | |
 | アルミナ | 未調査 | | | | | |
-| アロエベラ葉エキス | 未調査 | | | | | |
+| アロエベラ葉エキス | 解説追加済み | 保湿 | https://www.ichimaru.co.jp/cosmetics/345 | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | アンズ核油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| イザヨイバラエキス | 未調査 | | | | | |
+| イザヨイバラエキス | 解説追加済み | 整肌 | https://www.ichimaru.co.jp/cosmetics/317 | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | イソステアリルアルコール | 解説追加済み | 肌をやわらかく保つ・乳化を安定させる | https://cosmileeurope.eu/inci/detail/7589/isostearyl-alcohol/、https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | イソステアリルグリセリルペンタエリスリチル | 未調査 | | | | | |
 | イソステアリン酸イソステアリル | 解説追加済み | 肌をやわらかく保つ・粉体をまとめる | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
@@ -67,20 +67,20 @@
 | イソノナン酸イソトリデシル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | イソブタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | イソプロパノール | 解説追加済み | 溶剤 | https://pubchem.ncbi.nlm.nih.gov/compound/isopropyl-alcohol | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
-| イソヘキサデカン | 未調査 | | | | | |
+| イソヘキサデカン | 解説追加済み | 製品の油分を構成する | https://patents.google.com/patent/WO2024095918A1/en | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | イソペンタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
-| イソマルト | 未調査 | | | | | |
+| イソマルト | 解説追加済み | 保湿・吸湿 | https://cosmileeurope.eu/inci/detail/7451/isomalt/、https://www.ebisukagaku.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1-products/%E5%8C%96%E7%B2%A7%E5%93%81%E5%8E%9F%E6%96%99-cosmetic/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | イソロイシン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | イチヤクソウエキス | 未調査 | | | | | |
-| イヌリン | 未調査 | | | | | |
+| イヌリン | 解説追加済み | 保湿・感触調整 | https://www.nipponseika-cosme.com/pdf/tds/Inulin-SC.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | イノノツスオブリクウスエキス | 未調査 | | | | | |
 | イリス根エキス | 未調査 | | | | | |
-| ウメ果実エキス | 未調査 | | | | | |
+| ウメ果実エキス | 解説追加済み | 整肌 | https://www.maruzenpcy.co.jp/english/product/cosmetics/ume/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | エクトイン | 未調査 | | | | | |
 | エゴマ油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | エチルセルロース | 未調査 | | | | | |
 | エチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| エチレンジアミンジコハク酸三ナトリウム | 未調査 | | | | | |
+| エチレンジアミンジコハク酸三ナトリウム | 解説追加済み | キレート（金属イオンをとらえる） | https://cosmileeurope.eu/inci/detail/16590/trisodium-ethylenediamine-disuccinate/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | エナンチアクロランタ樹皮エキス | 未調査 | | | | | |
 | N-オクタノイルグリシン | 未調査 | | | | | |
 | n-オクチルシリル化ベンガラ | 未調査 | | | | | |
@@ -138,19 +138,19 @@
 | カプロオイルフィトスフィンゴシン | 未調査 | | | | | |
 | カムカムエキス | 未調査 | | | | | |
 | カラギーナン | 解説追加済み | 増粘 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
-| ガラクトアラビナン | 未調査 | | | | | |
+| ガラクトアラビナン | 解説追加済み | 皮膜形成 | https://cosmileeurope.eu/inci/detail/5746/galactoarabinan/ | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | カラメル | 未調査 | | | | | |
 | カリンエキス | 未調査 | | | | | |
 | カリ含有石ケン素地 | 未調査 | | | | | |
 | カルナウバロウ | 未調査 | | | | | |
-| カルボキシメチルグルカンナトリウム | 未調査 | | | | | |
+| カルボキシメチルグルカンナトリウム | 解説追加済み | 増粘・粉体をまとめる | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | カンゾウ根エキス | 未調査 | | | | | |
 | カンゾウ抽出末 | 未調査 | | | | | |
 | カンゾウ葉エキス | 未調査 | | | | | |
 | カンテン | 未調査 | | | | | |
 | キイチゴエキス | 未調査 | | | | | |
-| キサンタンガム | 未調査 | | | | | |
-| キサンタンヒドロキシプロピルトリモニウムクロリド | 未調査 | | | | | |
+| キサンタンガム | 解説追加済み | 増粘・乳化安定 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
+| キサンタンヒドロキシプロピルトリモニウムクロリド | 解説追加済み | 増粘・保湿・髪の感触を整える | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | キシリチルグルコシド | 未調査 | | | | | |
 | キダチアロエ葉エキス | 未調査 | | | | | |
 | キャンデリラロウ | 未調査 | | | | | |
@@ -217,7 +217,7 @@
 | ジイソステアリン酸ポリエチレングリコール | 未調査 | | | | | |
 | ジイソステアリン酸ポリグリセリル | 未調査 | | | | | |
 | ジエチルアミノヒドロキシベンゾイル安息香酸ヘキシル | 未調査 | | | | | |
-| ジェランガム | 未調査 | | | | | |
+| ジェランガム | 解説追加済み | 増粘・乳化安定 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | ジオレイン酸ポリグリセリル-10 | 未調査 | | | | | |
 | ジオレス-8リン酸ナトリウム | 未調査 | | | | | |
 | ジカプリリルエーテル | 未調査 | | | | | |
@@ -275,7 +275,7 @@
 | 水添野菜油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | スーパーオキシドジスムターゼ | 未調査 | | | | | |
 | スギナエキス | 未調査 | | | | | |
-| スクレロチウムガム | 未調査 | | | | | |
+| スクレロチウムガム | 解説追加済み | 増粘・乳化安定 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | ステアラルコニウムヘクトライト | 未調査 | | | | | |
 | ステアリルアルコール | 解説追加済み | 乳化安定・質感調整 | https://chemical.kao.com/ja/products/B0002310_ja/ | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | ステアリン酸コレステリル | 未調査 | | | | | |
@@ -338,7 +338,7 @@
 | テアニン | 未調査 | | | | | |
 | D-グルタミン酸 | 未調査 | | | | | |
 | ディオスコレアパンタイカ根エキス | 未調査 | | | | | |
-| デキストラン | 未調査 | | | | | |
+| デキストラン | 解説追加済み | 粉体をまとめる・かさを補う | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | デキストリン | 未調査 | | | | | |
 | デシルグルコシド | 未調査 | | | | | |
 | デシルテトラデカノール | 未調査 | | | | | |
@@ -453,7 +453,7 @@
 | プルーン分解物 | 未調査 | | | | | |
 | フルオロケイ酸(マグネシウム/K) | 未調査 | | | | | |
 | フルクトース | 未調査 | | | | | |
-| プルラン | 未調査 | | | | | |
+| プルラン | 解説追加済み | 皮膜形成・結合 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | バッチ07（この変更を含むコミット） | |
 | プロピルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | プロピレングリコール | 解説追加済み | 保湿・溶剤 | https://www.dow.com/en-us/pdp.propylene-glycol-cosmetic-grade-jsqi.385174z.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
 | プロポリスエキス | 未調査 | | | | | |
