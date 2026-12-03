@@ -19,14 +19,14 @@
 | アクリレーツ・酢酸ビニル共重合体 | 解説追加済み | 皮膜形成 | https://patents.google.com/patent/US11291618B2/en | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アクリレーツクロスポリマー-2-ナトリウム | 解説追加済み | 吸収 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アクリロイルジメチルタウリンアンモニウム・ビニルピロリドン共重合体 | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-avc | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
-| アケビ茎エキス | 解説追加済み | 保湿 | https://www.nof.co.jp/contents/cosmeticlounge/material/akebiabg.html、https://patents.google.com/patent/JP2003300818A/ja | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| アジピン酸 | 解説追加済み | pH調整・緩衝 | https://cosmileeurope.eu/inci/detail/494/adipic-acid/、https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| アスコフィルムノドスムエキス | 解説追加済み | 整肌 | https://cir-safety.org/sites/default/files/broalg092019FR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| アスタキサンチンH | 解説追加済み | 保湿（メーカーの配合例） | https://koseholdings.co.jp/ja/media/2021/08/20210810-.pdf、https://www.nibn.go.jp/eiken/info/pdf/k026.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| アケビ茎エキス | 解説追加済み | 保湿 | https://www.nof.co.jp/contents/cosmeticlounge/material/akebiabg.html、https://patents.google.com/patent/JP2003300818A/ja | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| アジピン酸 | 解説追加済み | pH調整・緩衝 | https://cosmileeurope.eu/inci/detail/494/adipic-acid/、https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| アスコフィルムノドスムエキス | 解説追加済み | 整肌 | https://cir-safety.org/sites/default/files/broalg092019FR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| アスタキサンチンH | 解説追加済み | 保湿（メーカーの配合例） | https://koseholdings.co.jp/ja/media/2021/08/20210810-.pdf、https://www.nibn.go.jp/eiken/info/pdf/k026.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスパラギン酸 | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| アスパラゴプシスアルマタエキス | 解説追加済み | 整肌 | https://www.cir-safety.org/sites/default/files/redalg032021TR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| アスパラゴプシスアルマタエキス | 解説追加済み | 整肌 | https://www.cir-safety.org/sites/default/files/redalg032021TR.pdf、https://www.clariant.com/en/Solutions/Products/2025/08/12/12/26/Aldavine-5X | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アスペルギルス/ツバキ種子発酵エキス液 | 未調査 | | | | | |
-| アセチルヒドロキシプロリン | 解説追加済み | 保湿 | https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_23.html、https://www.shinwa-seiyaku.co.jp/product/ahyplena_liposome_beautycream/ | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| アセチルヒドロキシプロリン | 解説追加済み | 保湿 | https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_23.html、https://www.shinwa-seiyaku.co.jp/product/ahyplena_liposome_beautycream/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | アセチルヘキサペプチド-8 | 未調査 | | | | | |
 | アセロラ果実エキス | 未調査 | | | | | |
 | アッケシソウエキス | 未調査 | | | | | |
@@ -54,16 +54,16 @@
 | イザヨイバラエキス | 未調査 | | | | | |
 | イソステアリルアルコール | 未調査 | | | | | |
 | イソステアリルグリセリルペンタエリスリチル | 未調査 | | | | | |
-| イソステアリン酸イソステアリル | 解説追加済み | 肌をやわらかく保つ・粉体をまとめる | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| イソステアリン酸イソセチル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| イソステアリン酸イソステアリル | 解説追加済み | 肌をやわらかく保つ・粉体をまとめる | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| イソステアリン酸イソセチル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | イソステアリン酸コレステリル | 未調査 | | | | | |
-| イソステアリン酸ヘキシルデシル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| イソステアリン酸ヘキシルデシル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | イソステアリン酸ポリエチレングリコール-10 | 未調査 | | | | | |
 | イソステアリン酸ポリオキシエチレンソルビタン | 未調査 | | | | | |
 | イソステアリン酸ポリオキシエチレン水添ヒマシ油 | 未調査 | | | | | |
 | イソステアリン酸ポリグリセリル | 未調査 | | | | | |
 | イソステアリン酸水添ヒマシ油 | 未調査 | | | | | |
-| イソノナン酸イソトリデシル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| イソノナン酸イソトリデシル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | イソブタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | イソプロパノール | 解説追加済み | 溶剤 | https://pubchem.ncbi.nlm.nih.gov/compound/isopropyl-alcohol | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | イソヘキサデカン | 未調査 | | | | | |
@@ -107,11 +107,11 @@
 | オリザノール | 未調査 | | | | | |
 | オレアノール酸 | 未調査 | | | | | |
 | オレイン酸(トリエチレングリコール/プロピレングリコール) | 未調査 | | | | | |
-| オレイン酸エチル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.crodabeauty.com/en-gb/products/product/507-crodamol_1_eo | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| オレイン酸オレイル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| オレイン酸エチル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.crodabeauty.com/en-gb/products/product/507-crodamol_1_eo | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| オレイン酸オレイル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | オレイン酸グリセリル | 未調査 | | | | | |
 | オレイン酸コレステリル | 未調査 | | | | | |
-| オレイン酸デシル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| オレイン酸デシル | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | オレイン酸フィトステリル | 未調査 | | | | | |
 | オレイン酸ポリオキシエチレン(6)ソルビタン | 未調査 | | | | | |
 | オレフィン(C14-16)スルホン酸ナトリウム | 未調査 | | | | | |
@@ -186,8 +186,8 @@
 | ココイルアラニンナトリウム | 未調査 | | | | | |
 | ココイルアルギニンエチルPCA | 未調査 | | | | | |
 | ココイルイセチオン酸ナトリウム | 未調査 | | | | | |
-| コハク酸ジエチルヘキシル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf、https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| コハク酸ジエトキシエチル | 解説追加済み | 製品の油分を構成する | https://www.pmda.go.jp/files/000240227.pdf#page=1199、https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf#page=9 | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| コハク酸ジエチルヘキシル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf、https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| コハク酸ジエトキシエチル | 解説追加済み | 製品の油分を構成する | https://www.pmda.go.jp/files/000240227.pdf#page=1199、https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf#page=9 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | コムギ胚芽油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | コメデンプン | 未調査 | | | | | |
 | コメヌカエキス | 未調査 | | | | | |
@@ -280,7 +280,7 @@
 | ステアリン酸コレステリル | 未調査 | | | | | |
 | ステアリン酸ジメチルアミノプロピルアミド | 未調査 | | | | | |
 | ステアリン酸スクロース | 未調査 | | | | | |
-| ステアリン酸ステアリル | 解説追加済み | 肌の水分蒸発を抑える・油分にとろみを付ける | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| ステアリン酸ステアリル | 解説追加済み | 肌の水分蒸発を抑える・油分にとろみを付ける | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ステアリン酸ポリエチレングリコール | 未調査 | | | | | |
 | ステアリン酸ポリエチレングリコール-6ソルビタン | 未調査 | | | | | |
 | ステアリン酸ポリオキシエチレングリセリル | 未調査 | | | | | |
@@ -298,7 +298,7 @@
 | セスキイソステアリン酸ソルビタン | 未調査 | | | | | |
 | セスキオレイン酸ソルビタン | 未調査 | | | | | |
 | セタノール | 未調査 | | | | | |
-| セチルエステルズ | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| セチルエステルズ | 解説追加済み | 肌をやわらかく保つ | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セチルジメチルブチル | 未調査 | | | | | |
 | セチルポリエチレングリコール/ポリオキシプロピレン-10/1ジメチコン | 未調査 | | | | | |
 | セチル硫酸ナトリウム | 未調査 | | | | | |
@@ -306,7 +306,7 @@
 | セテアリルグルコシド | 未調査 | | | | | |
 | セテアレス-60ミリスチルグリコール | 未調査 | | | | | |
 | ゼニアオイエキス | 未調査 | | | | | |
-| セバシン酸ジイソプロピル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| セバシン酸ジイソプロピル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://www.cir-safety.org/sites/default/files/117_final_dicarb.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セリサイト | 未調査 | | | | | |
 | セリシン | 未調査 | | | | | |
 | セルロースガム | 未調査 | | | | | |
@@ -396,9 +396,9 @@
 | パラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | バリン | 未調査 | | | | | |
 | ハルパゴフィタム根エキス | 未調査 | | | | | |
-| パルミチン酸イソプロピル | 解説追加済み | 肌をやわらかく保つ | https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Geral/Isopropyl%20Palmitate.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| パルミチン酸イソプロピル | 解説追加済み | 肌をやわらかく保つ | https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Geral/Isopropyl%20Palmitate.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | パルミチン酸グリコール | 未調査 | | | | | |
-| パルミチン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| パルミチン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | パルミチン酸デキストリン | 未調査 | | | | | |
 | パルミトイルサルコシンナトリウム | 未調査 | | | | | |
 | パルミトイルテトラペプチド-7 | 未調査 | | | | | |
@@ -425,7 +425,7 @@
 | ヒドロキシメトキシベンゾフェノンスルホン酸3水塩 | 未調査 | | | | | |
 | ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム | 未調査 | | | | | |
 | ヒバマタエキス | 未調査 | | | | | |
-| ピバリン酸イソデシル | 解説追加済み | 油分の感触を調整・顔料の分散 | https://www.mhlw.go.jp/content/001455270.pdf#page=2223、https://fuji-kasei-database.com/materials/00347/ | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| ピバリン酸イソデシル | 解説追加済み | 油分の感触を調整・顔料の分散 | https://www.mhlw.go.jp/content/001455270.pdf#page=2223、https://fuji-kasei-database.com/materials/00347/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ビブリオアルギノリチクス培養液 | 未調査 | | | | | |
 | ヒマシ油 | 未調査 | | | | | |
 | ヒマシ油脂肪酸 | 未調査 | | | | | |
@@ -531,10 +531,10 @@
 | ミシマサイコ根エキス | 未調査 | | | | | |
 | ミツイシコンブ/ワカメエキス | 未調査 | | | | | |
 | ミリスチルアルコール | 解説追加済み | 油性の基剤 | https://chemical.kao.com/ja/products/B0002271_ja/ | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
-| ミリスチン酸イソセチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
-| ミリスチン酸オクチルドデシル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| ミリスチン酸イソセチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
+| ミリスチン酸オクチルドデシル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ミリスチン酸ポリグリセリル-10 | 未調査 | | | | | |
-| ミリスチン酸ミリスチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| ミリスチン酸ミリスチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ミリストイルメチルタウリンナトリウム | 未調査 | | | | | |
 | 無水亜硫酸ナトリウム | 未調査 | | | | | |
 | ムラサキ根エキス | 未調査 | | | | | |
@@ -585,7 +585,7 @@
 | ラフィノース水和物 | 未調査 | | | | | |
 | ラベンダー花エキス | 未調査 | | | | | |
 | ラベンダー油 | 未調査 | | | | | |
-| リシノレイン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| リシノレイン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | 硫酸アルミニウムカリウム | 未調査 | | | | | |
 | 硫酸ナトリウム | 未調査 | | | | | |
 | 硫酸バリウム | 未調査 | | | | | |
@@ -594,7 +594,7 @@
 | 硫酸銅 | 未調査 | | | | | |
 | リンゴ果実培養細胞エキス | 未調査 | | | | | |
 | リンゴ酸 | 未調査 | | | | | |
-| リンゴ酸ジイソステアリル | 解説追加済み | 肌をやわらかく保つ | https://www.cir-safety.org/sites/default/files/Malate092012rep.pdf#page=9 | 2026-12-04 | バッチ04（この変更を含むコミット） | |
+| リンゴ酸ジイソステアリル | 解説追加済み | 肌をやわらかく保つ | https://www.cir-safety.org/sites/default/files/Malate092012rep.pdf#page=9 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ルイボスエキス | 未調査 | | | | | |
 | レイシエキス | 未調査 | | | | | |
 | レシチン | 未調査 | | | | | |
