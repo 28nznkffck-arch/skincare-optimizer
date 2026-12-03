@@ -3,8 +3,8 @@
 - 基点: `54c0e5da1fd868cda3afd58f15c567b4969af75a`（v0.9.44）
 - 開始日: 2026-12-04（日本時間）
 - 対象: 男女両カタログを現行の `dictionaryForCatalog()` で展開した959項目のうち、用途が未確認だった643項目。既存解説316項目は維持。
-- 内訳: 未調査494 / 調査中0 / 解説追加済み149 / 判断保留0
-- 並び: 現行の成分索引と同じ順。次回は未調査先頭のアルキルグリコシドから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
+- 内訳: 未調査474 / 調査中0 / 解説追加済み169 / 判断保留0
+- 並び: 現行の成分索引と同じ順。次回は未調査先頭のアルテア根エキスから。資料が複数成分を直接扱う場合は同一資料内をまとめて調査する。
 - 出典校正: バッチ04のアジピン酸・コハク酸ジエチルヘキシル・セバシン酸ジイソプロピル・アスパラゴプシスアルマタエキスについて、審議段階の資料から同じ定義・用途を確認した最終報告へリンクを更新。解説本文は不変。
 - 基点検証: `npm test` 187件合格（カタログ、成分監査、解説生成物検証を含む）。
 - デプロイ: READMEがGitHub Pagesの公開元としてmainのルートを指定。公開デプロイ履歴の取得分はmainのみ、基点にはリポジトリ内のデプロイワークフローなし。設定は変更しない。
@@ -43,13 +43,13 @@
 | アルガンオイル | 解説追加済み | 油分を補う・感触調整 | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | アルキル-1,3-ジメチルブチルエーテル | 解説追加済み | 製品の油分を構成する | https://patents.google.com/patent/WO2024095918A1/en | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | アルキル(C20-22)リン酸 | 解説追加済み | 乳化用原料の一部 | https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
-| アルキルグリコシド | 未調査 | | | | | |
+| アルキルグリコシド | 解説追加済み | 洗浄・乳化 | https://chemical.kao.com/content/dam/sites/kao/chemical-kao-com/jpja/pdf/technology/saicm/article_05/SafetySummary_jpja_AG.pdf、https://www.seppic.com/sites/seppic/files/2024/04/15/beauty-care-index-2024.pdf#page=23 | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | アルギン酸ナトリウム | 解説追加済み | 増粘・結着 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アルゲエキス | 解説追加済み | 保湿・整肌 | https://cosmileeurope.eu/inci/detail/627/algae-extract/ | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | アルテア根エキス | 未調査 | | | | | |
 | アルテロモナス発酵エキス | 解説追加済み | 保湿・整肌 | https://www.ips-cosmetics.co.jp/products/ingredients.html、https://www.shiseido.co.jp/dprogram/product/lotion_emulsion/vitalizing_clear_emulsion/ | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | α-グルカン | 未調査 | | | | | |
-| アルミナ | 未調査 | | | | | |
+| アルミナ | 解説追加済み | 研磨・不透明化 | https://cosmileeurope.eu/inci/detail/738/alumina/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | アロエベラ葉エキス | 解説追加済み | 保湿 | https://www.ichimaru.co.jp/cosmetics/345 | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | アンズ核油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | イザヨイバラエキス | 解説追加済み | 整肌 | https://www.ichimaru.co.jp/cosmetics/317 | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
@@ -76,29 +76,29 @@
 | イノノツスオブリクウスエキス | 未調査 | | | | | |
 | イリス根エキス | 未調査 | | | | | |
 | ウメ果実エキス | 解説追加済み | 整肌 | https://www.maruzenpcy.co.jp/english/product/cosmetics/ume/ | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
-| エクトイン | 未調査 | | | | | |
+| エクトイン | 解説追加済み | 保湿 | https://specchemjp.com/product6/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | エゴマ油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
-| エチルセルロース | 未調査 | | | | | |
+| エチルセルロース | 解説追加済み | 皮膜形成・粘度調整 | https://cosmileeurope.eu/inci/detail/5430/ethylcellulose/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | エチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | エチレンジアミンジコハク酸三ナトリウム | 解説追加済み | キレート（金属イオンをとらえる） | https://cosmileeurope.eu/inci/detail/16590/trisodium-ethylenediamine-disuccinate/ | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | エナンチアクロランタ樹皮エキス | 未調査 | | | | | |
 | N-オクタノイルグリシン | 未調査 | | | | | |
-| n-オクチルシリル化ベンガラ | 未調査 | | | | | |
-| n-オクチルシリル化黒酸化鉄 | 未調査 | | | | | |
-| n-オクチルシリル化酸化チタン | 未調査 | | | | | |
+| n-オクチルシリル化ベンガラ | 解説追加済み | 赤系の着色・顔料の分散 | https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8、https://miyoshiamerica.com/products/alt-treatment/、https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | バッチ08（この変更を含むコミット） | |
+| n-オクチルシリル化黒酸化鉄 | 解説追加済み | 暗い色の着色・顔料の分散 | https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8、https://miyoshiamerica.com/products/alt-treatment/、https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | バッチ08（この変更を含むコミット） | |
+| n-オクチルシリル化酸化チタン | 解説追加済み | 粉体の分散・紫外線防御用原料 | https://miyoshiamerica.com/products/alt-treatment/、https://patents.google.com/patent/JPWO2003015723A1/en | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | N-ラウロイル-L-グルタミン酸ジ(コレステリル・ベヘニル・オクチルドデシル) | 未調査 | | | | | |
 | MA・ジイソブチレン共重合体ナトリウム液 | 未調査 | | | | | |
 | 塩化アルキルトリメチルアンモニウム | 未調査 | | | | | |
 | 塩化カリウム | 未調査 | | | | | |
 | 塩化亜鉛 | 未調査 | | | | | |
 | エンテロコッカスフェカリス | 未調査 | | | | | |
-| 黄酸化鉄 | 未調査 | | | | | |
+| 黄酸化鉄 | 解説追加済み | 黄色系の着色 | https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | オオアザミ果実エキス | 未調査 | | | | | |
 | オオアザミ種子油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | オークエキス | 未調査 | | | | | |
 | オクタステアリン酸ポリグリセリル-6 | 未調査 | | | | | |
 | オクチルドデカノール | 解説追加済み | 油性の基剤・感触調整 | https://chemical.kao.com/ja/products/B0002243_ja/ | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
-| オクテニルコハク酸デンプンアルミニウム | 未調査 | | | | | |
+| オクテニルコハク酸デンプンアルミニウム | 解説追加済み | 油分の吸着・感触調整 | https://www.stepan.com/content/dam/stepan-dot-com/webdam/website-product-documents/starter-formulations/StepanFormulation1520.pdf、https://www.essentialingredients.com/Products/Detail/AN-DryFloPure-050-CT | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | オクラ果実エキス | 未調査 | | | | | |
 | オドリコソウエキス | 未調査 | | | | | |
 | オノニスエキス | 未調査 | | | | | |
@@ -175,7 +175,7 @@
 | クロルフェネシン | 未調査 | | | | | |
 | クロレラエキス | 未調査 | | | | | |
 | グンジョウ | 未調査 | | | | | |
-| ケイ酸アルミニウム・マグネシウム | 未調査 | | | | | |
+| ケイ酸アルミニウム・マグネシウム | 解説追加済み | 増粘・分散安定 | https://www.vanderbiltminerals.com/products/veegum-pure/pc-veegum-magnesium-aluminum-silicate | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | ゲッケイジュ葉エキス | 未調査 | | | | | |
 | ゲットウ葉エキス | 未調査 | | | | | |
 | ゲンチアナエキス | 未調査 | | | | | |
@@ -204,9 +204,9 @@
 | サトウキビエキス | 未調査 | | | | | |
 | サボンソウエキス | 未調査 | | | | | |
 | サリチル酸亜鉛 | 未調査 | | | | | |
-| 酸化クロム | 未調査 | | | | | |
+| 酸化クロム | 解説追加済み | 緑色の着色 | https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://cosmileeurope.eu/inci/detail/3298/ci-77288/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | 酸化スズ | 未調査 | | | | | |
-| 酸化鉄 | 未調査 | | | | | |
+| 酸化鉄 | 解説追加済み | 着色・色味の調整 | https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics、https://patents.google.com/patent/JP6815066B2/ja | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | 酸化マグネシウム | 未調査 | | | | | |
 | サンシュユ果実エキス | 未調査 | | | | | |
 | サンショウエキス | 未調査 | | | | | |
@@ -260,7 +260,7 @@
 | スイカズラ花エキス | 未調査 | | | | | |
 | 水酸化アルミニウム | 未調査 | | | | | |
 | 水酸化レシチン | 未調査 | | | | | |
-| スイゼンジノリ多糖体(サクラン) | 未調査 | | | | | |
+| スイゼンジノリ多糖体(サクラン) | 解説追加済み | 保湿 | https://www.gsmi.co.jp/product/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | 水添ココグリセリル | 未調査 | | | | | |
 | 水添ナタネ油アルコール | 解説追加済み | 乳化を安定させる・油分を補う | https://patents.google.com/patent/JP7886118B2/ja | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | 水添ナタネ油脂肪酸グリセリズ | 未調査 | | | | | |
@@ -310,7 +310,7 @@
 | セバシン酸ジイソプロピル | 解説追加済み | 肌をやわらかく保つ・溶剤 | https://journals.sagepub.com/doi/full/10.1177/1091581812447203 | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | セリサイト | 未調査 | | | | | |
 | セリシン | 未調査 | | | | | |
-| セルロースガム | 未調査 | | | | | |
+| セルロースガム | 解説追加済み | 増粘・皮膜形成 | https://cosmileeurope.eu/inci/detail/2796/cellulose-gum/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | セレシン | 未調査 | | | | | |
 | センキュウエキス | 未調査 | | | | | |
 | センチフォリアバラ花エキス | 未調査 | | | | | |
@@ -325,7 +325,7 @@
 | タチバナ果皮エキス | 未調査 | | | | | |
 | タベブイアインペチギノサ樹皮エキス | 未調査 | | | | | |
 | ダマスクバラ花水 | 未調査 | | | | | |
-| タマリンドシードガム | 未調査 | | | | | |
+| タマリンドシードガム | 解説追加済み | 増粘・泡の感触調整 | https://www.glyloid.com/report/kiso_1/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | タルク | 未調査 | | | | | |
 | 炭酸ジアルキル(14,15) | 未調査 | | | | | |
 | 炭酸ナトリウム | 未調査 | | | | | |
@@ -371,7 +371,7 @@
 | トリプロピレングリコール | 未調査 | | | | | |
 | トリベヘン酸グリセリル | 未調査 | | | | | |
 | トリポリヒドロキシステアリン酸ジペンタエリスリチル | 未調査 | | | | | |
-| トリメチルシロキシケイ酸 | 未調査 | | | | | |
+| トリメチルシロキシケイ酸 | 解説追加済み | 皮膜形成・化粧持ちの調整 | https://www.shinetsusilicone-global.com/products/personalcare/pdf/KF/KF-7312J.pdf | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | トリラウレス-4リン酸 | 未調査 | | | | | |
 | トレオニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | 2-アルキル-N-カルボキシメチル-N-ヒドロキシエチルイミダゾリニウムベタイン | 未調査 | | | | | |
@@ -415,13 +415,13 @@
 | ビターオレンジ葉/枝油 | 未調査 | | | | | |
 | ビタミンB12(シアノコバラミン) | 未調査 | | | | | |
 | ヒドロキシエチルウレア | 未調査 | | | | | |
-| ヒドロキシエチルセルロース | 未調査 | | | | | |
+| ヒドロキシエチルセルロース | 解説追加済み | 増粘・皮膜形成 | https://cosmileeurope.eu/inci/detail/7114/hydroxyethylcellulose/、https://origin-www.ashland.com/industries/personal-and-home-care/oral-care/natrosol-hydroxyethylcellulose | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | ヒドロキシステアリン酸コレステリル | 未調査 | | | | | |
 | ヒドロキシプロピルグアーガム | 未調査 | | | | | |
-| ヒドロキシプロピルセルロース | 未調査 | | | | | |
+| ヒドロキシプロピルセルロース | 解説追加済み | 皮膜形成・粘度調整 | https://cosmileeurope.eu/inci/detail/7182/hydroxypropylcellulose/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | ヒドロキシプロピルデンプン | 未調査 | | | | | |
-| ヒドロキシプロピルデンプンリン酸 | 未調査 | | | | | |
-| ヒドロキシプロピルメチルセルロース | 未調査 | | | | | |
+| ヒドロキシプロピルデンプンリン酸 | 解説追加済み | 増粘・分散安定 | https://www.roquette.com/jp/view/content/35778/full/1/35506 | 2026-12-04 | バッチ08（この変更を含むコミット） | |
+| ヒドロキシプロピルメチルセルロース | 解説追加済み | 粘度調整・皮膜形成 | https://cosmileeurope.eu/inci/detail/7169/hydroxypropyl-methylcellulose/ | 2026-12-04 | バッチ08（この変更を含むコミット） | |
 | ヒドロキシプロリン | 未調査 | | | | | |
 | ヒドロキシメトキシベンゾフェノンスルホン酸3水塩 | 未調査 | | | | | |
 | ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム | 未調査 | | | | | |
