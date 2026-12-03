@@ -15,10 +15,10 @@
 | アーモンド油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | アクアフィルスドロミエエキス液 | 解説追加済み | 整肌 | https://www.avene.co.jp/products/bc/23/ | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | アクアフィルスドロミエ培養液 | 解説追加済み | 整肌 | https://pierrefabreformed.com/en/asset/c-restoretm-avene、https://www.shiseido.co.jp/sw/onlinestore/products/H43001.html | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
-| アクリル酸・メタクリル酸アルキル共重合体 | 解説追加済み | 増粘・乳化安定 | https://www.sumitomoseika.co.jp/productarticles/seq12/ | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| アクリレーツ・酢酸ビニル共重合体 | 解説追加済み | 皮膜形成 | https://patents.google.com/patent/US11291618B2/en | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| アクリレーツクロスポリマー-2-ナトリウム | 解説追加済み | 吸収 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| アクリロイルジメチルタウリンアンモニウム・ビニルピロリドン共重合体 | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-avc | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| アクリル酸・メタクリル酸アルキル共重合体 | 解説追加済み | 増粘・乳化安定 | https://www.sumitomoseika.co.jp/productarticles/seq12/ | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| アクリレーツ・酢酸ビニル共重合体 | 解説追加済み | 皮膜形成 | https://patents.google.com/patent/US11291618B2/en | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| アクリレーツクロスポリマー-2-ナトリウム | 解説追加済み | 吸収 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| アクリロイルジメチルタウリンアンモニウム・ビニルピロリドン共重合体 | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-avc | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アケビ茎エキス | 未調査 | | | | | |
 | アジピン酸 | 未調査 | | | | | |
 | アスコフィルムノドスムエキス | 未調査 | | | | | |
@@ -37,13 +37,13 @@
 | アミノメチルプロパノール | 未調査 | | | | | |
 | アミノメチルプロパンジオール | 未調査 | | | | | |
 | アラニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| アラビアゴム | 解説追加済み | 増粘・処方安定 | https://www.seppic.com/sites/seppic/files/2023/07/11/2023%20Index%20-%20Seiwa%20_compressed.pdf#page=18 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| アラビアゴム | 解説追加済み | 増粘・処方安定 | https://www.seppic.com/sites/seppic/files/2023/07/11/2023%20Index%20-%20Seiwa%20_compressed.pdf#page=18 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アルカリゲネス産生多糖体 | 未調査 | | | | | |
 | アルガンオイル | 解説追加済み | 油分を補う・感触調整 | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | アルキル-1,3-ジメチルブチルエーテル | 未調査 | | | | | |
 | アルキル(C20-22)リン酸 | 未調査 | | | | | |
 | アルキルグリコシド | 未調査 | | | | | |
-| アルギン酸ナトリウム | 解説追加済み | 増粘・結着 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| アルギン酸ナトリウム | 解説追加済み | 増粘・結着 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | アルゲエキス | 未調査 | | | | | |
 | アルテア根エキス | 未調査 | | | | | |
 | アルテロモナス発酵エキス | 未調査 | | | | | |
@@ -64,10 +64,10 @@
 | イソステアリン酸ポリグリセリル | 未調査 | | | | | |
 | イソステアリン酸水添ヒマシ油 | 未調査 | | | | | |
 | イソノナン酸イソトリデシル | 未調査 | | | | | |
-| イソブタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| イソプロパノール | 解説追加済み | 溶剤 | https://pubchem.ncbi.nlm.nih.gov/compound/isopropyl-alcohol | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| イソブタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| イソプロパノール | 解説追加済み | 溶剤 | https://pubchem.ncbi.nlm.nih.gov/compound/isopropyl-alcohol | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | イソヘキサデカン | 未調査 | | | | | |
-| イソペンタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| イソペンタン | 解説追加済み | 噴射剤 | https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | イソマルト | 未調査 | | | | | |
 | イソロイシン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | イチヤクソウエキス | 未調査 | | | | | |
@@ -136,7 +136,7 @@
 | カプロオイルスフィンゴシン | 未調査 | | | | | |
 | カプロオイルフィトスフィンゴシン | 未調査 | | | | | |
 | カムカムエキス | 未調査 | | | | | |
-| カラギーナン | 解説追加済み | 増粘 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| カラギーナン | 解説追加済み | 増粘 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | ガラクトアラビナン | 未調査 | | | | | |
 | カラメル | 未調査 | | | | | |
 | カリンエキス | 未調査 | | | | | |
@@ -247,7 +247,7 @@
 | ジポリヒドロキシステアリン酸ポリグリセリル-2 | 未調査 | | | | | |
 | ジメチコノール | 未調査 | | | | | |
 | シメチコン | 未調査 | | | | | |
-| ジメチコンクロスポリマー | 解説追加済み | 増粘・感触調整 | https://www.dow.com/en-us/pdp.dowsil-9041-silicone-elastomer-blend.03169677z.html | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| ジメチコンクロスポリマー | 解説追加済み | 増粘・感触調整 | https://www.dow.com/en-us/pdp.dowsil-9041-silicone-elastomer-blend.03169677z.html | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | ジメチルイソソルバイド | 未調査 | | | | | |
 | ジメチルシロキサン・メチル(ウンデシルグリセリルエーテル)シロキサン共重合体 | 未調査 | | | | | |
 | ジモルホリノピリダジノン | 未調査 | | | | | |
@@ -470,12 +470,12 @@
 | ホスホリルオリゴ糖カルシウム | 未調査 | | | | | |
 | ボタンエキス | 未調査 | | | | | |
 | ホップエキス | 未調査 | | | | | |
-| ポリアクリルアミド | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| ポリアクリルアミド | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | ポリアクリル酸アルキル | 未調査 | | | | | |
-| ポリアクリル酸ナトリウム | 解説追加済み | 増粘・乳化安定 | https://my.basf.com/en-US/pdp/30531250 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| ポリアクリル酸ナトリウム | 解説追加済み | 増粘・乳化安定 | https://my.basf.com/en-US/pdp/30531250 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | ポリアクリル酸塩 | 未調査 | | | | | |
-| ポリアクリレート-13 | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| ポリアクリロイルジメチルタウリンナトリウム | 解説追加済み | 増粘・質感調整 | https://www.clariant.com/en/Solutions/Products/2018/03/16/11/16/Aristoflex-Silk | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| ポリアクリレート-13 | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| ポリアクリロイルジメチルタウリンナトリウム | 解説追加済み | 増粘・質感調整 | https://www.clariant.com/en/Solutions/Products/2018/03/16/11/16/Aristoflex-Silk | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | ポリアスパラギン酸ナトリウム | 未調査 | | | | | |
 | ポリイソブテン | 未調査 | | | | | |
 | ポリエチレン | 未調査 | | | | | |
@@ -610,14 +610,14 @@
 | (C14-22)アルコール | 未調査 | | | | | |
 | (C20-22)アルコール | 未調査 | | | | | |
 | (C20-40)パレス-10 | 未調査 | | | | | |
-| (アクリルアミド/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| (アクリルアミド/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・質感調整 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (アクリル酸/アクリル酸アルキル(C10-30))コポリマー | 未調査 | | | | | |
-| (アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・乳化安定 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| (アクリレーツ/アクリル酸アルキル(C10-30))クロスポリマー | 解説追加済み | 増粘・乳化安定 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | バッチ03（この変更を含むコミット） | |
-| (アクリロイルジメチルタウリンアンモニウム/メタクリル酸ベヘネス-25)クロスポリマー | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-hmb | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| (アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー | 解説追加済み | 増粘・乳化安定 | https://www.seppic.com/sites/seppic/files/2020/03/17/2020-seppic_index-beauty-care.pdf.pdf#page=25 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| (アクリレーツ/アクリル酸アルキル(C10-30))クロスポリマー | 解説追加済み | 増粘・乳化安定 | https://journals.sagepub.com/doi/full/10.1177/1091581817707927 | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
+| (アクリロイルジメチルタウリンアンモニウム/メタクリル酸ベヘネス-25)クロスポリマー | 解説追加済み | 増粘・ゲル化 | https://www.clariant.com/en/products/aristoflex-hmb | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (エイコサン二酸/テトラデカン二酸)ポリグリセリル-10 | 未調査 | | | | | |
 | (カプリル酸/カプリン酸)ヤシアルキル | 未調査 | | | | | |
-| (ジメチコン/ビニルジメチコン)クロスポリマー | 解説追加済み | 増粘・感触調整 | https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml | 2026-12-04 | バッチ03（この変更を含むコミット） | |
+| (ジメチコン/ビニルジメチコン)クロスポリマー | 解説追加済み | 増粘・感触調整 | https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | (ジメチルアクリルアミド/アクリロイルジメチルタウリンナトリウム)クロスポリマー | 未調査 | | | | | |
 | (スチレン/ビニルピロリドン)コポリマー | 未調査 | | | | | |
 | (チタン/酸化チタン)焼結物 | 未調査 | | | | | |
