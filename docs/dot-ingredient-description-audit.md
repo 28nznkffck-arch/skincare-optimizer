@@ -1793,3 +1793,20 @@
 - `npm run guide:build`、`npm run guide:check`、`npm run ingredients:check`、`npm run search:verify`（396ケース）、`npm test`（187件全合格）、`git diff --check`。
 - 全959カードのID・五十音順、旧アンカー881件、カード外のHTML、成分索引を維持。対象外316カードは変更なし。有効辞書と生成HTMLの対象643カードは用途・本文・注記が一致。男女のカタログ・成分原本検証も成功。
 - 変更ファイルは辞書、生成されたHTML、台帳の3つ。既存リンク先のうち成分ページへのリンク・保存値を維持。履歴の書き換え、mainへのマージ、デプロイ設定の変更は行っていない。
+
+## 第3回独立監査：個別指摘の是正
+
+- 2026-12-05（JST）。監査固定版と是正開始時の専用ブランチは `6065b193ef67dcf49052699d0a1877d030638dd1`。mainは `54c0e5da1fd868cda3afd58f15c567b4969af75a`。入力は `ingredient-audit-round03.md` 第6版。
+- 30成分の判定は問題なし23、軽微6、重大0、根拠確認不能1。軽微6は開始時点の生成HTMLにも残っていたため今回是正。根拠確認不能1は用途を保留したまま同定出典と表示を改善。以下7成分はすべて、第3回で新たに監査済みとなった30成分の差分監査対象。指摘なしの23成分はこのコミットでは変更しない。
+
+| 台帳番号・成分 | 対応・変更点 | 確認根拠 |
+|---|---|---|
+| 83 オークエキス | 用途の「整肌」を外し「保湿（配合例）」に限定。出典は転送先の同一PDF・該当頁に更新 | [コーセー資料1頁脚注1](https://koseholdings.co.jp/ja/media/2018/08/20180816.pdf#page=1)はヨーロッパナラ木エキスを含む組み合わせを保湿と説明。成分単独やナラ属一般についての試験ではない。 |
+| 86 オクテニルコハク酸デンプンアルミニウム | 吸油・べたつき調整の現行メーカー資料を主出典にした。直接取得できないStepan処方の旧URLを下記に記録し、カードから外した | [Nouryon Dry-Flo Pure](https://www.nouryon.com/ja-jp/product/dry-flo-pure/)の吸油・感触調整の説明と[販売元の同一グレード](https://www.essentialingredients.com/Products/Detail/AN-DryFloPure-050-CT)のINCIを照合。旧[Stepan 1520](https://www.stepan.com/content/dam/stepan-dot-com/webdam/website-product-documents/starter-formulations/StepanFormulation1520.pdf)は直接閲覧できる安定した同一処方のURLを確認できず、恒久的な失効とは断定しない。 |
+| 95 オレイン酸(トリエチレングリコール/プロピレングリコール) | 用途保留を維持。同一混合原料の同定だけを示す資料と注記を追加。資生堂の商品URLは配合例に1回だけ残した | [日本化粧品工業会PDF20頁・連番466・509027](https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=20)は2種類のグリコールそれぞれのオレイン酸モノ／ジエステルが主体と定義。部外品の添加可能区分や実際の成分表示は補助資料で、当該混合原料の用途は示さない。名称・別表記・成分コードで再検索し、用途を確定できる資料は得られなかった。 |
+| 105 オレンジ果実エキス | 見出しと本文で、肌をすこやかに保つ用途と、製品中の成分の酸化防止を分けた | [COSMILEの当該果実エキス](https://cosmileeurope.eu/inci/detail/20349/citrus-sinensis-fruit-extract/)はANTIOXIDANTとSKIN CONDITIONINGを別に掲げる。 |
+| 109 加水分解キシラン | 加水分解物の整肌用途と、出発原料の植物細胞壁について出典を分けて表示 | [COSMILEの同一INCI](https://cosmileeurope.eu/inci/detail/7041/hydrolyzed-xylan/)は加水分解と整肌。[原料キシランの総説](https://pubmed.ncbi.nlm.nih.gov/36748082/)の要旨は植物の細胞壁中に含まれることを扱う。総説から化粧品用途を推定しない。 |
+| 110 加水分解クチナシエキス | 見出しと本文に、酸化防止の対象が化粧品に含まれる成分であることを明示 | [COSMILEの同一INCI](https://cosmileeurope.eu/inci/detail/6861/hydrolyzed-gardenia-florida-extract/)のANTIOXIDANTは配合成分の酸化・劣化防止。肌に対する抗酸化や着色は導かない。 |
+| 111 加水分解コーンスターチ | 見出し・本文とも保水・粘度調整を製品側の用途とし、結合は粉状の製品をまとめることに限定 | [COSMILEの同一INCI](https://cosmileeurope.eu/inci/detail/6835/hydrolyzed-corn-starch/)のHUMECTANT・VISCOSITY CONTROLLING・BINDINGを照合。整肌の欄は製品の保水とは別で、今回の説明には含めない。 |
+
+前回の全数点検では規格・部位・同一INCI・引用行とURLを重点化した。一方、段落単位で用途が概ね合う場合、見出しの全用途を個別に照合しないケースと、「酸化」「水分」「結合」の作用対象を省いても通すケースが残った。さらに、同一カードで有効な出典がある場合の冗長なURLや、用途保留カードの例外重複を分離して追跡できていなかった。水平展開では用途見出し・本文の命題ごとに、出典の原料、作用対象、機能、適用範囲を対応させ、役割別の出典と生成HTMLのリンクを再点検する。
