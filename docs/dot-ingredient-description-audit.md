@@ -1810,3 +1810,296 @@
 | 111 加水分解コーンスターチ | 見出し・本文とも保水・粘度調整を製品側の用途とし、結合は粉状の製品をまとめることに限定 | [COSMILEの同一INCI](https://cosmileeurope.eu/inci/detail/6835/hydrolyzed-corn-starch/)のHUMECTANT・VISCOSITY CONTROLLING・BINDINGを照合。整肌の欄は製品の保水とは別で、今回の説明には含めない。 |
 
 前回の全数点検では規格・部位・同一INCI・引用行とURLを重点化した。一方、段落単位で用途が概ね合う場合、見出しの全用途を個別に照合しないケースと、「酸化」「水分」「結合」の作用対象を省いても通すケースが残った。さらに、同一カードで有効な出典がある場合の冗長なURLや、用途保留カードの例外重複を分離して追跡できていなかった。水平展開では用途見出し・本文の命題ごとに、出典の原料、作用対象、機能、適用範囲を対応させ、役割別の出典と生成HTMLのリンクを再点検する。
+
+## 第3回独立監査：643成分への水平展開
+
+- 2026-12-05 JST。開始と監査固定版：`6065b193ef67dcf49052699d0a1877d030638dd1`。個別是正：`404025937f37c36509b7c0c005858c9fc7a26b82`。水平展開の最終版はこの節を含むコミット。公開した最終SHAは別途報告する。main及び独立監査の固定版は不変。
+- 対象は初回に用途未確認だった全643。第1回60・第2回60・第3回30の独立監査済み150の集合は各報告にある成分名で突合。今回水平展開では**58成分**を更新（第1回8・第2回5・第3回1、独立監査前44）。個別是正の7成分とは重複なし。差分監査対象は両コミットで**21成分**。
+- 第3回の軽微6件は今回すべて修正。根拠確認不能1件の用途は保留維持。水平展開後も「用途の確認中」は従前の同じ3成分（640/643件は用途掲載）。これは独立監査済み件数とは別。
+
+### 点検範囲・結果
+
+643成分すべての有効辞書、本文、用途見出し、注記・参照を生成HTMLと対照。以前確認した原料規格・引用位置・出典本文は、現行の説明が同じ範囲かを確認して再利用した。次表の候補件数は機械抽出・重複あり。候補数、確定した修正、根拠不足による保留は別。取得時の状態と文献が裏付ける内容も別に扱った。
+
+| 類型 | 全643からの優先候補と判定方法 | 修正・判断保留 |
+|---|---|---|
+| 用途見出しと本文・出典の範囲 | 複数用途の見出し330、機能データベースだけを根拠とする275。各用途を本文と照合し、由来・化学構造と機能を別に確認。分類名の表記差と実質の欠落を区別 | 用途の範囲10成分。原料そのものの用途に確認が取れない既存3件は保留 |
+| 酸化防止と作用対象 | 酸化関連12候補。化粧品中の成分の劣化防止、毛髪に作用する還元、肌の保護を分けて再照合 | 作用対象を明示4、組み合わせに限定1。本文ですでに製品側と明示したものは維持 |
+| 保水・保湿／製品と肌 | 保水・湿潤・保湿の近接候補137、製品と肌・髪の対象語が近接59。COSMILE HUMECTANTの製品側、MOISTURISINGや成分別資料の肌側を分離。団体資料の定義が異なる場合はその資料の説明を優先 | 保水の対象16、保水と皮膚を別の根拠にした3、その他の作用対象1成分。用途がないとは断定せず、裏付けた範囲に限定 |
+| 結合・粉体 | 結合・粉体・まとまり関連66候補。分子の化学結合、粉状製品をまとめる用途、粘度等を区別 | 10成分の本文・見出し。化学結合のみの記載、別途用途が裏付けられるケースは維持 |
+| 同一混合原料・配合例 | 混合や配合例86候補。同一INCI・同一組成の技術資料、規格書、製品の配合目的を突合。類似混合物や含有成分単独を根拠にしない | 混合物の範囲を明示11成分。オレイン酸の当該混合原料は個別是正で同定のみ、用途は保留 |
+| URL閲覧性 | 現行の根拠URL（配合例・表示出典を除き、同じPDFのページ指定はURL単位で束ねる）693件を直接取得と閲覧性に分けて検査 | 個別是正でStepan文書をメーカーの現行情報に切り替え。水平展開での閲覧性のみの修正は0成分。直接抽出できない資料186件は下表で区別 |
+| 同一URLの重複 | 展開後の全643カードの出典・配合例の実際のリンクを比較 | 開始時に2カード2組。個別是正のオレイン酸と、水平展開の酵母培養上澄液で各1組を解消し、商品URLは保持。終了時0 |
+
+### 原因・再発防止
+
+1. 前回は原料の同定・リンク・引用行を点検したが、「同じ原料の資料がある」と「見出し・本文が言うすべての用途をその資料が示す」を分け切れなかった。群全体・混合原料の用途が、個別見出しで単独の用途に見える場合もあった。今後は見出しを用途ごと、本文を由来・化学構造・作用の命題ごとに分け、同一原料／該当行／作用対象／試験対象や配合例の範囲を照合する。
+2. 作用を表す単語が合っていると、読み手が肌への効果と受け取り得る「酸化を抑える」「水分を保つ」「原料をまとめる」を通していた。製品・粉体・肌・髪は主語や目的語で必ず明示する。英語の機能ラベルは資料ごとの定義を読み、単語だけで翻訳しない。
+3. URLの一時取得失敗、後継ページ、PDFの画像表、取得上限は別々に扱う。旧リンクを安易に死活判定せず、別の出典に代える場合も同一規格・命題を確認し、旧URLと理由を台帳に残す。
+4. 用途保留カードで商品表示リンクを最低1本残す従来の分岐が、同じ配合例との二重表示を起こした。用途を捏造せず、同定できる規格資料をその目的に限定して表示し、生成カードで商品URLを1回にした。次回も宣言・展開後・HTMLで三重に見て、URLの消失と重複を切り分ける。
+5. 前回の最終確認は出典と文章の大まかな一致だった。今後はPDF内の参照行だけでなく、適用範囲の限定表現が用途見出し、本文、注記のすべてで保たれることを確認してからコミットする。
+
+### 全変更成分と差分
+
+「第1〜3回」はWorkの独立監査済みの範囲。個別是正の7成分は前節、以下は水平展開の全変更成分。
+
+| 成分 | 独立監査 | 変更箇所 | 変更理由・根拠の範囲 | 変更した代表出典 |
+|---|---|---|---|---|
+| アクアフィルスドロミエエキス液 | 第1回 | 用途：整肌 → 整肌用の組み合わせの一部、本文、注記 | 混合：Avene／資生堂の整肌の出典は複数原料の組み合わせ。本文と見出しを同じ範囲に限定 | [整肌目的と温泉水の細菌由来の説明（アベンヌ）](<https://www.avene.co.jp/products/bc/23/>) |
+| アクアフィルスドロミエ培養液 | 第1回 | 用途：整肌 → 整肌用の組み合わせの一部、本文、注記 | 混合：Avene／資生堂の整肌の出典は複数原料の組み合わせ。本文と見出しを同じ範囲に限定 | [原料の由来（ピエール ファーブル）](<https://pierrefabreformed.com/en/asset/c-restoretm-avene>) |
+| アスパラギン酸 | 第1回 | 用途：整肌・保湿 → 整肌、本文、出典 | 用途の範囲：CIRのアミノ酸群の用途を個別の保湿に外挿せず、同一INCIの個別機能を採用 | [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/1271/aspartic-acid/>) |
+| アラニン | 第1回 | 用途：整肌・保湿 → 整肌、本文、出典 | 用途の範囲：CIRのアミノ酸群の用途を個別の保湿に外挿せず、同一INCIの個別機能を採用 | [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/572/alanine/>) |
+| イソロイシン | 第1回 | 用途：整肌・保湿 → 整肌、本文、出典 | 用途の範囲：CIRのアミノ酸群の用途を個別の保湿に外挿せず、同一INCIの個別機能を採用 | [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/7448/isoleucine/>) |
+| グリシン | 第1回 | 用途：整肌・保湿・pH調整 → 整肌・pH調整、本文、出典 | 用途の範囲：CIRのアミノ酸群の用途を個別の保湿に外挿せず、同一INCIの個別機能を採用 | [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/6084/glycine/>) |
+| トレオニン | 第1回 | 用途：整肌・保湿 → 毛髪コンディショニング、本文、出典 | 用途の範囲：CIRのアミノ酸群の用途を個別の保湿に外挿せず、同一INCIの個別機能を採用 | [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/16137/threonine/>) |
+| フェニルアラニン | 第1回 | 用途：整肌・保湿 → 整肌、本文、出典 | 用途の範囲：CIRのアミノ酸群の用途を個別の保湿に外挿せず、同一INCIの個別機能を採用 | [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/11575/phenylalanine/>) |
+| アスペルギルス/ツバキ種子発酵エキス液 | 第2回 | 用途：保湿 → 保湿用の組み合わせの一部、本文 | 混合：資生堂資料の保湿の主語を発酵エキスとグリセリンの組み合わせに限定 | [NITE掲載の化粧品表示名称資料：発酵エキスの定義](<https://www.nite.go.jp/data/000123350.pdf#page=89>)、[資生堂：ツバキ種子発酵エキスの保湿用途](<https://www.shiseido.co.jp/aqua/aquawellness/aqualotion/>) |
+| アセロラ果実エキス | 第2回 | 用途：保湿 → 保湿用の組み合わせの一部 | 混合：本文が限定した複合原料・配合例の用途を見出しにも反映 | [江原道：アセロラ果実エキスの保湿用途](<https://www.kohgendo.com/brand/the_skinwake/>) |
+| アルゲエキス | 第2回 | 用途：保湿・整肌 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [Cosmetics Europe：藻類抽出物の定義と化粧品用途](<https://cosmileeurope.eu/inci/detail/627/algae-extract/>) |
+| イソマルト | 第2回 | 用途：保湿・吸湿 → 製品の保水、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [Cosmetics Europe：イソマルトの保湿用途](<https://cosmileeurope.eu/inci/detail/7451/isomalt/>)、[恵比須化学工業：イソマルトの原料情報](<https://www.ebisukagaku.com/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1-products/%E5%8C%96%E7%B2%A7%E5%93%81%E5%8E%9F%E6%96%99-cosmetic/>) |
+| イチヤクソウエキス | 第2回 | 用途：保湿・整肌 → 保湿・整肌（組み合わせの例） | 混合：本文が限定した複合原料・配合例の用途を見出しにも反映 | [資生堂：イチヤクソウエキスの整肌・保湿配合例](<https://corp.shiseido.com/jp/newsimg/3051_p1o04_jp.pdf>)、[資生堂：イチヤクソウエキスを含む保湿用原料の例](<https://corp.shiseido.com/jp/releimg/1750-j.pdf>) |
+| 加水分解イネ葉エキス | 第3回 | 用途：保湿 → 保湿用の組み合わせの一部 | 混合：メーカーが用途を示す組み合わせの一部と明記 | [ドクターフィル コスメティクス：保湿成分の原料名と配合目的](<https://prtimes.jp/main/html/rd/p/000000030.000049980.html>) |
+| カンテン | 未監査 | 用途：粘度調整・結合 → 粘度調整・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：AGAR](<https://cosmileeurope.eu/inci/detail/533/agar/>) |
+| キシリチルグルコシド | 未監査 | 用途：保湿 → 製品の保水・整肌、本文、注記、出典 | 保水と皮膚の区別：COSMILEの単一原料とメーカーの三種混合の用途を分離 | [Seppic：キシリチルグルコシドを含む三種混合原料の保湿用途](<https://www.seppic.com/en-DE/product/aquaxyl/01t20000000YnTdAAK>) |
+| グリコーゲン | 未監査 | 用途：保湿・整肌 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：GLYCOGEN](<https://cosmileeurope.eu/inci/detail/6112/glycogen/>) |
+| グルコース | 未監査 | 用途：保湿 → 製品の保水、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：GLUCOSE](<https://cosmileeurope.eu/inci/detail/5897/glucose/>) |
+| グルコシルヘスペリジン | 未監査 | 用途：保湿・整肌 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：GLUCOSYL HESPERIDIN](<https://cosmileeurope.eu/inci/detail/5903/glucosyl-hesperidin/>) |
+| グルコシルルチン | 未監査 | 用途：酸化防止 → 製品中の成分の酸化防止（組み合わせの例） | 組み合わせ限定：韓国特許の配合例を見出しにも反映 | [韓国特許：グルコシルルチンを含む酸化防止用の組み合わせ](<https://patents.google.com/patent/KR102301123B1/en>)、[PubChem：α-グルコシルルチンの構造（CID 5489459）](<https://pubchem.ncbi.nlm.nih.gov/compound/5489459>) |
+| 酵母培養上澄液 | 未監査 | 注記、出典、リンク表示 | 重複：同名規格の同定資料を追加し商品URLは1回、用途保留維持 | [日本化粧品工業会：医薬部外品原料の定義（PDF 33ページ、連番812・520410）](<https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=33>) |
+| コメデンプン | 未監査 | 用途：吸収・基剤・粘度調整 → 吸収・粉体の結合・かさや粘度の調整、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：ORYZA SATIVA STARCH](<https://cosmileeurope.eu/inci/detail/9979/oryza-sativa-starch/>) |
+| 酢酸ビニル・ビニルピロリドン共重合体 | 未監査 | 用途：皮膜形成・結合 → 皮膜形成・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：VP VA COPOLYMER](<https://cosmileeurope.eu/inci/detail/16954/vp-va-copolymer/>) |
+| シクロヘキサンジカルボン酸ビスエトキシジグリコール | 未監査 | 用途：湿潤・乳化安定 → 製品の保水・乳化安定 | 保水：見出しの湿潤が製品水分を指すと明示 | [COSMILE Europe：BIS ETHOXYDIGLYCOL CYCLOHEXANE 1 4 DICARBOXYLATE](<https://cosmileeurope.eu/inci/detail/1741/bis-ethoxydiglycol-cyclohexane-1-4-dicarboxylate/>)、[厚生労働省 医薬部外品の添加物リスト](<https://www.mhlw.go.jp/web/t_doc?dataId=00tb3720&dataType=1&pageNo=1>) |
+| ジヒドロキシプロピルアルギニン塩酸塩 | 未監査 | 用途：保湿・毛髪コンディショニング → 製品の保水・毛髪コンディショニング、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：DIHYDROXYPROPYL ARGININE HCL](<https://cosmileeurope.eu/inci/detail/4514/dihydroxypropyl-arginine-hcl/>) |
+| シロツメクサエキス | 未監査 | 用途：整肌・酸化防止 → 整肌・製品中の成分の酸化防止、本文 | 酸化防止：COSMILEの作用対象を明示 | [COSMILE Europe：TRIFOLIUM REPENS EXTRACT](<https://cosmileeurope.eu/inci/detail/16424/trifolium-repens-extract/>) |
+| スーパーオキシドジスムターゼ | 未監査 | 用途：酸化防止・整肌 → 製品中の成分の酸化防止・整肌、本文 | 酸化防止：COSMILEの作用対象を明示 | [COSMILE Europe：SUPEROXIDE DISMUTASE](<https://cosmileeurope.eu/inci/detail/15738/superoxide-dismutase/>) |
+| セレシン | 未監査 | 用途：硬さ・粘度調整・結合 → 粘度調整・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：CERESIN](<https://cosmileeurope.eu/inci/detail/2840/ceresin/>) |
+| チオタウリン | 未監査 | 用途：酸化防止 → 製品中の成分の酸化防止、本文 | 酸化防止：COSMILEの作用対象を明示 | [COSMILE Europe：THIOTAURINE](<https://cosmileeurope.eu/inci/detail/16133/thiotaurine/>) |
+| テアニン | 未監査 | 用途：保湿・整肌 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：THEANINE](<https://cosmileeurope.eu/inci/detail/16087/theanine/>) |
+| ディオスコレアパンタイカ根エキス | 未監査 | 用途：保湿・エモリエント（肌を柔らかく保つ） → 製品の保水・エモリエント（肌を柔らかく保つ）、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：DIOSCOREA PANTHAICA ROOT EXTRACT](<https://cosmileeurope.eu/inci/detail/4790/dioscorea-panthaica-root-extract/>)、[三省製薬：黄山薬抽出液の化粧品・医薬部外品の表示欄](<https://www.sansho-pharma.com/products/materialslist/pdf/sanshopharma_materialslist.pdf#page=15>) |
+| デキストリン | 未監査 | 用途：結合・粘度調整 → 粉体の結合・粘度調整、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：DEXTRIN](<https://cosmileeurope.eu/inci/detail/4244/dextrin/>) |
+| テンニンカ果実エキス | 未監査 | 用途：保湿 → 製品の保水、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：RHODOMYRTUS TOMENTOSA FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/13705/rhodomyrtus-tomentosa-fruit-extract/>) |
+| トランス-レスベラトロール | 未監査 | 用途：酸化防止・皮膚保護 → 製品中の成分の酸化防止・皮膚保護、本文 | 酸化防止：COSMILEの作用対象を明示 | [COSMILE Europe：RESVERATROL](<https://cosmileeurope.eu/inci/detail/13641/resveratrol/>) |
+| トリプロピレングリコール | 未監査 | 用途：保湿・乳化安定化 → 製品の保水・乳化安定化、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：TRIPROPYLENE GLYCOL](<https://cosmileeurope.eu/inci/detail/16566/tripropylene-glycol/>) |
+| ハチミツ | 未監査 | 用途：保湿 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：HONEY](<https://cosmileeurope.eu/inci/detail/22038/honey/>) |
+| ハチミツエキス | 未監査 | 用途：保湿・整肌 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：HONEY EXTRACT](<https://cosmileeurope.eu/inci/detail/22039/honey-extract/>) |
+| パラフェノールスルホン酸ナトリウム(二水和物) | 未監査 | 用途：防臭・微生物の増殖抑制 → 防臭（同系列原料の用途）、本文、注記 | 用途の範囲：二水和物の規格定義と、一般名の用途資料を分離 | [欧州委員会：フェノールスルホン酸ナトリウムの用途](<https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out123cm_en.pdf#page=383>)、[PMDA掲載の医薬部外品原料規格：二水和物の定義](<https://www.pmda.go.jp/files/000240227.pdf#page=2087>) |
+| ヒオウギエキス | 未監査 | 用途：保湿 → 保湿用の組み合わせの一部 | 混合：本文が限定した複合原料・配合例の用途を見出しにも反映 | [イプサ：ヒオウギエキスを含む保湿成分の配合例](<https://www.ipsa.co.jp/products/skincare/emulsion/43374.html?color=3&lang=ja>) |
+| ヒドロキシエチルウレア | 未監査 | 用途：保湿 → 製品の保水・保湿（原料例）、本文、出典 | 保水と皮膚の区別：特定規格の皮膚保湿用途と一般用途を区別 | [Nouryon技術資料：ヒドロキシエチルウレアの保湿向け原料例（Hydrovance）](<https://cms.safic-alcan.com/app/uploads/2026/01/tds_HYDROVANCE_TDS_2021_EN-59900.pdf#page=1>) |
+| フィトグリコーゲン | 未監査 | 用途：保湿・整肌 → 製品の保水・整肌（グリコーゲンの一般用途）、本文、出典 | 用途中の作用対象：グリコーゲンの一般用途を肌の保湿へ外挿しない | [キユーピー：トウモロコシ由来の化粧品原料の例](<https://www.kewpie.co.jp/finechemical/plant/glycogen.html>) |
+| フルクトース | 未監査 | 用途：保湿 → 製品の保水、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：FRUCTOSE](<https://cosmileeurope.eu/inci/detail/5723/fructose/>) |
+| ヘーゼルナッツ油 | 未監査 | 用途：保湿・エモリエント（肌を柔らかく保つ） → エモリエント（肌を柔らかく保つ） | 用途の範囲：化成品商事の同じ油の原料資料に記載があるエモリエントに限定。独立した保湿効果とはしない | [化成品商事：精製ヘーゼルナッツ油の原料資料](<https://www.kaseihin.co.jp/securewp/wp-content/uploads/2025/06/TX008022_Hazelnut_Oil_Refined_JPN_ver2.pdf>) |
+| ホオノキ抽出液 | 未監査 | 用途：保湿 → 保湿用の組み合わせの一部 | 混合：本文が限定した複合原料・配合例の用途を見出しにも反映 | [ホオノキ樹皮の原料例（JP2024005500A）](<https://patents.google.com/patent/JP2024005500A/ja>)、[小林製薬：複合保湿成分の内訳](<https://www.kobayashi.co.jp/seihin/kmn_lq/>) |
+| ポリアスパラギン酸ナトリウム | 未監査 | 用途：保湿・整肌 → 製品の保水・整肌、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：SODIUM POLYASPARTATE](<https://cosmileeurope.eu/inci/detail/15043/sodium-polyaspartate/>) |
+| ポリイソブテン | 未監査 | 用途：皮膜形成・粘度調整 → 皮膜形成・粘度調整・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：POLYISOBUTENE](<https://cosmileeurope.eu/inci/detail/12319/polyisobutene/>) |
+| ポリエチレングリコール/ポリオキシプロピレン/ポリブチレングリコール-8/5/3グリセリン | 未監査 | 用途：保湿 → 製品の保水、本文 | 保水：COSMILE HUMECTANTを製品の水分に限定 | [COSMILE Europe：PEG PPG POLYBUTYLENE GLYCOL 8 5 3 GLYCERIN](<https://cosmileeurope.eu/inci/detail/11304/peg-ppg-polybutylene-glycol-8-5-3-glycerin/>) |
+| ポリオキシエチレンポリオキシプロピレングリセリルエーテル(24E.O.)(24P.O.) | 未監査 | 出典 | 用途の範囲：皮膚の保湿は日油の同一仕様、溶剤はCOSMILEと出典ラベルを分離 | [日油：同一24E.O./24P.O.規格の保湿用途（PDF 54ページ）](<https://www.nof.co.jp/files/product/catalog/sogo/20190501.pdf#page=54>)（旧：[日油：化粧品用グリセリン誘導体の規格・用途](<https://www.nof.co.jp/files/product/catalog/sogo/20190501.pdf#page=54>)） |
+| マイクロクリスタリンワックス | 未監査 | 用途：硬さ・粘度調整 → 粘度調整・粉体の結合、本文 | 用途の範囲：粘度調整と粉体の結合を別に説明し、同じ出典からスティックの特性を外挿しない | [COSMILE Europe：MICROCRYSTALLINE WAX](<https://cosmileeurope.eu/inci/detail/22305/microcrystalline-wax/>) |
+| マルトデキストリン | 未監査 | 用途：結合・吸収 → 粉体の結合・吸収、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：MALTODEXTRIN](<https://cosmileeurope.eu/inci/detail/8624/maltodextrin/>) |
+| マンゴスチン樹皮エキス | 未監査 | 用途：保湿 → 保湿用の組み合わせの一部 | 混合：本文が限定した複合原料・配合例の用途を見出しにも反映 | [イプサ：CP-S-ME成分（保湿成分）の内訳](<https://www.ipsa.co.jp/on/demandware.static/-/Sites-IPSA-Library/ja_JP/dwf1104c54/mig/release/pdf/20250528_2.pdf>) |
+| マンニトール | 未監査 | 用途：保湿・結合 → 製品の保水・肌の保湿・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：MANNITOL](<https://cosmileeurope.eu/inci/detail/8681/mannitol/>) |
+| ヤシ脂肪酸アルギニン | 未監査 | 用途：洗浄 → 洗浄用原料の一部 | 混合：本文が限定した複合原料・配合例の用途を見出しにも反映 | [味の素ヘルシーサプライ：ヤシ脂肪酸アルギニン（AR-12）](<https://www.ahs.ajinomoto.com/products/cosme/cosme_list.html>) |
+| ライチー種子エキス | 未監査 | 用途：保湿 → 保湿用の組み合わせの一部、本文 | 混合：ウェーブの保湿配合例は複数原料の組み合わせ。オリザ油化の資料は種子の同定に限定 | [オリザ油化：ライチの種子を原料とする抽出物](<https://oryza.co.jp/product/litchi-seed/>)、[ウェーブコーポレーション：ライチー種子エキスの保湿配合例（注1）](<https://wave-b2b.com/product.php?id=239>) |
+| (マレイン酸/ビニルアルコール)コポリマーナトリウム | 未監査 | 用途：皮膜形成・結合 → 皮膜形成・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：SODIUM MA VINYL ALCOHOL COPOLYMER](<https://cosmileeurope.eu/inci/detail/14915/sodium-ma-vinyl-alcohol-copolymer/>) |
+| 異性化糖 | 未監査 | 用途：保湿 → 製品の保水・保湿（原料例）、本文、出典 | 保水と皮膚の区別：同一INCIの肌の保湿用の原料を別に確認 | [dsm-firmenich：同一INCIの異性化糖の肌の保湿向け原料例](<https://www.dsm-firmenich.com/en/businesses/perfumery-beauty/beauty-care/products/pentavitin.html>) |
+| 海塩 | 未監査 | 本文 | 同一INCIの機能と本文の欠落：粒の研磨と整肌は別の用途 | [COSMILE Europe：Sea Salt](<https://cosmileeurope.eu/inci/detail/22800/sea-salt/>) |
+| 合成ワックス | 未監査 | 用途：硬さ・粘度調整・結合 → 硬さ・粘度調整・粉体の結合、本文 | 結合：COSMILE BINDINGの範囲を粉状製品に明記 | [COSMILE Europe：SYNTHETIC WAX](<https://cosmileeurope.eu/inci/detail/15771/synthetic-wax/>) |
+
+### 保留と出典への到達性
+
+- 用途保留：オレイン酸(トリエチレングリコール/プロピレングリコール)・酵母培養上澄液・ポリエチレングリコール-20グリセリル。前二者の規格資料は同定用で、化粧品の用途を示さない。3件目は同一の表示に直接対応する規格と用途の組み合わせを確認できていない。植物部位・種の前回の保留も変更しない。
+- 直接取得で本文を抽出 507 URL。今回の直接本文抽出不可だが既取得本文あり 86、既取得本文なし 100、404系応答 0、今回の直接記録なし 0。以下は閲覧性・抽出上の保留。別経路で本文確認できた資料や、他の有効な根拠で用途を確認したカードを成分単位の用途保留に含めない。
+
+| 成分 | 参照URL | 直接取得または確認の状況 |
+|---|---|---|
+| ラウロイルグルタミン酸ジオクチルドデセス-2 | [ahs-amisoft.jp](<https://ahs-amisoft.jp/html/user_data/assets/pdf/others/inci/LGOD-2%28H%29_INCI_JP.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アラニン、ココイルアラニンナトリウム | [ajiaminoscience.eu](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMILITE-ACS-12-E-200729.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| カムカムエキス | [albion.co.jp](<https://albion.co.jp/site/g/gAAAORC/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| リンゴ酸 | [anzeninfo.mhlw.go.jp](<https://anzeninfo.mhlw.go.jp/anzen/gmsds/6915-15-7.html>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| N-ラウロイル-L-グルタミン酸ジ(コレステリル・ベヘニル・オクチルドデシル) | [beaker.media](<https://beaker.media/jsln_ingredients/552627>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ポリオキシエチレン・ポリオキシプロピレンデシルテトラデシルエーテル | [blaunon.co.jp](<https://blaunon.co.jp/wp/wp-content/uploads/2022/08/4e56ec8b3ac80b94af997b175d1a4f21.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| コハク酸ジエトキシエチル | [blaunon.co.jp](<https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf>) | 直接抽出不可・既取得本文なし。テキスト抽出ができないPDF。画像資料や文字レイヤーの有無を区別。前回は画像PDF9頁のKDEE該当行を目視。 |
+| トゲキリンサイ/ヒヂリメン/ミツイシコンブ/ウスバアオノリ/ワカメエキス | [brand.shiseido.co.jp](<https://brand.shiseido.co.jp/shiseido-perfect-sun-protector-hydro-gelcream-4514254201473.html?cgid=S2_Category_SunProtection>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イノノツスオブリクウスエキス | [bulk.co.jp](<https://bulk.co.jp/shop/pages/sp_ingredient_beauty>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリアクリル酸ナトリウム | [carecreations.basf.us](<https://carecreations.basf.us/files/pdf/Cosmedia-SP_PRES_13-04-2012.WCC.pdf>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| トゲキリンサイ/ミツイシコンブ/ウスバアオノリエキス | [cathy.co.jp](<https://cathy.co.jp/products_series/herbe-de-mer/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アルキルグリコシド | [chemical.kao.com](<https://chemical.kao.com/content/dam/sites/kao/chemical-kao-com/jpja/pdf/technology/saicm/article_05/SafetySummary_jpja_AG.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イソステアリン酸コレステリル | [chemical.kao.com](<https://chemical.kao.com/ja/products/B0011969_ja/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| シクロメチコン | [cir-reports.cir-safety.org](<https://cir-reports.cir-safety.org/view-attachment/?id=dfd2fe01-8d74-ec11-8943-0022482f06a6>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| アミノプロピルジメチコン | [cir-safety.org](<https://cir-safety.org/sites/default/files/FAR_Methicones_032022.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アルギン酸ナトリウム、カラギーナン | [cir-safety.org](<https://cir-safety.org/sites/default/files/plpogu092015final.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| オリーブ油脂肪酸ソルビタン、ジステアリン酸ソルビタン、セスキイソステアリン酸ソルビタン、セスキオレイン酸ソルビタン、トリステアリン酸ソルビタン、モノパルミチン酸ソルビタン、ラウリン酸ソルビタン | [cir-safety.org](<https://cir-safety.org/sites/default/files/sorbes122014FAR.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| タチバナ果皮エキス | [club.cosmeonline.com](<https://club.cosmeonline.com/product/849>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ラウロイルグルタミン酸ジオクチルドデセス-2 | [cores-ec.site](<https://cores-ec.site/ceralabo/products/detail/1163>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イリス根エキス | [corp.orbis.co.jp](<https://corp.orbis.co.jp/wp-content/uploads/2024/03/20240319_clnce.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イチヤクソウエキス | [corp.shiseido.com](<https://corp.shiseido.com/jp/newsimg/3051_p1o04_jp.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ジメチコンクロスポリマー | [cosme-hub.com](<https://cosme-hub.com/ingredients/3015>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| アルキル(C20-22)リン酸、(C20-22)アルコール | [cosmetic-material-database.custhelp.com](<https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/1352/~/sensanov-wr>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ジカプリン酸ネオペンチルグリコール | [cosmetic-material-database.custhelp.com](<https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/559/~/vistanol-npgc>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| ジモルホリノピリダジノン | [cosmileeurope.eu](<https://cosmileeurope.eu/de/inci/inhaltsstoff/4752/dimorpholinopyridazinone/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イソステアリン酸ポリエチレングリコール-10 | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/10350/peg-10-isostearate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシエチレンメチルエーテルジメチコン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/10389/peg-11-methyl-ether-dimethicone/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ヤシ油脂肪酸ポリオキシエチレンソルビタン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/10616/peg-20-sorbitan-cocoate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ローマカミツレ花油 | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/1068/anthemis-nobilis-flower-oil/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| パーム核脂肪酸ポリエチレングリコール-45グリセリル | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/10847/peg-45-palm-kernel-glycerides/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシエチレンコカミド | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/10946/peg-6-cocamide/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| オレイン酸ポリオキシエチレン(6)ソルビタン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/10975/peg-6-sorbitan-oleate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシエチレンアラキジルエーテル | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/1106/arachideth-20/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ジイソステアリン酸ポリエチレングリコール | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/11075/peg-8-diisostearate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ラウリン酸ポリエチレングリコール-80ソルビタン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/11128/peg-80-sorbitan-laurate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシエチレン・ポリオキシプロピレンジメチルエーテル | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/11191/peg-ppg-14-7-dimethyl-ether/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリエチレングリコール/ポリオキシプロピレン/ポリブチレングリコール-8/5/3グリセリン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/11304/peg-ppg-polybutylene-glycol-8-5-3-glycerin/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| テトライソステアリン酸ペンタエリトリット | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/11374/pentaerythrityl-tetraisostearate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| カプリルヒドロキサム酸 | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/2579/caprylhydroxamic-acid/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| N-オクタノイルグリシン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/2595/capryloyl-glycine/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| カラメル | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/2640/caramel/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| パルミトイルトリペプチド-1 | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/26603/palmitoyl-tripeptide-1/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| キイチゴエキス | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/27044/rubus-idaeus-fruit-extract/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ヒバマタエキス | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5727/fucus-vesiculosus-extract/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| フラーレン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5729/fullerenes/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ガラクトアラビナン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5746/galactoarabinan/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| レイシエキス | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5772/ganoderma-lucidum-extract/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ゲンチアナエキス | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5824/gentiana-lutea-root-extract/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| (ベヘン酸/エイコサン二酸)グリセリル | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5974/glyceryl-behenate-eicosadioate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ジベヘン酸グリセリル | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/5987/glyceryl-dibehenate/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ダイズステロール | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/6110/glycine-soja-sterols/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| グリコーゲン、フィトグリコーゲン | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/6112/glycogen/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| プルーン分解物 | [cosmileeurope.eu](<https://cosmileeurope.eu/inci/detail/6952/hydrolyzed-prunus-domestica/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| α-グルカン | [data.epo.org](<https://data.epo.org/publication-server/rest/v1.2/publication-dates/20230419/patents/EP3512955NWB1/document.pdf>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| チューベロース多糖体 | [doi.org](<https://doi.org/10.1111/ics.70124>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| イソステアリルグリセリルペンタエリスリチル、MA・ジイソブチレン共重合体ナトリウム液、パラフェノールスルホン酸ナトリウム(二水和物)、ヒマシ油脂肪酸、フェノールスルホン酸ナトリウム、ポリエチレングリコール/ポリオキシプロピレン-300/55コポリマー | [ec.europa.eu](<https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out123cm_en.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ピロロキノリンジオントリカルボン酸二ナトリウム | [episteme-net.com](<https://episteme-net.com/products/detail/stemscience_oil>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| エチルパラベン、パラベン、ブチルパラベン、プロピルパラベン、メチルパラベン | [eur-lex.europa.eu](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ベヘン酸グリセリル | [evident-ingredients.com](<https://evident-ingredients.com/products/emulsifiers-co-emulsifiers/evicare-gb>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| オレイン酸フィトステリル | [feelherb.s-herb.com](<https://feelherb.s-herb.com/component_dictionary/c10050/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ジペンタエリトリット脂肪酸エステル(1)、ヘキサ(ヒドロキシステアリン酸/ステアリン酸/ロジン酸)ジペンタエリスリチル、ヘキサヒドロキシステアリン酸ジペンタエリスリチル | [finechemical-cosmetics.nisshin-oillio.com](<https://finechemical-cosmetics.nisshin-oillio.com/news/2520/>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ジ(カプリル酸/カプリン酸)プロパンジオール | [finechemical-cosmetics.nisshin-oillio.com](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/413/>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| トリポリヒドロキシステアリン酸ジペンタエリスリチル | [finechemical-cosmetics.nisshin-oillio.com](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/422/>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ジペンタエリトリット脂肪酸エステル(1)、ヘキサ(ヒドロキシステアリン酸/ステアリン酸/ロジン酸)ジペンタエリスリチル | [finechemical-cosmetics.nisshin-oillio.com](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/427/>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ヘキサヒドロキシステアリン酸ジペンタエリスリチル | [finechemical-cosmetics.nisshin-oillio.com](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/429/>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| トリイソステアリン酸ポリグリセリル-2 | [finechemical-cosmetics.nisshin-oillio.com](<https://finechemical-cosmetics.nisshin-oillio.com/product/search/>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ピバリン酸イソデシル | [fuji-kasei-database.com](<https://fuji-kasei-database.com/materials/00347/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| (C13,14)イソパラフィン | [item.rakuten.co.jp](<https://item.rakuten.co.jp/rakuten24/302346/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イヌリン | [jglobal.jst.go.jp](<https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202302244400240460>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| 水添ヒマシ油、ヒマシ油 | [journals.sagepub.com](<https://journals.sagepub.com/doi/abs/10.1080/10915810701663150>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| シクロメチコン | [journals.sagepub.com](<https://journals.sagepub.com/doi/full/10.1177/1091581811428184>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| アジピン酸、コハク酸ジエチルヘキシル、セバシン酸ジイソプロピル | [journals.sagepub.com](<https://journals.sagepub.com/doi/full/10.1177/1091581812447203>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| (アクリレーツ/アクリル酸アルキル(C10-30))クロスポリマー | [journals.sagepub.com](<https://journals.sagepub.com/doi/full/10.1177/1091581817707927>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。出版誌の本文の表1・Useを別経路から照合。 |
+| オリーブ油脂肪酸ソルビタン、ジステアリン酸ソルビタン、セスキイソステアリン酸ソルビタン、セスキオレイン酸ソルビタン、トリステアリン酸ソルビタン、モノパルミチン酸ソルビタン、ラウリン酸ソルビタン | [journals.sagepub.com](<https://journals.sagepub.com/doi/full/10.1177/1091581819871877>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| バチルアルコール | [jp-surfactant.jp](<https://jp-surfactant.jp/proddb/product/30000088/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリエチレンワックス | [jp.mitsuichemicals.com](<https://jp.mitsuichemicals.com/jp/special/hi-wax/index.htm>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| エンテロコッカスフェカリス、乳酸桿菌/豆乳発酵液 | [jp.rohto.com](<https://jp.rohto.com/resta/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| α-グルカン | [kankyo-hozen.biz](<https://kankyo-hozen.biz/wp-content/themes/code_kankyou/files/miduha/miduha%20pure%20shampoo_CDT.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| カリンエキス | [kcia.or.kr](<https://kcia.or.kr/cid/search/ingd_view.php?no=261>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| トゲキリンサイ/ヒヂリメン/ミツイシコンブ/ウスバアオノリ/ワカメエキス | [kohana-cosmetics.jp](<https://kohana-cosmetics.jp/product/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ダイマージリノール酸(フィトステリル/イソステアリル/セチル/ステアリル/ベヘニル) | [matsumoto-trd.com](<https://matsumoto-trd.com/material/materialdetail.php?materialid=2048>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシエチレンステアリルエーテルリン酸 | [mhlw-grants.niph.go.jp](<https://mhlw-grants.niph.go.jp/system/files/2006/064041/200637057A/200637057A0012.pdf>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| n-オクチルシリル化ベンガラ、n-オクチルシリル化黒酸化鉄、n-オクチルシリル化酸化チタン | [miyoshiamerica.com](<https://miyoshiamerica.com/products/alt-treatment/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリアクリル酸ナトリウム | [my.basf.com](<https://my.basf.com/en-US/pdp/30531250>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| イソステアリン酸水添ヒマシ油、ステアリン酸水添ヒマシ油、トリイソステアリン酸水添ヒマシ油 | [nationalmimatsu.co.jp](<https://nationalmimatsu.co.jp/product-details-ester1.html>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| 水添リゾレシチン | [nipponseika-cosme.com](<https://nipponseika-cosme.com/products/lp70h>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ヒドロキシエチルセルロース | [origin-www.ashland.com](<https://origin-www.ashland.com/industries/personal-and-home-care/oral-care/natrosol-hydroxyethylcellulose>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ライチー種子エキス | [oryza.co.jp](<https://oryza.co.jp/product/litchi-seed/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| n-オクチルシリル化ベンガラ、n-オクチルシリル化黒酸化鉄 | [patentimages.storage.googleapis.com](<https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| メチルフェニルポリシロキサン | [patentimages.storage.googleapis.com](<https://patentimages.storage.googleapis.com/f2/2b/04/74786863cd52cb/WO2020209169A1.pdf>) | 直接抽出不可・既取得本文なし。テキスト抽出ができないPDF。画像資料や文字レイヤーの有無を区別。前回は画像PDF7頁を直接目視。 |
+| ポリエチレンワックス | [patents.google.com](<https://patents.google.com/patent/JP2003201216A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| アケビ茎エキス | [patents.google.com](<https://patents.google.com/patent/JP2003300818A/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| メチル・トリフロロプロピルシクロポリシロキサン | [patents.google.com](<https://patents.google.com/patent/JP2004059580A/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| 軽質流動イソパラフィン | [patents.google.com](<https://patents.google.com/patent/JP2008184413A/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ラウリルグリコール酢酸ナトリウム | [patents.google.com](<https://patents.google.com/patent/JP2008231346A/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| トリポリヒドロキシステアリン酸ジペンタエリスリチル | [patents.google.com](<https://patents.google.com/patent/JP2013136546A/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| (アクリル酸/アクリル酸アルキル(C10-30))コポリマー | [patents.google.com](<https://patents.google.com/patent/JP2016023150A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| (チタン/酸化チタン)焼結物 | [patents.google.com](<https://patents.google.com/patent/JP2021063051A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| 2-アルキル-N-カルボキシメチル-N-ヒドロキシエチルイミダゾリニウムベタイン | [patents.google.com](<https://patents.google.com/patent/JP2021102586A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| テトライソブタン | [patents.google.com](<https://patents.google.com/patent/JP2021172607A/en>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ショ糖脂肪酸エステル、ポリオキシエチレンアルキル(12~15)エーテルリン酸(8E.O.) | [patents.google.com](<https://patents.google.com/patent/JP2022075265A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ジメチルシロキサン・メチル(ウンデシルグリセリルエーテル)シロキサン共重合体 | [patents.google.com](<https://patents.google.com/patent/JP2022081227A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| 高融点マイクロクリスタリンワックス | [patents.google.com](<https://patents.google.com/patent/JP2022110846A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ホオノキ抽出液 | [patents.google.com](<https://patents.google.com/patent/JP2024005500A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| 架橋型アルキルポリエーテル変性シリコーン | [patents.google.com](<https://patents.google.com/patent/JP2024033067A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| 高融点パラフィン(2) | [patents.google.com](<https://patents.google.com/patent/JP2024093109A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ポリオキシブチレン(15)ポリオキシエチレン(44)ジメチルダイマージオールエーテル | [patents.google.com](<https://patents.google.com/patent/JP2026043846A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ジピバリン酸トリプロピレングリコール | [patents.google.com](<https://patents.google.com/patent/JP2026146482A/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| (ラウリン酸/ミリスチン酸)トリエタノールアミン | [patents.google.com](<https://patents.google.com/patent/JP2537060B2/ja>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| 架橋ポリスチレン | [patents.google.com](<https://patents.google.com/patent/JP3587759B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ポリオキシブチレンポリグリセリンステアリルエーテル | [patents.google.com](<https://patents.google.com/patent/JP4630496B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ポリオキシブチレンポリグリセリンステアリルエーテル | [patents.google.com](<https://patents.google.com/patent/JP4889260B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| イソステアリン酸ポリオキシエチレンソルビタン、ステアリン酸ポリエチレングリコール-6ソルビタン | [patents.google.com](<https://patents.google.com/patent/JP5053557B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ポリオキシエチレン・メチルポリシロキサン共重合体 | [patents.google.com](<https://patents.google.com/patent/JP5666817B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| 重質流動イソパラフィン | [patents.google.com](<https://patents.google.com/patent/JP5855330B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ポリオキシエチレン・ポリオキシプロピレンジメチルエーテル | [patents.google.com](<https://patents.google.com/patent/JP5927328B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| 高融点パラフィン(2) | [patents.google.com](<https://patents.google.com/patent/JP6793531B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| n-オクチルシリル化ベンガラ、n-オクチルシリル化黒酸化鉄、黄酸化鉄、酸化鉄 | [patents.google.com](<https://patents.google.com/patent/JP6815066B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| (ジメチルアクリルアミド/アクリロイルジメチルタウリンナトリウム)クロスポリマー | [patents.google.com](<https://patents.google.com/patent/JP7076373B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| (チタン/酸化チタン)焼結物 | [patents.google.com](<https://patents.google.com/patent/JP7365193B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| トリイソステアリン酸トリメチロールプロパン | [patents.google.com](<https://patents.google.com/patent/JP7714326B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| イソステアリルアルコール、水添ナタネ油アルコール | [patents.google.com](<https://patents.google.com/patent/JP7886118B2/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| イソステアリン酸水添ヒマシ油、炭酸ジアルキル(14,15)、ヒドロキシステアリン酸コレステリル | [patents.google.com](<https://patents.google.com/patent/JP7907037B2/en>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| n-オクチルシリル化酸化チタン | [patents.google.com](<https://patents.google.com/patent/JPWO2003015723A1/en>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| グルコシルルチン | [patents.google.com](<https://patents.google.com/patent/KR102301123B1/en>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| アクリレーツ・酢酸ビニル共重合体 | [patents.google.com](<https://patents.google.com/patent/US11291618B2/en>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| テトラヒドロテトラメチルシクロテトラシロキサン | [patents.google.com](<https://patents.google.com/patent/WO2022019144A1/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| アルキル-1,3-ジメチルブチルエーテル、イソヘキサデカン | [patents.google.com](<https://patents.google.com/patent/WO2024095918A1/en>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| シリコーン樹脂 | [patents.google.com](<https://patents.google.com/patent/WO2024228379A1>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ジオレス-8リン酸ナトリウム | [patents.google.com](<https://patents.google.com/patent/WO2025205042A1/ja>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| アクアフィルスドロミエ培養液 | [pierrefabreformed.com](<https://pierrefabreformed.com/en/asset/c-restoretm-avene>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| 銅クロロフィリンナトリウム | [precision.fda.gov](<https://precision.fda.gov/uniisearch/srs/unii/1D276TYV9O>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| ジベヘン酸グリセリル | [webprod.hc-sc.gc.ca](<https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=15985&lang=eng>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| ボタンエキス | [www.anvj.co.jp](<https://www.anvj.co.jp/docs/2019%E6%A4%8D%E7%89%A9%E5%9B%B3%E9%91%91%E5%85%A8%E6%88%90%E5%88%86.pdf>) | 直接抽出不可・既取得本文なし。テキスト抽出ができないPDF。画像資料や文字レイヤーの有無を区別。 |
+| パルミチン酸デキストリン | [www.chiba-seifun.co.jp](<https://www.chiba-seifun.co.jp/ct01/sc01_10/sc01_10_1/>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| ポリクオタニウム-6 | [www.cir-safety.org](<https://www.cir-safety.org/sites/default/files/polyqu092021.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アスパラゴプシスアルマタエキス | [www.cir-safety.org](<https://www.cir-safety.org/sites/default/files/redalg092021FR.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| シア脂油 | [www.cir-safety.org](<https://www.cir-safety.org/sites/default/files/shea092017final.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| トリイソステアリン酸グリセリル、トリベヘン酸グリセリル | [www.cir-safety.org](<https://www.cir-safety.org/sites/default/files/trygly122017FAR.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ジポリヒドロキシステアリン酸ポリエチレングリコール-30 | [www.crodabeauty.com](<https://www.crodabeauty.com/en-gb/formulations/formulation/3000-sprayable-emulsion-wo>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| コハク酸ジエチルヘキシル | [www.crodabeauty.com](<https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| オレイン酸エチル | [www.crodabeauty.com](<https://www.crodabeauty.com/en-gb/products/product/507-crodamol_1_eo>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| ジポリヒドロキシステアリン酸ポリエチレングリコール-30 | [www.crodabeauty.com](<https://www.crodabeauty.com/ja-jp/products/product/701-cithrol_1_dphs>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| トゲキリンサイ/ミツイシコンブ/ウスバアオノリエキス | [www.ichimaru.co.jp](<https://www.ichimaru.co.jp/cosmetics/88>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ボタンエキス | [www.ichimaru.co.jp](<https://www.ichimaru.co.jp/dev/cosmetics/126>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| レモングラス葉/茎エキス | [www.ichimaru.co.jp](<https://www.ichimaru.co.jp/dev/cosmetics/222>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| サクラ葉エキス | [www.ichimaru.co.jp](<https://www.ichimaru.co.jp/dev/cosmetics/248>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ホップエキス | [www.ichimaru.co.jp](<https://www.ichimaru.co.jp/dev/cosmetics/66>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| クエン酸トリエチル | [www.jungbunzlauer.com](<https://www.jungbunzlauer.com/application/deodorants/>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| トリイソステアリン酸トリメチロールプロパン | [www.kak.co.jp](<https://www.kak.co.jp/product/plant_petroleum_derived_ester/item_33>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ヘーゼルナッツ油 | [www.kaseihin.co.jp](<https://www.kaseihin.co.jp/securewp/wp-content/uploads/2025/06/TX008022_Hazelnut_Oil_Refined_JPN_ver2.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| フィトグリコーゲン | [www.kewpie.co.jp](<https://www.kewpie.co.jp/finechemical/pdf/plant/glycogen_sds.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ホオノキ抽出液 | [www.kobayashi.co.jp](<https://www.kobayashi.co.jp/seihin/kmn_lq/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アセロラ果実エキス | [www.kohgendo.com](<https://www.kohgendo.com/brand/the_skinwake/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アセチルヒドロキシプロリン | [www.kyowahakko-bio.co.jp](<https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_23.html>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| アルテア根エキス | [www.lipoid-kosmetik.com](<https://www.lipoid-kosmetik.com/wp-content/plugins/lipkos-product-finder/public/pdf.php?id=12612&single=1>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシプロピレンメチルグルコシド | [www.lubrizol.com](<https://www.lubrizol.com/solutions/products/beauty/detail-pages/glucam-p-10-humectant>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| (アクリル酸/アクリル酸アルキル(C10-30))コポリマー | [www.lubrizol.com](<https://www.lubrizol.com/solutions/products/beauty/detail-pages/pemulen-tr-1-polymer>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| アセチルヘキサペプチド-8 | [www.lubrizol.com](<https://www.lubrizol.com/solutions/products/beauty?product+range=Peptides+%26+molecules>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+| ショ糖脂肪酸エステル | [www.m-chemical.co.jp](<https://www.m-chemical.co.jp/products/departments/mcc/food/product/1200072_9356.html>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。 |
+| ウメ果実エキス | [www.maruzenpcy.co.jp](<https://www.maruzenpcy.co.jp/english/product/cosmetics/ume/>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イソステアリルグリセリルペンタエリスリチル、イリス根エキス、オレンジラフィー油、シソ葉エキス、テトラヒドロテトラメチルシクロテトラシロキサン、2-アルキル-N-カルボキシメチル-N-ヒドロキシエチルイミダゾリニウムベタイン、ポリアクリル酸塩、ラフィノース水和物、ローズヒップ油、高融点パラフィン(2)、飽和脂肪酸グリセリル | [www.mhlw.go.jp](<https://www.mhlw.go.jp/content/000839905.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| イソステアリン酸ポリオキシエチレン水添ヒマシ油、ジイソステアリン酸ポリエチレングリコール、ジステアリン酸ポリエチレングリコール、ステアリン酸ポリエチレングリコール、ステアリン酸ポリオキシエチレングリセリル、テトラオレイン酸ポリオキシエチレンソルビット、トリイソステアリン酸ポリエチレングリコール-50水添ヒマシ油、トリイソステアリン酸ポリオキシエチレングリセリル、ポリオキシエチレンコレステリルエーテル、ポリオキシエチレンステアリルエーテル、ポリオキシエチレンセチルエーテル、ポリオキシエチレンフィトステロール、ポリオキシエチレンベヘニルエーテル、ポリオキシエチレンラウリルエーテル | [www.nihon-emulsion.co.jp](<https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf>) | 直接抽出不可・既取得本文なし。テキスト抽出ができないPDF。画像資料や文字レイヤーの有無を区別。前回取得した画像PDFの該当表等、既存記録で本文を照合。 |
+| テトライソステアリン酸ソルベス-30 | [www.nof.co.jp](<https://www.nof.co.jp/contents/cosmeticlounge/material/unioxst30is.html>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ポリオキシエチレン・ポリオキシプロピレンデシルテトラデシルエーテル | [www.nof.co.jp](<https://www.nof.co.jp/contents/cosmeticlounge/pdf/cosmetics_general_catalog.pdf>) | 直接抽出不可・既取得本文なし。取得上限を超過。リンク失効とは別。 |
+| ディオスコレアパンタイカ根エキス、桑黄抽出液 | [www.sansho-pharma.com](<https://www.sansho-pharma.com/products/materialslist/pdf/sanshopharma_materialslist.pdf>) | 直接抽出不可・既取得本文なし。取得上限を超過。リンク失効とは別。メーカー資料の索引本文を照合。PDF通しの直接取得は未完。 |
+| アルキルグリコシド | [www.seppic.com](<https://www.seppic.com/el/product/montanov-l>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| キシリチルグルコシド | [www.seppic.com](<https://www.seppic.com/en-DE/product/aquaxyl/01t20000000YnTdAAK>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカー公式ページの表示本文を別経路で照合。三成分のINCIと複合保湿の範囲を確認。 |
+| (C14-22)アルコール | [www.seppic.com](<https://www.seppic.com/en-DE/product/montanov-l>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| (アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー | [www.seppic.com](<https://www.seppic.com/en-DE/product/sepinov-emt10>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| アラビアゴム | [www.seppic.com](<https://www.seppic.com/en-DE/product/solagum-ax>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| (アクリルアミド/アクリロイルジメチルタウリンナトリウム)コポリマー | [www.seppic.com](<https://www.seppic.com/en-IN/product/simulgel-600>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| ポリアクリレート-13 | [www.seppic.com](<https://www.seppic.com/en-IT/product/sepiplus-400>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| (アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー | [www.seppic.com](<https://www.seppic.com/en-US/product/simulgel-fl>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| ポリアクリルアミド | [www.seppic.com](<https://www.seppic.com/pt-BR/product/sepigel-305>) | 直接抽出不可・既取得本文なし。時間内に本文を取得できず。メーカーの該当製品の索引本文も参照。直接HTML本文を抽出した扱いにはしない。 |
+| メチルトリメチコン | [www.shinetsusilicone-global.com](<https://www.shinetsusilicone-global.com/guide/cosme/products/kp-549/>) | 直接抽出不可・既取得本文あり。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| メチルトリメチコン | [www.shinetsusilicone-global.com](<https://www.shinetsusilicone-global.com/products/personalcare/pdf/TMF/TMF-1.5.pdf>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| セチルポリエチレングリコール/ポリオキシプロピレン-10/1ジメチコン、ポリエチレングリコール-9ポリジメチルシロキシエチルジメチコン、ポリエチレングリコール/ポリオキシプロピレン-20/22ブチルエーテルジメチコン | [www.shinetsusilicone-global.com](<https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| (ジメチコン/ビニルジメチコン)クロスポリマー、架橋型アルキルポリエーテル変性シリコーン、軽質イソパラフィン | [www.shinetsusilicone-global.com](<https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| ヒキオコシエキス(1) | [www.shiseido.co.jp](<https://www.shiseido.co.jp/sw/onlinestore/servicegarden/beautytopics/20260512/article01.html>) | 直接抽出不可・既取得本文あり。時間内に本文を取得できず。 |
+| (ジメチコン/ビニルジメチコン)クロスポリマー | [www.silicone.jp](<https://www.silicone.jp/guide/cosme/products/ksg-15/>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| 架橋型ポリエーテル変性シリコーン混合物 | [www.silicone.jp](<https://www.silicone.jp/guide/cosme/products/ksg-210/>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| 架橋型アルキルポリエーテル変性シリコーン | [www.silicone.jp](<https://www.silicone.jp/guide/cosme/products/ksg-310/>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| 軽質イソパラフィン | [www.silicone.jp](<https://www.silicone.jp/guide/cosme/products/ksg-42a/>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 503。恒久的な失効とは未確定。 |
+| 架橋型シリコーン・網状型シリコーンブロック共重合体 | [www.silicone.jp](<https://www.silicone.jp/guide/cosme/products/ksp-100/>) | 直接抽出不可・既取得本文なし。応答は200だが抽出本文が不足。スクリプト表示等の可能性。 |
+| アルキル(C20-22)リン酸、(C20-22)アルコール | [www.specialchem.com](<https://www.specialchem.com/cosmetics/product/seppic-sensanov-wr>) | 直接抽出不可・既取得本文なし。直接取得時にHTTP 403。恒久的な失効とは未確定。 |
+
+### 検証
+
+- `npm run guide:build`、`npm run guide:check`、`npm run ingredients:check`、`npm run search:verify` 396ケース、`npm test` 187件、`git diff --check` 合格。
+- 生成HTMLと展開辞書は643件で一致。全959件のID・五十音順と旧アンカー881件、索引・カード外HTMLは維持。対象外316カード、商品・男女の原本、既存の選択・検索・成分解説へのリンクは変更なし。
+- 変更は辞書、この台帳、既存コマンドで再生成したHTMLのみ。main・本番・独立監査固定版は変更せず、マージや履歴書き換えも行っていない。
