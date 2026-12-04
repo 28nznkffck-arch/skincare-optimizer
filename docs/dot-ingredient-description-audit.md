@@ -665,3 +665,42 @@
 - 表示名の確認候補（バッチ24、変更なし）: サクラ葉エキス／ソメイヨシノ葉エキス。一丸ファルコスの「サクラエキス B」は一つの原料規格で「サクラ葉抽出液」（部外品）と「ソメイヨシノ葉エキス」（化粧品）を併記する。各製品で同じ樹種・部位・規格を用いるとは確認できないため、統合・改名せず、出典の確認できた用途のみ追記した。 https://www.ichimaru.co.jp/dev/cosmetics/248
 
 - 表示名の確認候補（バッチ29、変更なし）: ヒマシ油脂肪酸は表示上、ヒマシ脂肪酸Naとヒマシ油脂肪酸Kを含む。脂肪酸そのものとそれぞれの塩は化学的に同一とはいえないため、解説では塩の場合の用途に限定した。
+
+## 中間監査対応：最初の60成分（2026-12-04）
+
+- 報告書：`ingredient-audit-2026-12-04.md`。監査対象の固定コミット：`1ff7731ca75413199fd1a2957f93550fccb467f4`。修正前の専用ブランチ先端：`d94d3658cdb44f0a917fe8a71ce5a4f02780ca23`。確認時の main：`54c0e5da1fd868cda3afd58f15c567b4969af75a`。
+- 下表の19件だけを監査修正専用コミットにまとめる。成分名、表示統合、旧アンカー、商品データは変更しない。上表の対応コミット列は当初の解説追加履歴として維持し、修正時の出典・判断はこの節に記録する。残りの独立監査の範囲は変更しない。
+- 共通フッターの「出典確認：2026/11/23」は19件の外にあり、全成分を再確認したと誤解されないよう変更していない。この節に今回の確認日を記録した。フッターの対象明示は別件とする。
+
+| 成分 | 所見 | 修正内容・確認した根拠 | 対応 |
+|---|---|---|---|
+| ポリアクリル酸ナトリウム | 重大：架橋体を除外する注記と原料例が矛盾 | 架橋体を除外せず、Cosmedia SPの粒子が水を吸って膨らむ例に限定。[BASF仕様・1ページ](https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Protecci%C3%B3n%20Solar/Cosmedia%C2%AE%20SP.pdf#page=1)で表示名・増粘等、[BASF技術資料10ページ](https://carecreations.basf.us/files/pdf/Cosmedia-SP_PRES_13-04-2012.WCC.pdf#page=10)で架橋・膨潤を確認。資料が示さない他の規格の粘度や架橋度までは一般化しない。 | 修正済み |
+| アクアフィルスドロミエ培養液 | 軽微：同一URLが3本 | [ピエール ファーブル](https://pierrefabreformed.com/en/asset/c-restoretm-avene)は培養由来の資料として維持。[資生堂 H43001](https://www.shiseido.co.jp/sw/onlinestore/products/H43001.html)の全成分表示と整肌目的の注記を確認。用途と配合例を兼ねる旨を注記し、H43001のリンクをカード内で1本にした。配合例に載らない場合は出典として残る。 | 修正済み |
+| アクリレーツ・酢酸ビニル共重合体 | 軽微：個別注記の上書き | 最終注記で膜の強さ・落としやすさが他成分との組み合わせで変わることを明示。[特許 US11291618B2](https://patents.google.com/patent/US11291618B2/en)は併用処方の例。[COSMILE Europe・同一INCI](https://cosmileeurope.eu/inci/detail/427/acrylates-va-copolymer/)で皮膜形成用途も照合。 | 修正済み |
+| アクリレーツクロスポリマー-2-ナトリウム | 軽微：出典の表番号 | [CIR評価報告の表1](https://journals.sagepub.com/doi/full/10.1177/1091581817707927)で Sodium Acrylates Crosspolymer-2 の Absorbent を確認。表番号と行名を出典ラベルに記載。 | 修正済み |
+| アクリロイルジメチルタウリンアンモニウム・ビニルピロリドン共重合体 | 軽微：汎用注記 | 「付加モル数」の汎用注記を表示名の例とVPの意味に変更。[Clariant Aristoflex AVC](https://www.clariant.com/en/products/aristoflex-avc)のINCIと現行辞書の表示名を照合。 | 修正済み |
+| アスパラギン酸 | 軽微：側鎖が複数あるように読める | 「酸性の性質をもつアミノ酸」に簡略化。[CIR α-アミノ酸評価報告](https://journals.sagepub.com/doi/10.1177/1091581813507090)の Aspartic Acid 行と構造を確認。 | 修正済み |
+| アラニン | 軽微：個別注記の上書き | DL体についての既存注記を残し、脂肪酸と結合させた洗浄成分は用途が異なると併記。[CIR α-アミノ酸評価報告](https://journals.sagepub.com/doi/10.1177/1091581813507090)の Alanine 行および[味の素 AMILITE ACS-12](https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMILITE-ACS-12-E-200729.pdf)の Sodium Cocoyl Alaninate と用途を照合。 | 修正済み |
+| アルガンオイル | 軽微：個別注記の上書き | 表示名の例と、水添アルガン油は加工が異なる旨を最終注記に記載。[CIR植物油評価報告](https://journals.sagepub.com/doi/full/10.1177/1091581817740569)の Argania Spinosa Kernel Oil と Hydrogenated Argania Spinosa Kernel Oil を確認。 | 修正済み |
+| アンズ核油 | 軽微：比較対象の抽出部位を断定 | 比較先をアンズの果実から得るエキスとし、果肉に限定しない。[CIR植物油評価報告](https://journals.sagepub.com/doi/full/10.1177/1091581817740569)の Prunus Armeniaca (Apricot) Kernel Oil は核油の根拠として維持。 | 修正済み |
+| イソプロパノール | 軽微：用途出典の本文にアクセスしづらい | PubChemは化合物情報に限定して残し、本文を取得できた[COSMILE Europe・ISOPROPYL ALCOHOL の SOLVENT 欄](https://cosmileeurope.eu/inci/detail/7488/isopropyl-alcohol/)を併記。 | 修正済み |
+| サチャインチ油 | 軽微：汎用注記 | 「付加モル数」の汎用注記を表示別名の例に変更。[CIR植物油評価報告](https://journals.sagepub.com/doi/full/10.1177/1091581817740569)の Plukenetia Volubilis Seed Oil と現行辞書の表示名を照合。 | 修正済み |
+| シア脂油 | 軽微：シア脂との違いが伝わらない | シア脂から分け取った液状部分と明記。[CIRシア由来原料評価報告の表1](https://doi.org/10.1177/10915818231224230)の Butyrospermum Parkii (Shea) Oil 行の定義と機能を追加。 | 修正済み |
+| ジメチコンクロスポリマー | 軽微：個別注記の上書き | [Dow DOWSIL 9041のINCI・製品説明](https://www.dow.com/en-us/pdp.dowsil-9041-silicone-elastomer-blend.03169677z.html)を確認し、液状ジメチコンと架橋体の混合原料の例を最終注記に記載。 | 修正済み |
+| パラベン | 軽微：個別注記の上書き | 総称だけでは種類を特定できない旨を最終注記に記載。[EU化粧品規則・附属書Vの12・12a](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512)の防腐剤の種類を照合。現行規制の説明には使わない。 | 修正済み |
+| ブチルパラベン | 軽微：結合の説明が曖昧 | ブチルエステルと明記。[EU化粧品規則・附属書Vの12a](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512)の Butyl 4-hydroxybenzoate / Butylparaben を照合。 | 修正済み |
+| プロピルパラベン | 軽微：結合の説明が曖昧 | プロピルエステルと明記。[EU化粧品規則・附属書Vの12a](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512)の Propyl 4-hydroxybenzoate / Propylparaben を照合。 | 修正済み |
+| メチルパラベン | 軽微：結合の説明が曖昧 | メチルエステルと明記。[EU化粧品規則・附属書Vの12](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512)の 4-Hydroxybenzoic acid and its Methyl- and Ethyl-esters / Methylparaben を照合。 | 修正済み |
+| (アクリレーツ/アクリル酸アルキル(C10-30))クロスポリマー | 軽微：出典の表番号 | [CIR評価報告の表1](https://journals.sagepub.com/doi/full/10.1177/1091581817707927)で Acrylates/C10-30 Alkyl Acrylate Crosspolymer の乳化安定・増粘を確認。表番号と行名を記載。ナトリウム塩の別の行は根拠にしていない。 | 修正済み |
+| (ジメチコン/ビニルジメチコン)クロスポリマー | 軽微：個別注記の上書き | [信越化学工業・KSGシリーズ](https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml)と[KSG-15](https://www.silicone.jp/guide/cosme/products/ksg-15/)で組成・油分による違いを確認。形状・油分により感触が変わる旨を最終注記に記載。 | 修正済み |
+
+### 次回以降の調査・生成チェック
+
+1. 資料を開き、INCI／規格名、表番号と行名、製品名を記録する。単体の用途、混合原料の用途、配合例を区別する。架橋などの構造や原料規格を否定・断定する前に、同じグレードのメーカー資料で確認する。用途資料が直接取れない場合は、本文を読める補足資料を出典に加える。
+2. 変更した各成分の本文・注記・出典を、男女両カタログ展開後の辞書と生成済みカードで照合する。後段の代入で注記が消えていないこと、同一URLをカード内で重複掲載していないことを確認する。既存の固有注記に必要な情報がある場合は個別注記に残す。
+3. 各バッチで、変更したカードの集合、既存のID・順序・アンカー、生成物の一致を修正前と比較し、既存テストも実行する。確認日はバッチや修正単位で台帳に記録し、未確認項目までまとめて再確認した扱いにしない。
+
+### 検証結果
+
+- `npm run guide:build`、`npm run guide:check`、`npm run ingredients:check`、`npm run search:verify`（396ケース）、`npm test`（187件合格）、`git diff --check`：すべて成功。
+- 生成HTMLを修正前と比較し、指摘対象19カードだけが変わり、残り940カードとカード外のHTMLは一致。全959カードの順序・ID、旧アンカー881件、索引は維持。対象19カードの本文・注記または出典ラベルが表示され、既存のリンク先は失われていない。H43001は3本から1本。配合例に当該リンクが出ないときの出典保持も確認した。今回指摘されていない既存のリンク重複は変更していない。
