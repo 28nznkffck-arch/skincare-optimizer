@@ -136,7 +136,7 @@
 | カプリル酸グリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/glyest122015FAR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | カプロオイルスフィンゴシン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/2565/caprooyl-sphingosine/ | 2026-12-04 | `80954f3e0608066ae7ccd5a87afed8cebb12f331` | |
 | カプロオイルフィトスフィンゴシン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/2564/caprooyl-phytosphingosine/ | 2026-12-04 | `9fc6c4aab10f3051e549057efaa97ccf58bfb41c` | |
-| カムカムエキス | 解説追加済み | 保湿 | https://albion.co.jp/site/g/gAAAORC/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| カムカムエキス | 解説追加済み | 保湿 | https://albion.co.jp/site/g/gAAAORC/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | カラギーナン | 解説追加済み | 増粘 | https://cir-safety.org/sites/default/files/plpogu092015final.pdf | 2026-12-04 | `b07d2cb678b38e2e60089b356188d5d5b65e9c56` | |
 | ガラクトアラビナン | 解説追加済み | 皮膜形成 | https://cosmileeurope.eu/inci/detail/5746/galactoarabinan/ | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | カラメル | 解説追加済み | 着色 | https://cosmileeurope.eu/inci/detail/2640/caramel/ | 2026-12-04 | `9fc6c4aab10f3051e549057efaa97ccf58bfb41c` | |
@@ -145,7 +145,7 @@
 | カルナウバロウ | 解説追加済み | 皮膜形成・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/3787/copernicia-cerifera-cera/ | 2026-12-04 | `9fc6c4aab10f3051e549057efaa97ccf58bfb41c` | |
 | カルボキシメチルグルカンナトリウム | 解説追加済み | 増粘・粉体をまとめる | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | カンゾウ根エキス | 解説追加済み | 整肌・肌をなめらかに保つ | https://cosmileeurope.eu/inci/detail/6154/glycyrrhiza-glabra-root-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
-| カンゾウ抽出末 | 解説追加済み | 湿潤 | https://www.vernal.co.jp/shop/g/g158533/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| カンゾウ抽出末 | 解説追加済み | 湿潤 | https://www.vernal.co.jp/shop/g/g158533/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | カンゾウ葉エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/6150/glycyrrhiza-glabra-leaf-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
 | カンテン | 解説追加済み | 粘度調整・結合 | https://cosmileeurope.eu/inci/detail/533/agar/ | 2026-12-04 | `9fc6c4aab10f3051e549057efaa97ccf58bfb41c` | |
 | キイチゴエキス | 未調査 | | | | | |
@@ -199,7 +199,7 @@
 | サクラ葉エキス | 未調査 | | | | | |
 | ザクロ種子油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | サチャインチ油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| サッカロミセス培養溶解質液 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/13946/saccharomyces-ferment-lysate-filtrate/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| サッカロミセス培養溶解質液 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/13946/saccharomyces-ferment-lysate-filtrate/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | サトウカエデエキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/194/acer-saccharum-extract/ | 2026-12-04 | `80954f3e0608066ae7ccd5a87afed8cebb12f331` | |
 | サトウキビエキス | 解説追加済み | 保湿・整肌 | https://cosmileeurope.eu/inci/detail/14058/saccharum-officinarum-extract/ | 2026-12-04 | `80954f3e0608066ae7ccd5a87afed8cebb12f331` | |
 | サボンソウエキス | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/14158/saponaria-officinalis-leaf-extract/ | 2026-12-04 | `80954f3e0608066ae7ccd5a87afed8cebb12f331` | |
@@ -236,12 +236,12 @@
 | システイン | 解説追加済み | 還元・酸化防止 | https://cosmileeurope.eu/inci/detail/4094/cysteine/ | 2026-12-04 | `049a4db9255f83b7153bd9a5ea2b94771d3e3834` | |
 | シソ葉エキス | 解説追加済み | 整肌・着香 | https://cosmileeurope.eu/inci/detail/11457/perilla-frutescens-leaf-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
 | シナノキエキス | 未調査 | | | | | |
-| ジヒドロキシプロピルアルギニン塩酸塩 | 解説追加済み | 保湿・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/4514/dihydroxypropyl-arginine-hcl/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ジヒドロキシプロピルアルギニン塩酸塩 | 解説追加済み | 保湿・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/4514/dihydroxypropyl-arginine-hcl/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ジヒドロキシリグノセロイルフィトスフィンゴシン | 未調査 | | | | | |
 | ジピバリン酸トリプロピレングリコール | 未調査 | | | | | |
 | ジフェニルシロキシフェニルトリメチコン | 解説追加済み | 製品の油分を構成する | https://www.shinetsusilicone-global.com/guide/cosme/products/kf-56a/ | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ジブチルヒドロキシトルエン | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/1672/bht/ | 2026-12-04 | `049a4db9255f83b7153bd9a5ea2b94771d3e3834` | |
-| ジペプチド-15 | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/17986/dipeptide-15/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ジペプチド-15 | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/17986/dipeptide-15/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ジベヘン酸グリセリル | 解説追加済み | 肌をやわらかく保つ | https://pubmed.ncbi.nlm.nih.gov/18273450/、https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=15985&lang=eng | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
 | ジペンタエリトリット脂肪酸エステル(1) | 未調査 | | | | | |
 | ジポリヒドロキシステアリン酸ポリエチレングリコール-30 | 解説追加済み | 乳化 | https://www.crodabeauty.com/ja-jp/products/product/701-cithrol_1_dphs | 2026-12-04 | `2a9a365081b8faee3a434b9c99e723f18b4d2117` | |
@@ -273,7 +273,7 @@
 | 水添リゾレシチン | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/6656/hydrogenated-lysolecithin/ | 2026-12-04 | `21506c178f913edc7f7577a24e93f9652b3b57e7` | |
 | 水添レシチン | 解説追加済み | 乳化・整肌 | https://cosmileeurope.eu/inci/detail/6653/hydrogenated-lecithin/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | 水添野菜油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
-| スーパーオキシドジスムターゼ | 解説追加済み | 酸化防止・整肌 | https://cosmileeurope.eu/inci/detail/15738/superoxide-dismutase/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| スーパーオキシドジスムターゼ | 解説追加済み | 酸化防止・整肌 | https://cosmileeurope.eu/inci/detail/15738/superoxide-dismutase/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | スギナエキス | 解説追加済み | 収れん・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/5271/equisetum-arvense-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
 | スクレロチウムガム | 解説追加済み | 増粘・乳化安定 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | ステアラルコニウムヘクトライト | 解説追加済み | 増粘・ゲル化 | https://cosmileeurope.eu/inci/detail/15435/stearalkonium-hectorite/ | 2026-12-04 | `049a4db9255f83b7153bd9a5ea2b94771d3e3834` | |
@@ -330,7 +330,7 @@
 | 炭酸ジアルキル(14,15) | 解説追加済み | 製品の油分を構成する | https://www.mhlw.go.jp/content/001455270.pdf#page=1769、https://patents.google.com/patent/JP7907037B2/en | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
 | 炭酸ナトリウム | 解説追加済み | pH調整 | https://cosmileeurope.eu/inci/detail/14651/sodium-carbonate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | チアシード油 | 解説追加済み | 保湿・整肌 | https://cosmileeurope.eu/inci/detail/14096/salvia-hispanica-seed-oil/ | 2026-12-04 | `04532efe42b3f01eafc9aacd1cc7c165fa15d2a2` | |
-| チオタウリン | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/16133/thiotaurine/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| チオタウリン | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/16133/thiotaurine/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | チャ種子油 | 解説追加済み | 油分を補う・肌をやわらかく保つ | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `eb584da8a3ae3016896914ffd5ab827f39338d01` | |
 | チューベロース多糖体 | 未調査 | | | | | |
 | チョウジエキス | 解説追加済み | 着香・収れん | https://cosmileeurope.eu/inci/detail/5532/eugenia-caryophyllus-flower-extract/ | 2026-12-04 | `04532efe42b3f01eafc9aacd1cc7c165fa15d2a2` | |
@@ -395,25 +395,25 @@
 | パラフィン | 解説追加済み | 硬さ・粘度調整 | https://cosmileeurope.eu/inci/detail/18766/paraffin/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | パラフェノールスルホン酸ナトリウム(二水和物) | 未調査 | | | | | |
 | パラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| バリン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/16808/valine/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| バリン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/16808/valine/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ハルパゴフィタム根エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/6247/harpagophytum-procumbens-root-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
 | パルミチン酸イソプロピル | 解説追加済み | 肌をやわらかく保つ | https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Geral/Isopropyl%20Palmitate.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | パルミチン酸グリコール | 未調査 | | | | | |
 | パルミチン酸セチル | 解説追加済み | 肌の水分蒸発を抑える | https://cir-safety.org/sites/default/files/alkyle032013rep.pdf | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | パルミチン酸デキストリン | 解説追加済み | 油の増粘・ゲル化 | https://www.chiba-seifun.co.jp/ct01/sc01_10/sc01_10_1/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | パルミトイルサルコシンナトリウム | 解説追加済み | 洗浄 | https://cosmileeurope.eu/inci/detail/15002/sodium-palmitoyl-sarcosinate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
-| パルミトイルテトラペプチド-7 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/10194/palmitoyl-tetrapeptide-7/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
-| パルミトイルトリペプチド-1 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/26603/palmitoyl-tripeptide-1/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| パルミトイルテトラペプチド-7 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/10194/palmitoyl-tetrapeptide-7/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
+| パルミトイルトリペプチド-1 | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/26603/palmitoyl-tripeptide-1/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | バンブサアルンジナセア茎 | 未調査 | | | | | |
-| ヒアルロン酸ジメチルシラノール | 解説追加済み | 保湿・整肌 | https://cosmileeurope.eu/inci/detail/4748/dimethylsilanol-hyaluronate/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ヒアルロン酸ジメチルシラノール | 解説追加済み | 保湿・整肌 | https://cosmileeurope.eu/inci/detail/4748/dimethylsilanol-hyaluronate/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ビート根エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/1635/beta-vulgaris-root-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
 | ヒオウギエキス | 未調査 | | | | | |
 | ヒキオコシエキス(1) | 未調査 | | | | | |
-| ビサボロール | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/1814/bisabolol/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ビサボロール | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/1814/bisabolol/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ビスポリエチレングリコール-18メチルエーテルジメチルシラン | 解説追加済み | 保湿・べたつきの調整 | https://www.dow.com/en-us/pdp.dowsil-2501-cosmetic-wax.02364352z.html | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
-| ビターオレンジ花油 | 解説追加済み | 着香・整肌 | https://cosmileeurope.eu/inci/detail/3406/citrus-aurantium-amara-flower-oil/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
-| ビターオレンジ葉/枝油 | 解説追加済み | 着香 | https://cosmileeurope.eu/inci/detail/3411/citrus-aurantium-amara-leaf-twig-oil/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
-| ビタミンB12(シアノコバラミン) | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/3997/cyanocobalamin/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ビターオレンジ花油 | 解説追加済み | 着香・整肌 | https://cosmileeurope.eu/inci/detail/3406/citrus-aurantium-amara-flower-oil/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
+| ビターオレンジ葉/枝油 | 解説追加済み | 着香 | https://cosmileeurope.eu/inci/detail/3411/citrus-aurantium-amara-leaf-twig-oil/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
+| ビタミンB12(シアノコバラミン) | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/3997/cyanocobalamin/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ヒドロキシエチルウレア | 解説追加済み | 保湿 | https://cosmileeurope.eu/inci/detail/7106/hydroxyethyl-urea/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | ヒドロキシエチルセルロース | 解説追加済み | 増粘・皮膜形成 | https://cosmileeurope.eu/inci/detail/7114/hydroxyethylcellulose/、https://origin-www.ashland.com/industries/personal-and-home-care/oral-care/natrosol-hydroxyethylcellulose | 2026-12-04 | `428c84fc53bf5959a55edc7601f374b7999ac4cf` | |
 | ヒドロキシステアリン酸コレステリル | 解説追加済み | 油分を補う・感触調整 | https://www.pmda.go.jp/files/000240227.pdf#page=2177、https://patents.google.com/patent/JP7907037B2/en | 2026-12-04 | `ebd4693fe2481a72906b8b374bf3effab90d105f` | |
@@ -425,13 +425,13 @@
 | ヒドロキシプロリン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/7143/hydroxyproline/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | ヒドロキシメトキシベンゾフェノンスルホン酸3水塩 | 未調査 | | | | | |
 | ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム | 解説追加済み | 紫外線吸収・光安定化 | https://cosmileeurope.eu/inci/detail/1579/benzophenone-5/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
-| ヒバマタエキス | 解説追加済み | 整肌・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/5727/fucus-vesiculosus-extract/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ヒバマタエキス | 解説追加済み | 整肌・エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/5727/fucus-vesiculosus-extract/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ピバリン酸イソデシル | 解説追加済み | 油分の感触を調整・顔料の分散 | https://www.mhlw.go.jp/content/001455270.pdf#page=2223、https://fuji-kasei-database.com/materials/00347/ | 2026-12-04 | `8cfe16b3b45c80a74eef5f639a15c128e71c5370` | |
 | ビブリオアルギノリチクス培養液 | 未調査 | | | | | |
 | ヒマシ油 | 解説追加済み | 肌の水分蒸発を抑える | https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6 | 2026-12-04 | `d56ebf6acb22dbe68c65b23488b9f215e18d56c2` | |
 | ヒマシ油脂肪酸 | 未調査 | | | | | |
 | ヒメフウロエキス | 未調査 | | | | | |
-| ヒラマメ種子エキス | 解説追加済み | 皮膚保護 | https://cosmileeurope.eu/inci/detail/8217/lens-esculenta-seed-extract/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ヒラマメ種子エキス | 解説追加済み | 皮膚保護 | https://cosmileeurope.eu/inci/detail/8217/lens-esculenta-seed-extract/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ビルベリー果実エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/16782/vaccinium-myrtillus-fruit-extract/ | 2026-12-04 | `04532efe42b3f01eafc9aacd1cc7c165fa15d2a2` | |
 | ビルベリー葉エキス | 解説追加済み | 整肌・収れん | https://cosmileeurope.eu/inci/detail/16786/vaccinium-myrtillus-leaf-extract/ | 2026-12-04 | `04532efe42b3f01eafc9aacd1cc7c165fa15d2a2` | |
 | ピログルタミン酸イソステアリン酸ポリオキシエチレン水添ヒマシ油 | 未調査 | | | | | |
@@ -440,23 +440,23 @@
 | ピロ亜硫酸ナトリウム | 解説追加済み | 酸化防止 | https://cosmileeurope.eu/inci/detail/14925/sodium-metabisulfite/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | ビワ葉エキス | 解説追加済み | 整肌・皮膚保護 | https://cosmileeurope.eu/inci/detail/5291/eriobotrya-japonica-leaf-extract/ | 2026-12-04 | `04532efe42b3f01eafc9aacd1cc7c165fa15d2a2` | |
 | フィトグリコーゲン | 未調査 | | | | | |
-| フィトスフィンゴシン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/11660/phytosphingosine/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| フィトスフィンゴシン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/11660/phytosphingosine/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | フェニルアラニン | 解説追加済み | 整肌・保湿 | https://journals.sagepub.com/doi/10.1177/1091581813507090 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | フェノールスルホン酸ナトリウム | 未調査 | | | | | |
 | フェノキシエタノール | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/11555/phenoxyethanol/ | 2026-12-04 | `5596cdb1666c20f23a33d72bee9512f76b670cfd` | |
 | ブチルカルバミン酸ヨウ化プロピニル | 解説追加済み | 防腐 | https://cosmileeurope.eu/inci/detail/7307/iodopropynyl-butylcarbamate/ | 2026-12-04 | `a3ff2f9bbe88774398c6e88a508b0654b4a5f414` | |
 | ブチルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
-| ブッチャーブルームエキス | 解説追加済み | 整肌・収れん | https://cosmileeurope.eu/inci/detail/13929/ruscus-aculeatus-root-extract/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ブッチャーブルームエキス | 解説追加済み | 整肌・収れん | https://cosmileeurope.eu/inci/detail/13929/ruscus-aculeatus-root-extract/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ブドウ種子油 | 解説追加済み | 油分を補う・感触調整 | https://journals.sagepub.com/doi/full/10.1177/1091581817740569 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | フユボダイジュ花エキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/16182/tilia-cordata-flower-extract/ | 2026-12-04 | `2e7ab8f0107423c8e889dbda81ae9b0f1c18877b` | |
-| フラーレン | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/5729/fullerenes/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| フラーレン | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/5729/fullerenes/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | プルーン分解物 | 未調査 | | | | | |
 | フルオロケイ酸(マグネシウム/K) | 未調査 | | | | | |
 | フルクトース | 解説追加済み | 保湿 | https://cosmileeurope.eu/inci/detail/5723/fructose/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | プルラン | 解説追加済み | 皮膜形成・結合 | https://cir-safety.org/sites/default/files/microb092012rep.pdf | 2026-12-04 | `59b8ed865d926fbaca74181884e750ea6e878597` | |
 | プロピルパラベン | 解説追加済み | 防腐 | https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512 | 2026-12-04 | `b370796253e5a47ae2058aaefdcd4b71d4cac39d` | |
 | プロピレングリコール | 解説追加済み | 保湿・溶剤 | https://www.dow.com/en-us/pdp.propylene-glycol-cosmetic-grade-jsqi.385174z.html | 2026-12-04 | `1698300f5356a90eebf2f829849a7873f910d06d` | |
-| プロポリスエキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/13177/propolis-extract/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| プロポリスエキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/13177/propolis-extract/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | プロリン | 解説追加済み | 整肌・毛髪コンディショニング | https://cosmileeurope.eu/inci/detail/13164/proline/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | ヘーゼルナッツ油 | 未調査 | | | | | |
 | ヘキサ(ヒドロキシステアリン酸/ステアリン酸/ロジン酸)ジペンタエリスリチル | 未調査 | | | | | |
@@ -464,7 +464,7 @@
 | ヘチマエキス | 解説追加済み | 整肌 | https://cosmileeurope.eu/inci/detail/8413/luffa-cylindrica-fruit-extract/ | 2026-12-04 | `04532efe42b3f01eafc9aacd1cc7c165fa15d2a2` | |
 | ベヘン酸 | 解説追加済み | 乳化・洗浄 | https://cosmileeurope.eu/inci/detail/1525/behenic-acid/ | 2026-12-04 | `e38525e904921c3f696c70a637557f16000bf764` | |
 | ベヘン酸グリセリル | 解説追加済み | 乳化・肌をやわらかく保つ | https://cir-safety.org/sites/default/files/glyest122015FAR.pdf | 2026-12-04 | `6a5b7aba647c2a77312521dcab9631d933080ea4` | |
-| ペポカボチャ種子油 | 解説追加済み | エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/3950/cucurbita-pepo-seed-oil/ | 2026-12-04 | バッチ22（この変更を含むコミット） | |
+| ペポカボチャ種子油 | 解説追加済み | エモリエント（肌を柔らかく保つ） | https://cosmileeurope.eu/inci/detail/3950/cucurbita-pepo-seed-oil/ | 2026-12-04 | `a3db597e18b58c0a45c9ec32722ddbb2c1e542e8` | |
 | ベンガラ | 未調査 | | | | | |
 | ペンテト酸5ナトリウム | 解説追加済み | キレート | https://cosmileeurope.eu/inci/detail/11412/pentasodium-pentetate/ | 2026-12-04 | `58c1c64c691e0b54fbeb2bb89d33be05684b0a5c` | |
 | ホオノキ抽出液 | 未調査 | | | | | |
