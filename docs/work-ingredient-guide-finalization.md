@@ -315,3 +315,65 @@
 **チェックポイント**　この区間5/5件、今回20/25件、第1回25/60件、累計75/643件。判断保留0件。次は第1回個別表26件目、台帳170「コーン油」。
 
 最終確認コミット `b03fed7cefb1d746717a6a656620be8875976837`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
+
+### 個別表26～30件目
+
+**26. 台帳170　コーン油**　初回「問題なし」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。旧CIR論文と同一DOIの表1にZea mays (corn) oilと同germ oilが別々に載る。FCCのCorn Oil (Unhydrogenated)は一般に胚芽から抽出すると説明。別の掲載名称を排他的な採取部位と解釈しない注記と一致する。COSMILEのZEA MAYS OILは整肌を個別に記載。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [米国FCC：非水添コーン油の由来](<https://doi.usp.org/USPFCC/FCC_F100315_03_01.html>) ／ [COSMILE Europe：コーン油（Zea Mays Oil）の整肌用途](<https://cosmileeurope.eu/inci/detail/17074/zea-mays-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**27. 台帳177　コムギ胚芽油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。用途・本文・注記は同じ。旧CIRと同一DOIの表1にTriticum vulgare (wheat) germ oil。COSMILEで胚芽・油・エモリエント用途、FAOの小麦の発芽の節で胚と幼根・幼芽の関係を確認。胚芽油とタンパク質原料との区別を維持。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [FAO：コムギの胚芽、幼芽・幼根の植物学的説明](<https://www.fao.org/4/y4011e/y4011e05.htm>) ／ [COSMILE Europe：コムギ胚芽油の部位・エモリエント用途](<https://cosmileeurope.eu/inci/detail/16621/triticum-vulgare-germ-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**28. 台帳185　ザクロ種子油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。本文・注記は同じ。CIR表1のPunica granatum seed oilとCOSMILEの種子・エモリエント用途を確認。追加資料は同じ植物の果汁、果実からの抽出物をそれぞれ別の原料として示し、個別の区別と整合する。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：ザクロ種子油の部位・エモリエント用途](<https://cosmileeurope.eu/inci/detail/13428/punica-granatum-seed-oil/>) ／ [COSMILE Europe：種子油と異なるザクロ果汁](<https://cosmileeurope.eu/inci/detail/13421/punica-granatum-fruit-juice/>) ／ [COSMILE Europe：種子油と異なるザクロ果実エキス](<https://cosmileeurope.eu/inci/detail/13420/punica-granatum-fruit-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**29. 台帳186　サチャインチ油**　初回「軽微」。差分：注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（種子油と無関係な付加モル数の注記）は開始時に解消済み。CIR表1はPlukenetia volubilis seed oilにsacha inchiを併記。COSMILEの採取部位とエモリエント機能に一致。是正で加わった注記の後半は、同じカードの本文冒頭で説明する種子由来を繰り返していた。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：サチャインチ種子油の部位・エモリエント用途](<https://cosmileeurope.eu/inci/detail/11870/plukenetia-volubilis-seed-oil/>)
+
+今回の処置　二次不具合1件を是正。由来は本文に、登録商品の表示名は注記に一度ずつ残した。処置完了。
+
+**30. 台帳200　シア脂油**　初回「軽微」。差分：本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（シア脂との違いを説明していない）は開始時に解消済み。CIRのシア由来原料の最終報告、表1・PDF11頁はShea OilをShea Butterから得た液状部分と定義。COSMILEの個別エモリエント機能、植物油報告の一般的用途とも整合。旧注記が表そうとした違いは現行の本文で説明できている。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [CIR：シア脂の液状分画と用途（確定評価・表1、PDF 11ページ）](<https://www.cir-safety.org/sites/default/files/shea092017final.pdf#page=11>) ／ [COSMILE Europe：シア脂油のエモリエント用途](<https://cosmileeurope.eu/inci/detail/2055/butyrospermum-parkii-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　この区間5/5件、今回25/25件、第1回30/60件、累計80/643件。判断保留0件。次は第1回個別表31件目、台帳236「ジメチコンクロスポリマー」。
+
+最終確認コミット `5c16c1929c9c2e31c33ee9fc29d61399c9f239f3`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
+
+### 個別表6～30件目の完了集計
+
+| 集計項目 | 結果 |
+|---|---:|
+| 処置完了・判断保留 | 25件・0件 |
+| 第1回監査版から開始基点までに変更された成分 | 25件（用途・本文・注記のいずれかが変更されたもの16件、出典・表示リンクのみ9件） |
+| 初回指摘9件の状態 | 開始時に解消済み8件、一部残存1件（表11）を今回解消。終了時残存0件 |
+| 是正・水平展開による二次不具合 | 3件（表10・21・29） |
+| その他の新規指摘 | 3件（初回版からあった出典位置の不備。表12・19・24） |
+| 無修正確定・今回是正 | 18件・7件 |
+| 累計 | 第1回30/60件、第5回50/50件、全体80/643件、判断保留0件 |
+
+- 開始基点から全959件の展開後辞書と生成HTMLのカード全文・順序を機械比較。差分は是正7成分だけで、952件一致。今回の対象外934件（前回までの処置済み55件を含む）とカード外HTMLも一致。変更ファイルは辞書、生成HTML、この台帳の3点。
+- 指定の6検証すべて成功。ガイド再生成と照合は959項目。全成分原本は女性457品・男性106品一致。探索はランダム360件・実データ部分集合36件合格。`npm test` は187件すべて合格。`git diff --check` 合格。
+- 再開位置は第1回個別表31件目、調査台帳236「ジメチコンクロスポリマー」。
