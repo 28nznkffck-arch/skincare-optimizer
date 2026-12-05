@@ -173,3 +173,49 @@
 **チェックポイント**　この区間5/5件、今回5/25件、第1回10/60件、累計60/643件。判断保留0件。次は第1回個別表11件目、台帳28「アルガンオイル」。
 
 最終確認コミット `675f02079d3c40fad0ff02a2d121fce52df1fde6`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
+
+### 個別表11～15件目
+
+**11. 台帳28　アルガンオイル**　初回「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘は一部残存。汎用注記の上書きは直ったが、表示は「水添アルガン油とは区別します」で、指摘された加工の違いが抜けていた。新旧CIR植物油報告（DOI 10.1177/1091581817740569）は同一論文。表1は原油・水添油を別記し、Chemistry節で水素添加による不飽和結合の減少を説明。COSMILEで核由来とエモリエント機能を確認。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：アルガン核油の由来とエモリエント用途](<https://cosmileeurope.eu/inci/detail/1152/argania-spinosa-kernel-oil/>)
+
+今回の処置　過去指摘の残存1件を是正。別名を残し、水素を加える加工を注記の両方の定義に反映。処置完了。
+
+**12. 台帳32　アルギン酸ナトリウム**　初回「問題なし」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。CIRのAlgin、JECFAのSodium alginate（Solubilityに水中で粘性溶液を形成）、COSMILEのAlginic Acid, Sodium Salt、BINDING（粉体）・VISCOSITY CONTROLLINGを照合。酸と塩の区別を残し、結着の対象を粉体にした変更と整合。
+
+[化粧品での用途とアルギンの説明（CIR評価報告・表2）](<https://cir-safety.org/sites/default/files/plpogu092015final.pdf>) ／ [FAO/WHO JECFA：アルギン酸ナトリウムの定義・水への溶解性](<https://www.fao.org/4/W6355E/w6355e0x.htm>) ／ [COSMILE Europe：同一INCIの粉体結合・粘度調整用途](<https://cosmileeurope.eu/inci/detail/630/algin/>)
+
+今回の処置　無修正確定。処置完了。
+
+**13. 台帳39　アンズ核油**　初回「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（果肉への不当な限定）は開始時に解消済み。現行の植物油論文は旧版と同一DOI。COSMILEでは油の部位はKernels、製法は油、比較対象の原料は果実の抽出物。生成注記は果実由来までを述べており、全製品の原料部位や作り方まで限定しない。油の個別機能SKIN CONDITIONINGも確認。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：アンズ核油の採取部位と整肌用途](<https://cosmileeurope.eu/inci/detail/13280/prunus-armeniaca-kernel-oil/>) ／ [COSMILE Europe：区別するアンズ果実エキス](<https://cosmileeurope.eu/inci/detail/13276/prunus-armeniaca-fruit-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**14. 台帳53　イソブタン**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。用途・本文・注記は一致。従来のCIR再評価で噴射剤の用途、新しいNIOSHのPhysical Descriptionで無色の気体、泡沫性エアゾール型化粧料の特許第7882883号の噴射剤候補にイソブタンを確認。製品への配合例と候補の区別も出典ラベルに残る。
+
+[化粧品の噴射剤としての用途（CIR再評価資料）](<https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf>) ／ [米国NIOSH：イソブタンの物理的性状（気体）](<https://www.cdc.gov/niosh/npg/npgd0350.html>) ／ [日本の公開特許：泡状エアゾール化粧品の噴射剤候補の記載](<https://patents.google.com/patent/JP7882883B2/ja>)
+
+今回の処置　無修正確定。処置完了。
+
+**15. 台帳54　イソプロパノール**　初回「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（溶剤用途の直接参照先不足）は開始時に解消済み。旧PubChem経路は今回もブラウザー確認画面。現行はそのラベルを化合物情報とし、COSMILEの2-Propanol・SOLVENT（他成分を溶かす）とNIOSHの液体・蒸気圧33 mmHgで別々に裏付ける。消毒製品との同等性を推定しない注記も維持。
+
+[化合物情報（米国国立医学図書館 PubChem）](<https://pubchem.ncbi.nlm.nih.gov/compound/isopropyl-alcohol>) ／ [イソプロピルアルコールの化粧品での溶剤用途（COSMILE Europe）](<https://cosmileeurope.eu/inci/detail/7488/isopropyl-alcohol/>) ／ [米国NIOSH：イソプロパノールの名称・状態・蒸気圧](<https://www.cdc.gov/niosh/npg/npgd0359.html>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　この区間5/5件、今回10/25件、第1回15/60件、累計65/643件。判断保留0件。次は第1回個別表16件目、台帳56「イソペンタン」。
+
+最終確認コミット `0b1f9ca6dd6826aa481e94c0e0c7c96d03c96845`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
