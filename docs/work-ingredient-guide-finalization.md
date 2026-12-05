@@ -123,3 +123,53 @@
 今回の処置　適合。無修正。 展開後辞書と生成HTMLの用途・本文・注記・出典を照合。処置完了。最終確認コミット `1c227d4ea3bf42b536b2443a1fbaa307e11fde71`。
 
 進捗　今回5/50、判断保留0。累計55/643。次は第1回個別表6件目、台帳6「アクリレーツクロスポリマー-2-ナトリウム」。
+
+## 第1回差分再監査の続き（個別表6～30件目）
+
+比較元は第1回監査版 `1ff7731ca75413199fd1a2957f93550fccb467f4`、処置前は `006e7b03d2c43153763e1ee0ad62f707f5f1e9d8`。第1回報告書の個別表から成分名を採り、調査台帳の番号を名前で照合した。以下の差分欄はこの2版間の比較。出典URL・ラベルは順序を含む。表示リンクには配合例も含む。既存の商品例は用途の根拠に数えない。
+
+### 個別表6～10件目
+
+**6. 台帳6　アクリレーツクロスポリマー-2-ナトリウム**　初回「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（表2への誤案内）は開始時に解消済み。旧掲載論文に代わるCIR最終報告の表1、PDF32頁の該当行に架橋共重合体のNa塩とAbsorbentを確認。直下の別成分はFilm Formerで、区別する注記とも整合。
+
+[CIR：定義と吸収用途（表1・PDF 32ページ：Sodium Acrylates Crosspolymer-2）](<https://www.cir-safety.org/sites/default/files/crossl092011final_for%20posting.pdf#page=32>)
+
+今回の処置　無修正確定。処置完了。
+
+**7. 台帳7　アクリロイルジメチルタウリンアンモニウム・ビニルピロリドン共重合体**　初回「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（付加モル数の汎用注記）は開始時に解消済み。現行HTMLに国内表示名とVPの説明が残る。Clariantの製品資料PDF2頁に水系ゲルの調製、製品ページに乳化系の質感・増粘。COSMILEのvinyl pyrrolidoneと粘度調整も一致。
+
+[表示名と水系ゲル・乳液での役割（Clariant）](<https://www.clariant.com/en/products/aristoflex-avc>) ／ [COSMILE Europe：同一INCIのVPと配合目的](<https://cosmileeurope.eu/inci/detail/875/ammonium-acryloyldimethyltaurate-vp-copolymer/>) ／ [Clariant製品資料：同一原料の水系ジェルでの用途（PDF 2ページ）](<https://soap-formula.ru/assets/sertifikati_new/emulgatiri_zagustiteli/Aristoflex_AVC/Aristoflex_AVC_PFS.pdf#page=2>)
+
+今回の処置　無修正確定。処置完了。
+
+**8. 台帳12　アスパラギン酸**　初回「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（複数の側鎖を思わせる表現）は開始時に解消済み。CIR表2・PDF8頁の側鎖とCOSMILEの二塩基酸名、整肌機能を照合。旧本文の保湿はアミノ酸群の一般的用途であり、この個別資料が確認する整肌に限定した現行版を採用。
+
+[CIR：アミノ酸の定義（表2・PDF 8ページ：Aspartic Acid）と用途（Use）](<https://cir-safety.org/sites/default/files/amacid092012rep.pdf>) ／ [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/1271/aspartic-acid/>)
+
+今回の処置　無修正確定。処置完了。
+
+**9. 台帳25　アラニン**　初回「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（洗浄成分との違いの注記消失）は開始時に解消済み。生成カードにはDL体を含む検索範囲と脂肪酸誘導体との違いの両方が表示される。CIR表2・PDF8頁、COSMILEの整肌欄、FCCのL体の水溶性、味の素ACS-12のN-ココイル-L-アラニンNa、RSCの表1・DL-Alanine行を確認。
+
+[CIR：アミノ酸の定義（表2・PDF 8ページ：Alanine）と用途（Use）](<https://cir-safety.org/sites/default/files/amacid092012rep.pdf>) ／ [脂肪酸と結合させた洗浄成分の例（味の素 AMILITE ACS-12）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMILITE-ACS-12-E-200729.pdf>) ／ [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/572/alanine/>) ／ [米国FCC：L-アラニンの性状と水への溶けやすさ](<https://doi.usp.org/USPFCC/FCC_F100886_03_01.html>) ／ [RSC Dalton Transactions：DL-アラニンはD体・L体のラセミ体（PDF 4ページ）](<https://pubs.rsc.org/en/content/articlepdf/2022/dt/d2dt00834c#page=4>)
+
+今回の処置　無修正確定。処置完了。
+
+**10. 台帳26　アラビアゴム**　初回「問題なし」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。旧Seppic原料カタログと現行のEU07742処方例は、いずれも二種のガムの混合原料について増粘・安定化を説明する。JECFAのDefinition／Solubilityで幹・枝の滲出物、多糖類、水溶性を確認。水平展開後は本文と注記で混合物の用途を二度説明していた。
+
+[Seppic：SOLAGUM AX の構成と増粘・安定化用途](<https://www.seppic.com/en-DE/product/solagum-ax>) ／ [FAO/WHO JECFA：アラビアゴムの定義・水への溶解性](<https://www.fao.org/4/w6355e/w6355e0g.htm>) ／ [Seppic：同一混合原料の増粘・安定化の処方例（EU07742 PDF 1ページ）](<https://www.seppic.com/sites/seppic/files/2022/04/04/EU07742%20GB.pdf#page=1>)
+
+今回の処置　二次不具合1件を是正。由来、混合原料の商品名・構成・用途を一度ずつ記載し、出典と配合例を維持。処置完了。
+
+**チェックポイント**　この区間5/5件、今回5/25件、第1回10/60件、累計60/643件。判断保留0件。次は第1回個別表11件目、台帳28「アルガンオイル」。
+
+最終確認コミット `675f02079d3c40fad0ff02a2d121fce52df1fde6`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
