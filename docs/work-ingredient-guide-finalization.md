@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 40 ／ 判断保留 0 ／ 未処置 10。
+処置完了 45 ／ 判断保留 0 ／ 未処置 5。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -48,11 +48,11 @@
 | 208 | ジカプリリルエーテル | 軽微 | 是正 | PubChemのブラウザ確認、BASFの転送による閲覧差に対応。NISTの構造図・同義名とBASFのCetiol OE資料のINCI・油剤用途で照合。溶剤はCOSMILE。 [COSMILE Europe：DICAPRYLYL ETHER](<https://cosmileeurope.eu/inci/detail/4342/dicaprylyl-ether/>) ／ [米国NIST：ジカプリリルエーテルの構造式・別名](<https://webbook.nist.gov/cgi/cbook.cgi?ID=629-82-3>) ／ [BASF：Cetiol OEの成分名とエモリエント用途](<https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Cuidados%20de%20la%20Piel/Cetiol%C2%AE%20OE.pdf>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `8fbe16e7dbb3ce4b367b7e53fb236089c941e74d` |
 | 209 | ジカプリン酸ネオペンチルグリコール | 問題なし | 無修正 | カネダの表示名称と成和化成Vistanol NPGCの広がり・低粘度の説明が対応。大韓化粧品協会2226の名称・定義欄でカプリン酸のジエステルを照合。個別油剤の感触として明示できている。 [カネダ：成和化成Vistanol NPGCの原料資料](<https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/559/~/vistanol-npgc>) ／ [成和化成：Vistanol NPGCの化粧品での感触と広がり](<https://seiwakasei.jp/en/product/seiwa_product/vistanol>) ／ [大韓化粧品協会：ジカプリン酸ネオペンチルグリコールの構造](<https://kcia.or.kr/cid/search/ingd_view.php?no=2226>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `8fbe16e7dbb3ce4b367b7e53fb236089c941e74d` |
 | 210 | ジカプリン酸プロピレングリコール | 問題なし | 無修正 | CIR表1 Propylene Glycol Dicaprate行にジエステル、閉塞性整肌・乳化。欧州委員会CosIng機能表3頁の閉塞性整肌の定義に従い、作用対象を肌表面からの水分蒸発と明記。 [CIR：プロピレングリコール脂肪酸エステルの定義と用途（表1）](<https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf>) ／ [欧州委員会CosIng：閉塞性整肌剤は肌表面から水分が蒸発するのを抑える用途（機能一覧PDF3ページ）](<https://api.tech.ec.europa.eu/cosing20/1.0/api/functions/export-pdf#page=3>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `8fbe16e7dbb3ce4b367b7e53fb236089c941e74d` |
-| 211 | ジカプリン酸ポリグリセリル-6 | 問題なし | — | — | — | 未処置 | — |
-| 212 | シクロデキストリン | 軽微 | — | — | — | 未処置 | — |
-| 213 | シクロヘキサンジカルボン酸ビスエトキシジグリコール | 軽微 | — | — | — | 未処置 | — |
-| 214 | シクロメチコン | 軽微 | — | — | — | 未処置 | — |
-| 215 | シスツスモンスペリエンシス花/葉/茎エキス | 問題なし | — | — | — | 未処置 | — |
+| 211 | ジカプリン酸ポリグリセリル-6 | 問題なし | 無修正 | 大韓化粧品協会8638の定義・配合目的欄にカプリン酸とポリグリセリン-6のジエステル・乳化剤。CIR製法節で平均鎖長、COSMILEの当該INCIの機能欄で乳化を確認。 [CIR：ポリグリセリンの数字と平均の鎖長（Method of Manufacture）](<https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf>) ／ [COSMILE Europe：POLYGLYCERYL-6 DICAPRATEの乳化用途](<https://cosmileeurope.eu/inci/detail/12252/polyglyceryl-6-dicaprate/>) ／ [大韓化粧品協会：ポリグリセリル-6とカプリン酸のジエステルの定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=8638>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
+| 212 | シクロデキストリン | 軽微 | 是正 | COSMILEの吸収対象と、EMAの包接・Roquetteの香料保持例を別文で説明。環状構造とデンプン由来の説明を保持。 [COSMILE Europe：CYCLODEXTRIN](<https://cosmileeurope.eu/inci/detail/4013/cyclodextrin/>) ／ [欧州医薬品庁：シクロデキストリンの構造と包接](<https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-cyclodextrins-used-excipients-medicinal-products-human-use_en.pdf#page=4>) ／ [Roquette：同一INCIのシクロデキストリンの香料保持用途](<https://www.roquette.com/cosmetics/product-catalog/beaute-by-roquette-cd-102>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
+| 213 | シクロヘキサンジカルボン酸ビスエトキシジグリコール | 軽微 | 是正 | 用途見出しと本文で対象を1,4体に限定。国内の位置番号なしの表示名、特許の構造・INCI、COSMILEの湿潤・乳化安定機能を区別。 [COSMILE Europe：BIS ETHOXYDIGLYCOL CYCLOHEXANE 1 4 DICARBOXYLATE](<https://cosmileeurope.eu/inci/detail/1741/bis-ethoxydiglycol-cyclohexane-1-4-dicarboxylate/>) ／ [公開特許：同一の1,4-ジエステルの構造・名称](<https://patents.google.com/patent/JP2016044180A/en>) ／ [厚生労働省 医薬部外品の添加物リスト](<https://www.mhlw.go.jp/web/t_doc?dataId=00tb3720&dataType=1&pageNo=1>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
+| 214 | シクロメチコン | 軽微 | 是正 | 本文へ到達できなかったCIR添付経路を整理し、公刊済みの同一報告の定義・化粧品用途に一本化。混合物の組成に関する注記を維持。 [CIR最終論文：シクロメチコンの定義と溶剤・エモリエント用途](<https://journals.sagepub.com/doi/full/10.1177/1091581811428184>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
+| 215 | シスツスモンスペリエンシス花/葉/茎エキス | 問題なし | 無修正 | COSMILEの同一INCIの原料名に花・葉・茎の3部位、機能欄に整肌。EPPOのCSTMOのNotes欄で地中海域の分布を確認。 [COSMILE Europe：CISTUS MONSPELIENSIS FLOWER LEAF STEM EXTRACT](<https://cosmileeurope.eu/inci/detail/29807/cistus-monspeliensis-flower-leaf-stem-extract/>) ／ [欧州・地中海植物防疫機関：シスツスの地中海域での分布](<https://gd.eppo.int/taxon/CSTMO>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
 | 216 | ジステアリルジモニウムクロリド | 軽微 | — | — | — | 未処置 | — |
 | 217 | ジステアリン酸アルミニウム | 問題なし | — | — | — | 未処置 | — |
 | 218 | ジステアリン酸ソルビタン | 問題なし | — | — | — | 未処置 | — |
