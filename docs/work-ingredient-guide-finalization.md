@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 15 ／ 判断保留 0 ／ 未処置 35。
+処置完了 20 ／ 判断保留 0 ／ 未処置 30。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -23,11 +23,11 @@
 | 180 | コメヌカロウ | 問題なし | 無修正 | FCCの公開Description冒頭で硬くわずかに結晶性の物質と確認。COSMILEのワックスとエキスの別項、ボーソーのロウと築野の油の各原料説明は区別を支持。 [COSMILE Europe：ORYZA SATIVA BRAN WAX](<https://cosmileeurope.eu/inci/detail/22413/oryza-sativa-bran-wax/>) ／ [ボーソー油脂：コメヌカロウの由来と製法の例](<https://www.boso.co.jp/products/list/items.html?pdid1=59>) ／ [米国薬局方（FCC）：コメヌカロウの固形の性状](<https://doi.usp.org/USPFCC/FCC_F101073_03_01.html>) ／ [COSMILE Europe：別原料のコメヌカエキス](<https://cosmileeurope.eu/inci/detail/9955/oryza-sativa-bran-extract/>) ／ [築野食品工業：別原料のコメヌカ油の定義](<https://www.tsuno.co.jp/products/fine-chemical/fine-chemicals/rice-bran-oil-biz/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
 | 181 | コンフリーカルス培養エキス | 軽微 | 是正 | 培養した細胞と葉・根の直接抽出の違いを復元。肌の感触は混合原料の例という限定を保持した。 [エイチ・ホルスタイン：フィトセルテック シンフィツム](<https://www.holstein.co.jp/products/cosmetics/phytocelltec-symphytum/>) ／ [Mibelle Biochemistry：コンフリーカルスの培養と、エキスを含む原料の全組成](<https://mibellebiochemistry.com/phytocelltectm-symphytum>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
 | 182 | サイコエキスBS | 軽微 | 是正 | 見出しで保湿を成分の組み合わせに限定。資生堂の注1、BSの成分表示と再照合した。 [資生堂：サイコエキスとグリセリンの保湿配合例（注1）・成分欄のBS表示](<https://www.shiseido.co.jp/dprogram/product/lotion_emulsion/vitalizing_clear_lotion/>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
-| 183 | 酢酸ビニル・ビニルピロリドン共重合体 | 問題なし | — | — | — | 未処置 | — |
-| 184 | サクラ葉エキス | 軽微 | — | — | — | 未処置 | — |
-| 187 | サッカロミセス培養溶解質液 | 問題なし | — | — | — | 未処置 | — |
-| 188 | サトウカエデエキス | 問題なし | — | — | — | 未処置 | — |
-| 189 | サトウキビエキス | 問題なし | — | — | — | 未処置 | — |
+| 183 | 酢酸ビニル・ビニルピロリドン共重合体 | 問題なし | 無修正 | COSMILEのBinding・Film Forming・Hair Fixingは粉体の結合、皮膜形成、整髪に対応。BASF Luviskol VA資料の共重合体の構成・整髪原料としての使用例とも整合。 [COSMILE Europe：VP VA COPOLYMER](<https://cosmileeurope.eu/inci/detail/16954/vp-va-copolymer/>) ／ [BASF：VP/VAコポリマーの構造と整髪用途（PDF1ページ）](<https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Geral/Luviskol%C2%AE%20VA%2064%20Powder.pdf#page=1>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
+| 184 | サクラ葉エキス | 軽微 | 是正 | 見出しで保湿を組み合わせに限定。資生堂の4成分の例と、ソメイヨシノの葉を使う原料例を区別した。 [資生堂：サクラ葉エキスを含む保湿成分の配合例](<https://www.shiseido.co.jp/sw/onlinestore/campaign/haku/all/20261201/>) ／ [一丸ファルコス：サクラエキス B（ソメイヨシノ葉の抽出物）](<https://www.ichimaru.co.jp/dev/cosmetics/248>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
+| 187 | サッカロミセス培養溶解質液 | 問題なし | 無修正 | COSMILEのLysate Filtrateの整肌と、KCIA 5006・5004の英名及び定義を比較。培養物を溶解してろ過する成分と発酵ろ液を区別し、菌体のみという旧説明を広げた。 [COSMILE Europe：SACCHAROMYCES FERMENT LYSATE FILTRATE](<https://cosmileeurope.eu/inci/detail/13946/saccharomyces-ferment-lysate-filtrate/>) ／ [大韓化粧品協会：酵母の発酵溶解ろ過液の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=5006>) ／ [大韓化粧品協会：別の酵母発酵ろ過液の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=5004>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
+| 188 | サトウカエデエキス | 問題なし | 無修正 | COSMILEのAcer saccharumの整肌とUSDA Sugar Mapleの樹液・シロップ利用の箇所を照合。食用の樹液加工品を化粧品原料と同一視していない。 [COSMILE Europe：ACER SACCHARUM EXTRACT](<https://cosmileeurope.eu/inci/detail/194/acer-saccharum-extract/>) ／ [米国農務省：サトウカエデの樹液とメープルシロップ](<https://research.fs.usda.gov/silvics/sugar-maple>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
+| 189 | サトウキビエキス | 問題なし | 無修正 | COSMILEは当該抽出物にMoisturisingとSkin Conditioningを記載。USDAの糖の用語解説でサトウキビ由来の精製糖と区別できる。肌側の保湿との説明は妥当。 [COSMILE Europe：SACCHARUM OFFICINARUM EXTRACT](<https://cosmileeurope.eu/inci/detail/14058/saccharum-officinarum-extract/>) ／ [米国農務省：サトウキビ等を原料にした砂糖と精製糖の定義](<https://dts.fsa.usda.gov/programs-and-services/economic-and-policy-analysis/dairy-and-sweeteners-analysis/sugar-glossary/index>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
 | 190 | サボンソウエキス | 軽微 | — | — | — | 未処置 | — |
 | 191 | サリチル酸亜鉛 | 軽微 | — | — | — | 未処置 | — |
 | 192 | 酸化クロム | 問題なし | — | — | — | 未処置 | — |
