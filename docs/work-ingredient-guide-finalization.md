@@ -521,3 +521,49 @@ CIR表2・PDF12頁のベンジル側鎖、COSMILEの整肌機能と一致。一�
 **チェックポイント**　区間5/5、今回15/25、第1回45/60、累計95/643。判断保留0。次は個別表46件目、調査台帳435「ブドウ種子油」。
 
 最終確認コミット `66bb8a0be8b08a46eba93ae5c82e6a90240711d7`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
+
+### 個別表46～50件目
+
+**46. 台帳435　ブドウ種子油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回と同じ本文・注記。CIRの旧論文と同一DOIのPDFは表1でブドウ種子油を扱う。COSMILEのVitis vinifera seed oilは種子由来の油で個別用途はエモリエント、seed extractは同部位から得た抽出物。肌の感触の説明と抽出物との区別は根拠と一致。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：ブドウ種子油の部位・エモリエント用途](<https://cosmileeurope.eu/inci/detail/16930/vitis-vinifera-seed-oil/>) ／ [COSMILE Europe：別原料のブドウ種子エキス](<https://cosmileeurope.eu/inci/detail/16929/vitis-vinifera-seed-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**47. 台帳442　プロピルパラベン**　初回「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（結合位置・エステルの区別）は開始時に解消済み。COSMILEのPropyl 4-HydroxybenzoateとPRESERVATIVE、同資料の背景説明にある保存料の併用と一致。EU附属書Vの個別該当項は12aであり、12の併記は初回版からの過剰な案内だった。
+
+[EU化粧品規則（2016年5月統合版）：附属書V・第12a項のプロピルパラベン](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512>) ／ [COSMILE Europe：プロピルパラベンの化学名と防腐用途](<https://cosmileeurope.eu/inci/detail/13237/propylparaben/>)
+
+今回の処置　その他の新規指摘1件（既存の出典位置）を是正。プロピル体の項と統合版の日付を明記。処置完了。
+
+**48. 台帳459　ポリアクリルアミド**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEと新旧SeppicカタログのSEPIGEL 305を照合。ポリアクリルアミド、C13-14イソパラフィン、ラウレス-7の混合原料の増粘・感触調整である。処置前は油分・界面活性剤との混合を本文と注記で重ねていた。追加されたPDF20頁は索引済み本文では支持するが、掲載URLの直接取得は404。
+
+[Seppic：SEPIGEL 305 の構成と増粘用途](<https://www.seppic.com/pt-BR/product/sepigel-305>) ／ [COSMILE Europe：ポリアクリルアミドの構造の説明](<https://cosmileeurope.eu/inci/detail/11964/polyacrylamide/>) ／ [成和化成・セイワサプライ：SEPIGEL 305の増粘力と使用感](<https://seiwakasei.jp/product/seiwa_supply/product01?is_product_confirm=1>)
+
+今回の処置　二次不具合1件（本文と注記の重複）とその他の新規指摘1件（資料の到達性）を是正。混合原料を名指しし、注記には単量体との区別を残した。メーカー製品ページを維持し、旧PDFを同一品を扱う国内取扱元の閲覧可能な用途表に交換。処置完了。
+
+**49. 台帳461　ポリアクリル酸ナトリウム**　初回「重大」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回の重大指摘（架橋体を一律に除外する説明とBASF例の矛盾）は開始時に解消済み。BASF仕様書のPRD 30531250、INCI、増粘・乳化安定、技術資料の球状架橋粒子（10頁）と膨潤の説明（11頁）を確認。新ラベルは双方を10頁だけで案内していた。技術スライドは検索経由で確認し、直接取得は503。公開特許の該当段落も同じ製品名の架橋型を明記する。
+
+[INCI名と増粘・乳化での用途（BASF Cosmedia SP）](<https://my.basf.com/en-US/pdp/30531250>) ／ [Cosmedia SPの表示名と用途（BASF原料仕様）](<https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Protecci%C3%B3n%20Solar/Cosmedia%C2%AE%20SP.pdf#page=1>) ／ [BASF技術資料：架橋粒子の構造（PDF 10ページ）と水中での膨潤（11ページ）](<https://carecreations.basf.us/files/pdf/Cosmedia-SP_PRES_13-04-2012.WCC.pdf#page=10>) ／ [COSMILE Europe：ポリアクリル酸ナトリウムの構造と機能](<https://cosmileeurope.eu/inci/detail/15040/sodium-polyacrylate/>) ／ [公開特許WO 2009/080661：Cosmedia SPを架橋ポリアクリル酸ナトリウムとして特定（PDF 14ページ）](<https://patentimages.storage.googleapis.com/7f/fa/e8/ba55d247a1621e/WO2009080661A2.pdf#page=14>)
+
+今回の処置　二次不具合1件（是正で追加した出典位置）を是正。10頁と11頁の役割を明示し、架橋体の同定を直接確認できる文献を追加。製品例に限定した本文と注記を維持。処置完了。
+
+**50. 台帳463　ポリアクリレート-13**　初回「問題なし」。差分：用途・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧Seppicカタログと現行のSEPIPLUS 400の製品ページでPolyacrylate-13・Polyisobutene・Polysorbate 20と混合原料の増粘・滑りを確認。COSMILEは高分子の化学分類だけに使用。追加のEU07064Sは索引済みのPDFでは裏付けになるが直接取得は404。
+
+[Seppic：SEPIPLUS 400 の構成と質感の調整用途](<https://www.seppic.com/en-IT/product/sepiplus-400>) ／ [COSMILE Europe：ポリアクリレート-13の化学分類](<https://cosmileeurope.eu/inci/detail/11976/polyacrylate-13/>) ／ [成和化成・セイワサプライ：SEPIPLUS 400の乳化・増粘用途](<https://seiwakasei.jp/product/seiwa_supply/product01?is_product_confirm=1>)
+
+今回の処置　その他の新規指摘1件（資料の到達性）を是正。メーカーの組成・感触の資料は残し、補足リンクを国内取扱元のSEPIPLUS 400の用途表に交換。処置完了。
+
+**チェックポイント**　区間5/5、今回20/25、第1回50/60、累計100/643。判断保留0。次は個別表51件目、調査台帳464「ポリアクリロイルジメチルタウリンナトリウム」。
+
+最終確認コミット `09e65f4c31dd403e78e28e9824bfe2fcbb9aec50`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
