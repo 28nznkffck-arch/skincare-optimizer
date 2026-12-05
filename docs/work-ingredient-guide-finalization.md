@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 5 ／ 判断保留 0 ／ 未処置 45。
+処置完了 10 ／ 判断保留 0 ／ 未処置 40。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -13,11 +13,11 @@
 | 168 | 酵母培養上澄液 | 問題なし | 無修正 | JCIA 33頁812行で上澄みのろ過、コーセーの保湿成分欄と注記で商品内呼称を確認。保留解除はこの配合例について妥当。 [日本化粧品工業会：医薬部外品原料の定義（PDF 33ページ、連番812・520410）](<https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=33>) ／ [コーセー：薬用乳液の保湿成分欄と「発酵ヒアルロン酸」の成分注記](<https://maison.kose.co.jp/site/onebykose/g/gMUUF/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e54ff0d55cf9673b192decafa4b10ebad215a709` |
 | 169 | 香料 | 軽微 | 是正 | 本文には用途と原料の種類、注記には一括表示の意味を各1回残した。 [COSMILE Europe：香料の用途](<https://cosmileeurope.eu/inci/substancegroup/18/perfume-fragrances/>) ／ [米国FDA：原料臭を目立ちにくくする香料の使い方](<https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics>) ／ [厚生労働省：化粧品の「香料」の一括表示](<https://www.mhlw.go.jp/web/t_doc?dataId=00ta7768&dataType=1&pageNo=1>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e54ff0d55cf9673b192decafa4b10ebad215a709` |
 | 171 | コカミドプロピルベタイン | 軽微 | 是正 | Stepanの原料資料は別経路に索引あり。直接取得時のアクセス障害と区別し、三洋化成のレボン HC-30W欄（同一INCI、ヤシ油由来、併用で増粘）に差し替えた。洗浄・起泡はCOSMILEと照合。 [COSMILE Europe：COCAMIDOPROPYL BETAINE](<https://cosmileeurope.eu/inci/detail/3599/cocamidopropyl-betaine/>) ／ [三洋化成：レボン HC-30Wの表示名称・由来・増粘用途](<https://solutions.sanyo-chemical.co.jp/products/Cosmetic_Ingredients/>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e54ff0d55cf9673b192decafa4b10ebad215a709` |
-| 172 | ココイルアラニンナトリウム | 問題なし | — | — | — | 未処置 | — |
-| 173 | ココイルアルギニンエチルPCA | 問題なし | — | — | — | 未処置 | — |
-| 174 | ココイルイセチオン酸ナトリウム | 問題なし | — | — | — | 未処置 | — |
-| 175 | コハク酸ジエチルヘキシル | 問題なし | — | — | — | 未処置 | — |
-| 176 | コハク酸ジエトキシエチル | 問題なし | — | — | — | 未処置 | — |
+| 172 | ココイルアラニンナトリウム | 問題なし | 無修正 | 味の素ACS-12の原料名・起泡性能とCOSMILEの洗浄機能を分けて照合。ナトリウム塩の説明を保ち、泡立ちを原料例に限定。 [味の素：AMILITE ACS-12 技術資料](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMILITE-ACS-12-E-200729.pdf>) ／ [COSMILE Europe：ココイルアラニンナトリウムの成分情報](<https://cosmileeurope.eu/inci/detail/14706/sodium-cocoyl-alaninate/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
+| 173 | ココイルアルギニンエチルPCA | 問題なし | 無修正 | アクセーヌのCAEの配合目的、コープの同一表示名の定義（ヤシ油脂肪酸との縮合、エチルエステル、PCA塩）に対応。 [アクセーヌ：ココイルアルギニンエチルPCAの配合目的](<https://www.acseine.co.jp/shop/pages/counseling_ingredient_detail_702.aspx>) ／ [コープ化粧品：エチルエステルのピロリドンカルボン酸塩の構造](<https://www.co-op.ne.jp/cosmetics/element/detail.html?CD=7240201>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
+| 174 | ココイルイセチオン酸ナトリウム | 問題なし | 無修正 | CIR表2・PDF10頁のSodium Cocoyl Isethionate行はイセチオン酸とヤシ油脂肪酸のエステルのNa塩で洗浄用途。COSMILEにも洗浄と記載。 [COSMILE Europe：SODIUM COCOYL ISETHIONATE](<https://cosmileeurope.eu/inci/detail/14723/sodium-cocoyl-isethionate/>) ／ [CIR：同一のココイルイセチオン酸ナトリウムの構造・洗浄用途（表2、PDF10ページ）](<https://www.cir-safety.org/sites/default/files/iseth092013final.pdf#page=10>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
+| 175 | コハク酸ジエチルヘキシル | 問題なし | 無修正 | CIRのジカルボン酸エステルの定義、Crodamol OSUのINCI、COSMILEの同一エステルのEmollientとSolventが対応。酸とアルコールを逆にしていない。 [CIR：ジカルボン酸とそのエステルの定義・配合目的](<https://journals.sagepub.com/doi/full/10.1177/1091581812447203>) ／ [Croda：コハク酸ジエチルヘキシルの用途](<https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu>) ／ [COSMILE Europe：コハク酸ジエチルヘキシルの溶剤用途](<https://cosmileeurope.eu/inci/detail/4425/diethylhexyl-succinate/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
+| 176 | コハク酸ジエトキシエチル | 問題なし | 無修正 | PMDAの同名規格、青木油脂PDF9頁（冊子13–14頁）中央のKDEE行を画像で確認。構造式と液体表示が一致し、COSMILEで溶剤用途を確認。 [PMDA：コハク酸ジエトキシエチルの構造](<https://www.pmda.go.jp/files/000240227.pdf#page=1199>) ／ [青木油脂工業：エステル油剤一覧](<https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf#page=9>) ／ [COSMILE Europe：同一成分の溶剤用途](<https://cosmileeurope.eu/inci/detail/4382/diethoxyethyl-succinate/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
 | 178 | コメデンプン | 軽微 | — | — | — | 未処置 | — |
 | 179 | コメヌカエキス | 問題なし | — | — | — | 未処置 | — |
 | 180 | コメヌカロウ | 問題なし | — | — | — | 未処置 | — |
