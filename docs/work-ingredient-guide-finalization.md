@@ -377,3 +377,53 @@
 - 開始基点から全959件の展開後辞書と生成HTMLのカード全文・順序を機械比較。差分は是正7成分だけで、952件一致。今回の対象外934件（前回までの処置済み55件を含む）とカード外HTMLも一致。変更ファイルは辞書、生成HTML、この台帳の3点。
 - 指定の6検証すべて成功。ガイド再生成と照合は959項目。全成分原本は女性457品・男性106品一致。探索はランダム360件・実データ部分集合36件合格。`npm test` は187件すべて合格。`git diff --check` 合格。
 - 再開位置は第1回個別表31件目、調査台帳236「ジメチコンクロスポリマー」。
+
+## 第1回差分再監査（個別表31～55件目）
+
+第1回監査報告書の掲載順で、監査版 `1ff7731ca75413199fd1a2957f93550fccb467f4` と今回の開始基点 `db65a810d79fac6df0c9f72851496aa20a5242c3` を比較。差分は処置前の比較結果。出典URLとラベルは順序を含む。見出し・本文・注記・出典は男女両カタログで展開した辞書と生成HTMLでも確認した。個別記録のリンクは処置後の用途・定義等の資料で、商品表示用のリンクは省略。
+
+### 個別表31～35件目
+
+**31. 台帳236　ジメチコンクロスポリマー**　初回「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回の個別注記の上書きは開始時に解消済み。DowのDescription・Benefitsは低粘度ジメチコン中のシリコーンエラストマー、無水／油中水型処方の増粘、なめらかな感触を明記。COSMILEは架橋構造を支持する。限定を加えた際に初回本文の弾力の説明が消え、混合物の説明が本文と注記に分かれて重なった。
+
+[シリコーン混合原料の組成と油性処方での用途（Dow 9041）](<https://www.dow.com/en-us/pdp.dowsil-9041-silicone-elastomer-blend.03169677z.html>) ／ [COSMILE Europe：同一INCIの架橋構造と化粧品用途](<https://cosmileeurope.eu/inci/detail/4584/dimethicone-crosspolymer/>) ／ [化粧品ビジネスハブ 表示名称](<https://cosme-hub.com/ingredients/3015>)
+
+今回の処置　二次不具合1件を是正。弾力と架橋構造を本文に戻し、Dow製品の構成と用途を続けて示した。注記は混合原料への帰属を明記。処置完了。
+
+**32. 台帳252　水添パーム核油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+本文・注記は初回と同じ。旧CIR論文と現行PDFは同一DOI。表1に水添パーム核油を確認。COSMILEに水素処理とエモリエント用途、Codex 2.1.8に核、2.1.9に果肉。追加CIR報告の該当成分欄にも核油の水素添加とある。添付画面はJavaScriptを要求するが、索引済みの本文と直接読める資料で照合。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：水添パーム核油の製造とエモリエント用途](<https://cosmileeurope.eu/inci/detail/27921/hydrogenated-palm-kernel-oil/>) ／ [CIR：水添パーム核油と水添パーム油の定義（PDF3ページ）](<https://cir-reports.cir-safety.org/view-attachment?id=bf7ec8b6-8d74-ec11-8943-0022482f06a6#page=3>) ／ [FAO/WHO Codex：パーム油とパーム核油の原料部位（2.1.8・2.1.9）](<https://www.fao.org/4/y2774e/y2774e04.htm>)
+
+今回の処置　無修正確定。処置完了。
+
+**33. 台帳253　水添パーム油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧CIR植物油報告と現行PDFは同一論文で、表1に水添パーム油。個別CIR報告のHydrogenated Palm Oil欄、Codex 2.1.9のfleshy mesocarpと2.1.8のkernel、COSMILEの個別エモリエント機能を照合。起源と水添処理を区別した現行記述と一致する。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：水添パーム油のエモリエント用途](<https://cosmileeurope.eu/inci/detail/6687/hydrogenated-palm-oil/>) ／ [CIR：水添パーム油と水添パーム核油の定義（PDF3ページ）](<https://cir-reports.cir-safety.org/view-attachment?id=bf7ec8b6-8d74-ec11-8943-0022482f06a6#page=3>) ／ [FAO/WHO Codex：パーム油とパーム核油の原料部位（2.1.8・2.1.9）](<https://www.fao.org/4/y2774e/y2774e04.htm>)
+
+今回の処置　無修正確定。処置完了。
+
+**34. 台帳257　水添ヤシ油**　初回「問題なし」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧本文は肌と唇を併記。COSMILEのHydrogenated Coconut Oilにココヤシ油の水素処理と皮膚のエモリエント機能、比較資料に水添パーム油の原料を確認。化粧品での使用部位を一律に唇まで拡張しない変更は妥当。由来と油分を補う説明は維持。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：水添ヤシ油の原料・水素処理・エモリエント用途](<https://cosmileeurope.eu/inci/detail/6605/hydrogenated-coconut-oil/>) ／ [CIR：水添パーム油の原料（PDF3ページ）](<https://cir-reports.cir-safety.org/view-attachment?id=bf7ec8b6-8d74-ec11-8943-0022482f06a6#page=3>)
+
+今回の処置　無修正確定。処置完了。
+
+**35. 台帳260　水添野菜油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+本文・注記は一致。CIR表1、COSMILEのHydrogenated Vegetable Oilと個別エモリエント機能、USP-NF公開定義の脂肪酸トリグリセリドと規格タイプ別の融点域・ヨウ素価等を確認。水添野菜油という表示から単一の植物や水添度を特定していない。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：水添野菜油のエモリエント用途](<https://cosmileeurope.eu/inci/detail/6760/hydrogenated-vegetable-oil/>) ／ [米国薬局方：水添植物油脂の定義と規格タイプ](<https://doi.usp.org/USPNF/USPNF_M88070_06_01.html>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　区間5/5、今回5/25、第1回35/60、累計85/643。判断保留0。次は個別表36件目、調査台帳265「ステアリルアルコール」。
+
+最終確認コミット `246fff1600ef0c7b728e5a7bbd2f52dfba72915e`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
