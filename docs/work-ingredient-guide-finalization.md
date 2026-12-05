@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 25 ／ 判断保留 0 ／ 未処置 25。
+処置完了 30 ／ 判断保留 0 ／ 未処置 20。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -33,11 +33,11 @@
 | 192 | 酸化クロム | 問題なし | 無修正 | COSMILEのCI 77288の名称・色、FDA色素表、21 CFR 73.2327の定義参照先と着色用途が対応。クロム化合物一般に広げていない。 [FDA：化粧品に用いられる着色料（酸化鉄・酸化クロム）](<https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics>) ／ [Cosmetics Europe：酸化クロム（CI 77288）の名称・用途](<https://cosmileeurope.eu/inci/detail/3298/ci-77288/>) ／ [米国連邦規則：化粧品用の緑色の酸化クロムの定義](<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/xhtml/CFR-2024-title21-vol1-sec73-2327.html>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
 | 193 | 酸化スズ | 軽微 | 是正 | 「製品を透けにくくする」に変更。PubChemのブラウザ確認に代え、ナカライテスク詳細情報のSnO₂、固体（粉末）を照合。 [COSMILE Europe：TIN OXIDE](<https://cosmileeurope.eu/inci/detail/16202/tin-oxide/>) ／ [ナカライテスク：酸化すず(IV)の分子式・形態](<https://www.e-nacalai.jp/ec2/EC-srchdetl.cfm?Dum=1&syohin=3401332&syubetsu=3>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
 | 194 | 酸化鉄 | 問題なし | 無修正 | FDA表のIron oxides、米国規則73.2250の水和形を含む定義、JP6815066B2の成分(B)で赤・黄・黒の例を照合。特定酸化数に固定していない。 [FDA：化粧品に用いられる着色料（酸化鉄・酸化クロム）](<https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics>) ／ [日本特許：黄・赤・黒の酸化鉄と化粧品への分散](<https://patents.google.com/patent/JP6815066B2/ja>) ／ [米国連邦規則：化粧品用酸化鉄の組成と着色用途](<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/xhtml/CFR-2024-title21-vol1-sec73-2250.html>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
-| 195 | 酸化マグネシウム | 軽微 | — | — | — | 未処置 | — |
-| 196 | サンシュユ果実エキス | 問題なし | — | — | — | 未処置 | — |
-| 197 | サンショウエキス | 問題なし | — | — | — | 未処置 | — |
-| 198 | ジ(カプリル酸/カプリン酸)プロパンジオール | 軽微 | — | — | — | 未処置 | — |
-| 199 | ジ(カプリル酸/カプリン酸)プロピレングリコール | 問題なし | — | — | — | 未処置 | — |
+| 195 | 酸化マグネシウム | 軽微 | 是正 | COSMILEに沿って製品内の吸収対象とpH調整を明記。薬局方の粉体の記載を維持。 [COSMILE Europe：MAGNESIUM OXIDE](<https://cosmileeurope.eu/inci/detail/8548/magnesium-oxide/>) ／ [日本薬局方：酸化マグネシウムの組成と性状（PDF7ページ）](<https://www.mhlw.go.jp/content/11120000/001372349.pdf#page=7>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
+| 196 | サンシュユ果実エキス | 問題なし | 無修正 | COSMILEのCornus officinalis果実抽出物・整肌、Kewの分類欄のCornaceaeを確認。追加資料は科名に対応する。 [COSMILE Europe：CORNUS OFFICINALIS FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/3848/cornus-officinalis-fruit-extract/>) ／ [Kew：サンシュユ（Cornus officinalis）のミズキ科分類](<https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A271629-1>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
+| 197 | サンショウエキス | 問題なし | 無修正 | COSMILEの果実抽出物と整肌、KewのRutaceae、香料工業会PDF44頁の果実の水蒸気蒸留・サンショウ油を確認。油と抽出物を適切に区別。 [COSMILE Europe：ZANTHOXYLUM PIPERITUM FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/17057/zanthoxylum-piperitum-fruit-extract/>) ／ [Kew：サンショウのミカン科分類](<https://powo.science.kew.org/taxon/775951-1>) ／ [日本香料工業会：区別するサンショウ精油（PDF44ページ）](<https://jffma-jp.org/wp/wp-content/themes/jffma/img/profile/overview/ct_part02_07.pdf#page=44>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
+| 198 | ジ(カプリル酸/カプリン酸)プロパンジオール | 軽微 | 是正 | 日清の製品ページは検索経由で現存。恒久切れとせず、同一原料の公開資料でPR-85のINCI、低粘度とクレンジング性を確認できるようにした。特許と岩瀬の配合例は保持。 [サラコスPR-85：表示名称・低粘度・クレンジング性（日清オイリオ製、岩瀬コスファ掲載）](<https://www.cosfa.co.jp/products/pdf_cite2015/pr-17_pr-85.pdf#page=1>) ／ [公開特許：ジ（カプリル酸／カプリン酸）プロパンジオールの構造と製品例](<https://patents.google.com/patent/JP2020007379A/en>) ／ [岩瀬コスファ：日清オイリオの同一原料のメイクとの相溶・クレンジング例](<https://column.cosfa.co.jp/materials/2358/>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
+| 199 | ジ(カプリル酸/カプリン酸)プロピレングリコール | 問題なし | 無修正 | CIR表1はプロピレングリコールとC8・C10酸のジエステル混合物、機能は閉塞性整肌。CosIng機能表3頁は皮膚表面からの水分蒸発抑制を明示。198の1,3体と取り違えていない。 [CIR：プロピレングリコール脂肪酸エステルの定義と用途（表1）](<https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf>) ／ [欧州委員会CosIng：閉塞性整肌剤は肌表面から水分が蒸発するのを抑える用途（機能一覧PDF3ページ）](<https://api.tech.ec.europa.eu/cosing20/1.0/api/functions/export-pdf#page=3>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
 | 201 | ジイソステアリン酸グリセリル | 軽微 | — | — | — | 未処置 | — |
 | 202 | ジイソステアリン酸ポリエチレングリコール | 問題なし | — | — | — | 未処置 | — |
 | 203 | ジイソステアリン酸ポリグリセリル | 問題なし | — | — | — | 未処置 | — |
