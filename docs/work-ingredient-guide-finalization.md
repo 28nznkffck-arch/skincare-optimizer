@@ -427,3 +427,51 @@
 **チェックポイント**　区間5/5、今回5/25、第1回35/60、累計85/643。判断保留0。次は個別表36件目、調査台帳265「ステアリルアルコール」。
 
 最終確認コミット `246fff1600ef0c7b728e5a7bbd2f52dfba72915e`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
+
+### 個別表36～40件目
+
+**36. 台帳265　ステアリルアルコール**　初回「問題なし」。差分：注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+花王の旧・現行資料の油性剤・クリーム基剤、乳化安定補助と稠度付与に加え、COSMILEの1-OctadecanolとEMULSION STABILISINGを確認。新注記の基剤用途は原料例が裏付ける。
+
+[乳液・クリームの乳化安定と質感の調整（花王ケミカル）](<https://chemical.kao.com/ja/products/B0002310_ja/>) ／ [COSMILE Europe：ステアリルアルコールの同定と乳化安定の用途](<https://cosmileeurope.eu/inci/detail/15539/stearyl-alcohol/>)
+
+今回の処置　無修正確定。処置完了。
+
+**37. 台帳291　セテアリルアルコール**　初回「問題なし」。差分：本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEはセタノールとステアリルアルコールの混合物と説明するが、初回にも載った花王の原料はC16が60～80％、C18が16～26％のほか、C12・C14も規格内に含む。変更後の「二つを混ぜた」は製造方法を限定し、他の鎖長を含み得ることを読み取りにくい。
+
+[原料の組成とクリーム基剤としての用途（花王ケミカル）](<https://chemical.kao.com/ja/products/B0002289_ja/>) ／ [COSMILE Europe：セテアリルアルコールの組成と用途](<https://cosmileeurope.eu/inci/detail/2895/cetearyl-alcohol/>)
+
+今回の処置　二次不具合1件を是正。二つが主成分の混合物と明記し、クリーム基剤・質感の用途とエタノールとの区別を維持。処置完了。
+
+**38. 台帳319　チャ種子油**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+CIR旧論文と同一DOIの表1はCamellia sinensis seed oilを収載。COSMILEは種子油の整肌、比較資料は葉の抽出物を明記。前回の限定で失われたエモリエント用途は、化粧品原料供給元NaturalinkのTea seed oilで同一INCIと用途を直接確認できる。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：チャ種子油の部位と整肌用途](<https://cosmileeurope.eu/inci/detail/2504/camellia-sinensis-seed-oil/>) ／ [COSMILE Europe：別原料のチャ葉エキス](<https://cosmileeurope.eu/inci/detail/2499/camellia-sinensis-leaf-extract/>) ／ [Naturalink：チャ種子油のINCI名とエモリエント用途](<https://en.naturalink.co.jp/cosmetic/tea-seed-oil/>)
+
+今回の処置　二次不具合1件を是正。整肌と茶葉エキスとの区別を保ち、油分で肌をやわらかくなめらかに保つ用途を復元。処置完了。
+
+**39. 台帳322　ツバキ種子油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧CIR論文と現行本文PDFは同一DOI。表1のCamellia japonica seed oilと個別COSMILEのSeeds・SKIN CONDITIONING - EMOLLIENTが一致。ツバキ種子油をチャ種子油やツバキ属の総称に広げていない。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：ツバキ種子油の部位とエモリエント用途](<https://cosmileeurope.eu/inci/detail/2482/camellia-japonica-seed-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**40. 台帳361　トレオニン**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+CIR表2・PDF12頁のThreonineに水酸基のある側鎖。COSMILEはHAIR CONDITIONINGを支持するが、現行は毛髪用途だけになっていた。第一三共ヘルスケアの乾燥ケアラインの注1は、トレオニンを名指しした9種のアミノ酸とグリセリンを保湿用途と明示。単なる全成分欄からの推測ではない。
+
+[CIR：アミノ酸の定義（表2・PDF 12ページ：Threonine）と用途（Use）](<https://cir-safety.org/sites/default/files/amacid092012rep.pdf>) ／ [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/16137/threonine/>) ／ [第一三共ヘルスケア：敏感肌・乾燥ケアラインの保湿成分（9種のアミノ酸とグリセリン、注1）](<https://www.daiichisankyo-hc.co.jp/site_minon-aminomoist/line/dry-skin-care/>)
+
+今回の処置　二次不具合1件を是正。確認できたスキンケア処方を具体例として復元し、毛髪用途も維持。処置完了。
+
+**チェックポイント**　区間5/5、今回10/25、第1回40/60、累計90/643。判断保留0。次は個別表41件目、調査台帳369「パーム核油」。
+
+最終確認コミット `fe65c338ff85349ff9097149f23eeedfd303fb2a`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
+
+再確認候補：初回は保湿を説明し、個別の機能データベースだけを理由に当該用途を外したアミノ酸カード。製品側で各成分の配合目的を明記しているか、各カードの処置時に照合する。対象外への変更は行っていない。
