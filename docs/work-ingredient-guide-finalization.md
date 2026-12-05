@@ -221,3 +221,51 @@
 最終確認コミット `0b1f9ca6dd6826aa481e94c0e0c7c96d03c96845`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
 
 **11～15件目の補記（表12・台帳32）**　同じCIR最終報告の表題と個別行を照合すると、アルギン酸ナトリウムの定義は表1（PDF 24頁）、結着・水系増粘は表2（PDF 40頁）。旧・現行ともラベルが資料全体を「表2」と案内していた。表12の「無修正確定」を訂正し、今回発見した既存の出典位置の不備1件として、両方の表と頁をカードに明記。本文・出典URLは維持。最終確認コミット `7eee9072584079af86563fed63f5f7cda858c9cf`。再生成・生成物一致、展開辞書とカードのラベル、全959件の差分（ここまでの是正3成分のみ）を再確認。この区間5/5、今回10/25、判断保留0、累計65/643。次は表16、台帳56「イソペンタン」。
+
+### 個別表16～20件目
+
+**16. 台帳56　イソペンタン**　初回「問題なし」。差分：注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。CIRの噴射剤の説明と、COSMILEのISOPENTANE（2-Methylbutane）・PROPELLANTが一致。NISTのC5H12の標準沸点は約301 K、比較先のNIOSHのイソブタンは11 °F（約−12 °C）。新しい注記の「沸点も異なる」に数値の裏付けがある。
+
+[化粧品の噴射剤としての用途（CIR再評価資料）](<https://www.cir-safety.org/sites/default/files/RRSum_Isobutane_122023.pdf>) ／ [米国標準技術研究所：イソペンタンの組成・沸点](<https://webbook.nist.gov/cgi/cbook.cgi?ID=C78784&Type=TBOIL>) ／ [米国NIOSH：比較対象のイソブタンの組成・沸点](<https://www.cdc.gov/niosh/npg/npgd0350.html>) ／ [COSMILE Europe：同一INCIの噴射用途](<https://cosmileeurope.eu/inci/detail/7471/isopentane/>)
+
+今回の処置　無修正確定。処置完了。
+
+**17. 台帳58　イソロイシン**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。旧CIR論文と掲載PDFを照合。表2・PDF11頁のIsoleucineとLeucineは、それぞれsec-butylとisobutyl側鎖で別物。COSMILEの個別機能はSKIN CONDITIONING。アミノ酸群の保湿用途を個別成分に一律適用せず、枝分かれの説明を維持している。
+
+[CIR：アミノ酸の定義（表2・PDF 11ページ：Isoleucine）と用途（Use）](<https://cir-safety.org/sites/default/files/amacid092012rep.pdf>) ／ [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/7448/isoleucine/>)
+
+今回の処置　無修正確定。処置完了。
+
+**18. 台帳65　エゴマ油**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。旧CIR論文と同じDOIのPDF表1にPerilla ocymoides seed oilを確認。個別資料は種子油のSKIN CONDITIONING、別資料は葉の抽出物。油の部位、油分を補う説明を残し、エモリエントより広い個別の機能に合わせた現行記述と整合。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：エゴマ油の採取部位と整肌用途](<https://cosmileeurope.eu/inci/detail/11461/perilla-ocymoides-seed-oil/>) ／ [COSMILE Europe：区別するエゴマ葉エキス](<https://cosmileeurope.eu/inci/detail/11458/perilla-ocymoides-leaf-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**19. 台帳67　エチルパラベン**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。本文・注記は一致。COSMILEのEthyl 4-HydroxybenzoateとPRESERVATIVEは化学名と製品防腐を支持。一方、旧版にもあるEU資料のラベルは第12項と12aを併記する。2016年5月統合版の附属書Vではethylparaben（CAS 120-47-8）は第12項にあり、12aの対象はブチル体・プロピル体とその塩。
+
+[EU化粧品規則（2016年5月統合版）：附属書V・第12項のエチルパラベン](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512>) ／ [COSMILE Europe：同一INCIの化学名と製品防腐の用途](<https://cosmileeurope.eu/inci/detail/5504/ethylparaben/>)
+
+今回の処置　その他の新規指摘1件（既存の出典位置）を是正。統合版の日付と第12項を明記。現行法の限度値の説明は加えていない。処置完了。
+
+**20. 台帳82　オオアザミ種子油**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。旧CIR植物油報告と現行PDFは同一DOIで表1にSilybum marianum seed oilを掲載。COSMILEのMilk Thistle、採取部位Seeds、個別用途SKIN CONDITIONINGを確認。別の果実エキスの項目が果実と抽出物の区別を支持する。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：オオアザミ種子油の採取部位と整肌用途](<https://cosmileeurope.eu/inci/detail/14483/silybum-marianum-seed-oil/>) ／ [COSMILE Europe：区別するオオアザミ果実エキス](<https://cosmileeurope.eu/inci/detail/14481/silybum-marianum-fruit-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　この区間5/5件、今回15/25件、第1回20/60件、累計70/643件。判断保留0件。次は第1回個別表21件目、台帳85「オクチルドデカノール」。
+
+最終確認コミット `65a62e9a07ecd7e251de1b2006fb86ccacdd26b8`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
+
+再確認候補：単一のパラベンを扱う他のカードで、第12項と12aを一括案内しているもの。対象外は今回変更せず、その成分の処置時に該当項を照合する。
