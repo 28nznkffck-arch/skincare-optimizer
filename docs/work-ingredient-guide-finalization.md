@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 30 ／ 判断保留 0 ／ 未処置 20。
+処置完了 35 ／ 判断保留 0 ／ 未処置 15。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -38,11 +38,11 @@
 | 197 | サンショウエキス | 問題なし | 無修正 | COSMILEの果実抽出物と整肌、KewのRutaceae、香料工業会PDF44頁の果実の水蒸気蒸留・サンショウ油を確認。油と抽出物を適切に区別。 [COSMILE Europe：ZANTHOXYLUM PIPERITUM FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/17057/zanthoxylum-piperitum-fruit-extract/>) ／ [Kew：サンショウのミカン科分類](<https://powo.science.kew.org/taxon/775951-1>) ／ [日本香料工業会：区別するサンショウ精油（PDF44ページ）](<https://jffma-jp.org/wp/wp-content/themes/jffma/img/profile/overview/ct_part02_07.pdf#page=44>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
 | 198 | ジ(カプリル酸/カプリン酸)プロパンジオール | 軽微 | 是正 | 日清の製品ページは検索経由で現存。恒久切れとせず、同一原料の公開資料でPR-85のINCI、低粘度とクレンジング性を確認できるようにした。特許と岩瀬の配合例は保持。 [サラコスPR-85：表示名称・低粘度・クレンジング性（日清オイリオ製、岩瀬コスファ掲載）](<https://www.cosfa.co.jp/products/pdf_cite2015/pr-17_pr-85.pdf#page=1>) ／ [公開特許：ジ（カプリル酸／カプリン酸）プロパンジオールの構造と製品例](<https://patents.google.com/patent/JP2020007379A/en>) ／ [岩瀬コスファ：日清オイリオの同一原料のメイクとの相溶・クレンジング例](<https://column.cosfa.co.jp/materials/2358/>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
 | 199 | ジ(カプリル酸/カプリン酸)プロピレングリコール | 問題なし | 無修正 | CIR表1はプロピレングリコールとC8・C10酸のジエステル混合物、機能は閉塞性整肌。CosIng機能表3頁は皮膚表面からの水分蒸発抑制を明示。198の1,3体と取り違えていない。 [CIR：プロピレングリコール脂肪酸エステルの定義と用途（表1）](<https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf>) ／ [欧州委員会CosIng：閉塞性整肌剤は肌表面から水分が蒸発するのを抑える用途（機能一覧PDF3ページ）](<https://api.tech.ec.europa.eu/cosing20/1.0/api/functions/export-pdf#page=3>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `6d565ae485c5af0b86b5c0eeb76d499cd8417745` |
-| 201 | ジイソステアリン酸グリセリル | 軽微 | — | — | — | 未処置 | — |
-| 202 | ジイソステアリン酸ポリエチレングリコール | 問題なし | — | — | — | 未処置 | — |
-| 203 | ジイソステアリン酸ポリグリセリル | 問題なし | — | — | — | 未処置 | — |
-| 204 | ジエチルアミノヒドロキシベンゾイル安息香酸ヘキシル | 問題なし | — | — | — | 未処置 | — |
-| 205 | ジェランガム | 問題なし | — | — | — | 未処置 | — |
+| 201 | ジイソステアリン酸グリセリル | 軽微 | 是正 | PubMedのブラウザ確認を受け、同じCIR論文の出版社版に変更。化学定義と個別の油相用途の出典も保持。 [CIR最終論文：ジイソステアリン酸グリセリルを含むグリセリン脂肪酸ジエステル](<https://journals.sagepub.com/doi/10.1080/10915810701663143>) ／ [日本エマルジョン：同一INCIの油相原料用途](<https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20GWIS-200EX>) ／ [日本化粧品工業会：ジイソステアリン酸グリセリルの原料定義（PDF40ページ、504151）](<https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=40>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e2fd59aa3dde091d7f1159714bb9e477d053c2a2` |
+| 202 | ジイソステアリン酸ポリエチレングリコール | 問題なし | 無修正 | メーカーの400di-IS用途欄にPEG-8の分散・可溶化、COSMILEの機能欄に乳化。メーカーのPEG-di-IS比較表ではPEG-8とPEG-12のHLBがそれぞれ6と8。見出しで規格を限定している。 [日本エマルジョン：EMALEX PEG-di-IS系](<https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf>) ／ [日本エマルジョン：ジイソステアリン酸PEG-8のクレンジング原料用途](<https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20400di-IS>) ／ [COSMILE Europe：ジイソステアリン酸PEG-8の乳化用途](<https://cosmileeurope.eu/inci/detail/11075/peg-8-diisostearate/>) ／ [日本エマルジョン：同系原料PEG-8・PEG-12の違いを示す製品比較表](<https://www.nihon-emulsion.co.jp/products/emalex/emalex_pegdi-is?lang=en>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e2fd59aa3dde091d7f1159714bb9e477d053c2a2` |
+| 203 | ジイソステアリン酸ポリグリセリル | 問題なし | 無修正 | CIR表3のPolyglyceryl-2／-10 Diisostearate各行と製法節でジエステル・鎖長・機能を照合。美松は「ジイソステアリン酸ポリグリセリル」と個別規格の名称対応の資料で、用途の根拠はCIR。 [CIR：ポリグリセリン脂肪酸エステルの定義・用途（表3）](<https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf>) ／ [ナショナル美松 原料名称対応](<https://nationalmimatsu.co.jp/product-details-ester3.html>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e2fd59aa3dde091d7f1159714bb9e477d053c2a2` |
+| 204 | ジエチルアミノヒドロキシベンゾイル安息香酸ヘキシル | 問題なし | 無修正 | COSMILEの背景説明にUVA吸収、機能欄にUV FILTERとLIGHT STABILIZER。本文は紫外線防御と製品自体の光による変化の防止を区別している。 [COSMILE Europe：DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE](<https://cosmileeurope.eu/inci/detail/4397/diethylamino-hydroxybenzoyl-hexyl-benzoate/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e2fd59aa3dde091d7f1159714bb9e477d053c2a2` |
+| 205 | ジェランガム | 問題なし | 無修正 | CIR表1 Gellan Gum行の発酵由来多糖、乳化安定・水系粘度増加の各記載と整合。乳化済みの製品を安定させる説明も適切。 [CIR：微生物由来の多糖の構造と化粧品用途（表1）](<https://cir-safety.org/sites/default/files/microb092012rep.pdf>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e2fd59aa3dde091d7f1159714bb9e477d053c2a2` |
 | 206 | ジオレイン酸ポリグリセリル-10 | 問題なし | — | — | — | 未処置 | — |
 | 207 | ジオレス-8リン酸ナトリウム | 問題なし | — | — | — | 未処置 | — |
 | 208 | ジカプリリルエーテル | 軽微 | — | — | — | 未処置 | — |
