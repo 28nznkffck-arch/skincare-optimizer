@@ -475,3 +475,49 @@ CIR表2・PDF12頁のThreonineに水酸基のある側鎖。COSMILEはHAIR CONDI
 最終確認コミット `fe65c338ff85349ff9097149f23eeedfd303fb2a`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
 
 再確認候補：初回は保湿を説明し、個別の機能データベースだけを理由に当該用途を外したアミノ酸カード。製品側で各成分の配合目的を明記しているか、各カードの処置時に照合する。対象外への変更は行っていない。
+
+### 個別表41～45件目
+
+**41. 台帳369　パーム核油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+成分の記述は初回版と一致。旧CIRと同一DOIの表1に核油が載る。追加したCodex 2.1.8と2.1.9は核と果肉を区別し、COSMILEは核油のエモリエント用途を明記。Sodium Palm Kernelateの解説は核油由来の脂肪酸塩と洗浄用途を示し、油そのものとの区別を支持する。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：パーム核油の部位・エモリエント用途](<https://cosmileeurope.eu/inci/detail/5206/elaeis-guineensis-kernel-oil/>) ／ [FAO/WHO Codex：パーム油との部位の違い（2.1.8–2.1.9）](<https://www.fao.org/4/y2774e/y2774e04.htm>) ／ [COSMILE Europe：別原料のパーム核油の脂肪酸塩](<https://cosmileeurope.eu/inci/detail/14993/sodium-palm-kernelate/>)
+
+今回の処置　無修正確定。処置完了。
+
+**42. 台帳370　パーム油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+本文・注記は初回版と一致。CIRの油類の用途、同一INCIのCOSMILEのエモリエント機能、Codex 2.1.9の油の由来（果肉）と2.1.8の対照（核）を確認。二つの原料を同じ油としていない。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：パーム油のエモリエント用途](<https://cosmileeurope.eu/inci/detail/5207/elaeis-guineensis-oil/>) ／ [FAO/WHO Codex：パーム核油との部位の違い（2.1.8–2.1.9）](<https://www.fao.org/4/y2774e/y2774e04.htm>)
+
+今回の処置　無修正確定。処置完了。
+
+**43. 台帳382　パラベン**　初回「軽微」。差分：注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘の上書きは開始時に解消済み。展開辞書とHTMLの注記にメチル体・エチル体および総称では種類が分からないことが残る。COSMILEはエチル体の個別ページだが、ラベルが指定する背景説明はパラベン類の化学・保存用途を扱う。EU資料の第12項と12aは総称の複数の例に対応。
+
+[化粧品用の保存料に関するEU資料（附属書V、12・12a）](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512>) ／ [COSMILE Europe：パラベン類の定義と製品の防腐（背景情報）](<https://cosmileeurope.eu/inci/detail/5504/ethylparaben/>)
+
+今回の処置　無修正確定。処置完了。
+
+**44. 台帳429　フェニルアラニン**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+CIR表2・PDF12頁のベンジル側鎖、COSMILEの整肌機能と一致。一方で初回にあった保湿処方の説明が削除されていた。ニッセンの薬用プレミアムエッセンスの資料は、L-フェニルアラニンを含む11種を全て保湿成分と明記する。登録ミノン製品の全成分表示を個別用途の根拠に流用していない。
+
+[CIR：アミノ酸の定義（表2・PDF 12ページ：Phenylalanine）と用途（Use）](<https://cir-safety.org/sites/default/files/amacid092012rep.pdf>) ／ [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/11575/phenylalanine/>) ／ [ニッセン：薬用プレミアムエッセンスの保湿成分「11種類のアミノ酸」（PDF 2ページ）](<https://www.nissen-hd.co.jp/ir/pdf/2022_10_24_PR_1.pdf#page=2>)
+
+今回の処置　二次不具合1件を是正。構造と整肌用途を残し、保湿は当該美容液での配合例として復元。処置完了。
+
+**45. 台帳433　ブチルパラベン**　初回「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回指摘（ブチル基の結合とエステルの区別）は開始時に解消済み。COSMILEのButyl 4-Hydroxybenzoate・PRESERVATIVE、比較先のメチル体を照合。EU規則2016年5月統合版ではブチル体は附属書Vの12a、12はメチル体・エチル体等。個別カードの旧・現行ラベルは両項を案内していた。
+
+[EU化粧品規則（2016年5月統合版）：附属書V・第12a項のブチルパラベン](<https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02009R1223-20160512>) ／ [COSMILE Europe：ブチルパラベンの構造と防腐用途](<https://cosmileeurope.eu/inci/detail/2044/butylparaben/>) ／ [COSMILE Europe：区別するメチルパラベンの構造](<https://cosmileeurope.eu/inci/detail/9041/methylparaben/>)
+
+今回の処置　その他の新規指摘1件（既存の出典位置）を是正。本文・注記を保ち、ラベルに統合版と第12a項を明記。処置完了。
+
+**チェックポイント**　区間5/5、今回15/25、第1回45/60、累計95/643。判断保留0。次は個別表46件目、調査台帳435「ブドウ種子油」。
+
+最終確認コミット `66bb8a0be8b08a46eba93ae5c82e6a90240711d7`（辞書・生成HTMLの検証版）。`guide:build`、`guide:check`、空白検査が合格。全959件を開始基点と比較し、是正成分だけが変更。対象の辞書とHTMLの見出し・本文・注記・出典、配合例の維持、カード内URLの一意性を確認。
