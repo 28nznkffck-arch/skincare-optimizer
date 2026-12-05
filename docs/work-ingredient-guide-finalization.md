@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 20 ／ 判断保留 0 ／ 未処置 30。
+処置完了 25 ／ 判断保留 0 ／ 未処置 25。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -28,11 +28,11 @@
 | 187 | サッカロミセス培養溶解質液 | 問題なし | 無修正 | COSMILEのLysate Filtrateの整肌と、KCIA 5006・5004の英名及び定義を比較。培養物を溶解してろ過する成分と発酵ろ液を区別し、菌体のみという旧説明を広げた。 [COSMILE Europe：SACCHAROMYCES FERMENT LYSATE FILTRATE](<https://cosmileeurope.eu/inci/detail/13946/saccharomyces-ferment-lysate-filtrate/>) ／ [大韓化粧品協会：酵母の発酵溶解ろ過液の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=5006>) ／ [大韓化粧品協会：別の酵母発酵ろ過液の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=5004>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
 | 188 | サトウカエデエキス | 問題なし | 無修正 | COSMILEのAcer saccharumの整肌とUSDA Sugar Mapleの樹液・シロップ利用の箇所を照合。食用の樹液加工品を化粧品原料と同一視していない。 [COSMILE Europe：ACER SACCHARUM EXTRACT](<https://cosmileeurope.eu/inci/detail/194/acer-saccharum-extract/>) ／ [米国農務省：サトウカエデの樹液とメープルシロップ](<https://research.fs.usda.gov/silvics/sugar-maple>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
 | 189 | サトウキビエキス | 問題なし | 無修正 | COSMILEは当該抽出物にMoisturisingとSkin Conditioningを記載。USDAの糖の用語解説でサトウキビ由来の精製糖と区別できる。肌側の保湿との説明は妥当。 [COSMILE Europe：SACCHARUM OFFICINARUM EXTRACT](<https://cosmileeurope.eu/inci/detail/14058/saccharum-officinarum-extract/>) ／ [米国農務省：サトウキビ等を原料にした砂糖と精製糖の定義](<https://dts.fsa.usda.gov/programs-and-services/economic-and-policy-analysis/dairy-and-sweeteners-analysis/sugar-glossary/index>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `e5cf18886f85516779dd87af48025998344ba96e` |
-| 190 | サボンソウエキス | 軽微 | — | — | — | 未処置 | — |
-| 191 | サリチル酸亜鉛 | 軽微 | — | — | — | 未処置 | — |
-| 192 | 酸化クロム | 問題なし | — | — | — | 未処置 | — |
-| 193 | 酸化スズ | 軽微 | — | — | — | 未処置 | — |
-| 194 | 酸化鉄 | 問題なし | — | — | — | 未処置 | — |
+| 190 | サボンソウエキス | 軽微 | 是正 | 前回ページ不在だった経産省の引用を、日本石鹸洗剤工業会「石けんの製造法は」の中和法に変更。葉エキスの用途はCOSMILE。 [COSMILE Europe：SAPONARIA OFFICINALIS LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/14158/saponaria-officinalis-leaf-extract/>) ／ [日本石鹸洗剤工業会：石けんの製造法（脂肪酸の中和）](<https://jsda.org/w/06_clage/4clean_198-4.html>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
+| 191 | サリチル酸亜鉛 | 軽微 | 是正 | PubChemのブラウザ確認を回避できるFDA UNIIの同義名欄で塩を確認。用途はCOSMILE。 [COSMILE Europe：ZINC SALICYLATE](<https://cosmileeurope.eu/inci/detail/17143/zinc-salicylate/>) ／ [米国FDA：サリチル酸亜鉛の塩の名称（UNII 96OQ2F972S）](<https://precision.fda.gov/uniisearch/srs/unii/96OQ2F972S>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
+| 192 | 酸化クロム | 問題なし | 無修正 | COSMILEのCI 77288の名称・色、FDA色素表、21 CFR 73.2327の定義参照先と着色用途が対応。クロム化合物一般に広げていない。 [FDA：化粧品に用いられる着色料（酸化鉄・酸化クロム）](<https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics>) ／ [Cosmetics Europe：酸化クロム（CI 77288）の名称・用途](<https://cosmileeurope.eu/inci/detail/3298/ci-77288/>) ／ [米国連邦規則：化粧品用の緑色の酸化クロムの定義](<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/xhtml/CFR-2024-title21-vol1-sec73-2327.html>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
+| 193 | 酸化スズ | 軽微 | 是正 | 「製品を透けにくくする」に変更。PubChemのブラウザ確認に代え、ナカライテスク詳細情報のSnO₂、固体（粉末）を照合。 [COSMILE Europe：TIN OXIDE](<https://cosmileeurope.eu/inci/detail/16202/tin-oxide/>) ／ [ナカライテスク：酸化すず(IV)の分子式・形態](<https://www.e-nacalai.jp/ec2/EC-srchdetl.cfm?Dum=1&syohin=3401332&syubetsu=3>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
+| 194 | 酸化鉄 | 問題なし | 無修正 | FDA表のIron oxides、米国規則73.2250の水和形を含む定義、JP6815066B2の成分(B)で赤・黄・黒の例を照合。特定酸化数に固定していない。 [FDA：化粧品に用いられる着色料（酸化鉄・酸化クロム）](<https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics>) ／ [日本特許：黄・赤・黒の酸化鉄と化粧品への分散](<https://patents.google.com/patent/JP6815066B2/ja>) ／ [米国連邦規則：化粧品用酸化鉄の組成と着色用途](<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/xhtml/CFR-2024-title21-vol1-sec73-2250.html>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `5213a8d82bc2cc821781fab644cfccbecc4466e6` |
 | 195 | 酸化マグネシウム | 軽微 | — | — | — | 未処置 | — |
 | 196 | サンシュユ果実エキス | 問題なし | — | — | — | 未処置 | — |
 | 197 | サンショウエキス | 問題なし | — | — | — | 未処置 | — |
