@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 10 ／ 判断保留 0 ／ 未処置 40。
+処置完了 15 ／ 判断保留 0 ／ 未処置 35。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -18,11 +18,11 @@
 | 174 | ココイルイセチオン酸ナトリウム | 問題なし | 無修正 | CIR表2・PDF10頁のSodium Cocoyl Isethionate行はイセチオン酸とヤシ油脂肪酸のエステルのNa塩で洗浄用途。COSMILEにも洗浄と記載。 [COSMILE Europe：SODIUM COCOYL ISETHIONATE](<https://cosmileeurope.eu/inci/detail/14723/sodium-cocoyl-isethionate/>) ／ [CIR：同一のココイルイセチオン酸ナトリウムの構造・洗浄用途（表2、PDF10ページ）](<https://www.cir-safety.org/sites/default/files/iseth092013final.pdf#page=10>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
 | 175 | コハク酸ジエチルヘキシル | 問題なし | 無修正 | CIRのジカルボン酸エステルの定義、Crodamol OSUのINCI、COSMILEの同一エステルのEmollientとSolventが対応。酸とアルコールを逆にしていない。 [CIR：ジカルボン酸とそのエステルの定義・配合目的](<https://journals.sagepub.com/doi/full/10.1177/1091581812447203>) ／ [Croda：コハク酸ジエチルヘキシルの用途](<https://www.crodabeauty.com/en-gb/products/product/2505-crodamol_1_osu>) ／ [COSMILE Europe：コハク酸ジエチルヘキシルの溶剤用途](<https://cosmileeurope.eu/inci/detail/4425/diethylhexyl-succinate/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
 | 176 | コハク酸ジエトキシエチル | 問題なし | 無修正 | PMDAの同名規格、青木油脂PDF9頁（冊子13–14頁）中央のKDEE行を画像で確認。構造式と液体表示が一致し、COSMILEで溶剤用途を確認。 [PMDA：コハク酸ジエトキシエチルの構造](<https://www.pmda.go.jp/files/000240227.pdf#page=1199>) ／ [青木油脂工業：エステル油剤一覧](<https://blaunon.co.jp/wp/wp-content/uploads/2024/12/a5138ea1f63ad3c6861e7718bfa106b2.pdf#page=9>) ／ [COSMILE Europe：同一成分の溶剤用途](<https://cosmileeurope.eu/inci/detail/4382/diethoxyethyl-succinate/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `d2a14d2e36e369df3bd08dd92725bccb4a5f1eac` |
-| 178 | コメデンプン | 軽微 | — | — | — | 未処置 | — |
-| 179 | コメヌカエキス | 問題なし | — | — | — | 未処置 | — |
-| 180 | コメヌカロウ | 問題なし | — | — | — | 未処置 | — |
-| 181 | コンフリーカルス培養エキス | 軽微 | — | — | — | 未処置 | — |
-| 182 | サイコエキスBS | 軽微 | — | — | — | 未処置 | — |
+| 178 | コメデンプン | 軽微 | 是正 | 吸収対象を製品中に細かく分散した物質と明記。粉体の結合、かさ、粘度の4用途を維持した。 [COSMILE Europe：ORYZA SATIVA STARCH](<https://cosmileeurope.eu/inci/detail/9979/oryza-sativa-starch/>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
+| 179 | コメヌカエキス | 問題なし | 無修正 | COSMILE Bran Extractの整肌、農水省の精米・米ぬか利用の説明、ボーソーのロウ製品欄に対応。「搾った」と製法を限定せず、油・ロウとの区別は保持。 [COSMILE Europe：ORYZA SATIVA BRAN EXTRACT](<https://cosmileeurope.eu/inci/detail/9955/oryza-sativa-bran-extract/>) ／ [農林水産省：米ぬかが出る工程とこめ油の原料](<https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/04/functio_nality_07.html>) ／ [ボーソー油脂：別原料のコメヌカロウ](<https://www.boso.co.jp/products/list/items.html?pdid1=59>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
+| 180 | コメヌカロウ | 問題なし | 無修正 | FCCの公開Description冒頭で硬くわずかに結晶性の物質と確認。COSMILEのワックスとエキスの別項、ボーソーのロウと築野の油の各原料説明は区別を支持。 [COSMILE Europe：ORYZA SATIVA BRAN WAX](<https://cosmileeurope.eu/inci/detail/22413/oryza-sativa-bran-wax/>) ／ [ボーソー油脂：コメヌカロウの由来と製法の例](<https://www.boso.co.jp/products/list/items.html?pdid1=59>) ／ [米国薬局方（FCC）：コメヌカロウの固形の性状](<https://doi.usp.org/USPFCC/FCC_F101073_03_01.html>) ／ [COSMILE Europe：別原料のコメヌカエキス](<https://cosmileeurope.eu/inci/detail/9955/oryza-sativa-bran-extract/>) ／ [築野食品工業：別原料のコメヌカ油の定義](<https://www.tsuno.co.jp/products/fine-chemical/fine-chemicals/rice-bran-oil-biz/>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
+| 181 | コンフリーカルス培養エキス | 軽微 | 是正 | 培養した細胞と葉・根の直接抽出の違いを復元。肌の感触は混合原料の例という限定を保持した。 [エイチ・ホルスタイン：フィトセルテック シンフィツム](<https://www.holstein.co.jp/products/cosmetics/phytocelltec-symphytum/>) ／ [Mibelle Biochemistry：コンフリーカルスの培養と、エキスを含む原料の全組成](<https://mibellebiochemistry.com/phytocelltectm-symphytum>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
+| 182 | サイコエキスBS | 軽微 | 是正 | 見出しで保湿を成分の組み合わせに限定。資生堂の注1、BSの成分表示と再照合した。 [資生堂：サイコエキスとグリセリンの保湿配合例（注1）・成分欄のBS表示](<https://www.shiseido.co.jp/dprogram/product/lotion_emulsion/vitalizing_clear_lotion/>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `249e9da86178d36e5a1205ed86db343047d7d9e3` |
 | 183 | 酢酸ビニル・ビニルピロリドン共重合体 | 問題なし | — | — | — | 未処置 | — |
 | 184 | サクラ葉エキス | 軽微 | — | — | — | 未処置 | — |
 | 187 | サッカロミセス培養溶解質液 | 問題なし | — | — | — | 未処置 | — |
