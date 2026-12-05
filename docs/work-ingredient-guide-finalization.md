@@ -269,3 +269,49 @@
 最終確認コミット `65a62e9a07ecd7e251de1b2006fb86ccacdd26b8`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
 
 再確認候補：単一のパラベンを扱う他のカードで、第12項と12aを一括案内しているもの。対象外は今回変更せず、その成分の処置時に該当項を照合する。
+
+### 個別表21～25件目
+
+**21. 台帳85　オクチルドデカノール**　初回「問題なし」。差分：注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。花王カルコール200GDは2-オクチルドデカノール、油性剤・クリーム基剤・感触と乳化安定補助を説明。追加資料のSCCNFP PDF7頁第15項はGuerbetアルコールの命名則を示すが、例の綴りはOctydodecanol。第17項が正しくOctyldodecanolを挙げる。
+
+[原料の組成と油性剤・乳化安定補助としての用途（花王ケミカル）](<https://chemical.kao.com/ja/products/B0002243_ja/>) ／ [欧州委員会SCCNFP：分岐アルコールの命名とOctyldodecanolの例（PDF 7ページ、第15・17項）](<https://ec.europa.eu/health/ph_risk/committees/sccp/documents/out123_en.pdf#page=7>)
+
+今回の処置　二次不具合1件（追加出典の案内不足）を是正。一般則の第15項を残し、正しい綴りで照合できる第17項を追記。処置完了。
+
+**22. 台帳117　カニナバラ果実油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。本文・注記は同じ。旧リンクと同じ著者・DOIのPDF表1にRosa canina fruit oilが載り、COSMILEの使用部位とSKIN CONDITIONING - EMOLLIENTが果実由来と肌をなめらかにする用途を支持。個々の商品の採油部位を細分しない表現を維持。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：カニナバラ果実油の部位・エモリエント用途](<https://cosmileeurope.eu/inci/detail/13789/rosa-canina-fruit-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**23. 台帳118　カノラ油**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。用途・本文・注記は一致。CIR表1にはCanola oilとHydrogenated canola oilが別名で記載される。COSMILEはナタネ油由来とエモリエント機能、水添体の項目は水素による処理を明記。出典の変更は現行注記を支持する。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：カノラ油の由来・エモリエント用途](<https://cosmileeurope.eu/inci/detail/2549/canola-oil/>) ／ [COSMILE Europe：水添カノラ油の処理](<https://cosmileeurope.eu/inci/detail/6588/hydrogenated-canola-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**24. 台帳125　カラギーナン**　初回「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。旧・現行ともラベルは定義と用途を表2に案内していた。CIR本文では紅藻由来の定義が表1・PDF25頁、水系の増粘が表2・PDF40頁。加水分解物にも別の定義がある。新たなJECFA資料はPDF2頁の試験でκ型・ι型・λ型のゲル形成の違いを示す。
+
+[CIR：カラギーナンの定義（表1・PDF 25ページ）と水系の増粘用途（表2・PDF 40ページ）](<https://cir-safety.org/sites/default/files/plpogu092015final.pdf>) ／ [FAO/WHO JECFA：カラギーナンの種類による固まり方の違い（PDF2ページ）](<https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/monograph16/additive-117-m16.pdf#page=2>)
+
+今回の処置　その他の新規指摘1件（既存の出典位置）を是正。両方の表とPDF頁をラベルに明記し、用途・本文・注記を維持。処置完了。
+
+**25. 台帳148　グリシン**　初回「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+初回は問題なし。CIRの表2・PDF10頁に側鎖が置換されていないタンパク質構成アミノ酸、Use節にグリシンの緩衝・pH調整。COSMILEは整肌・緩衝を個別記載。ZFIN掲載のChEBI定義は最も単純な構造、NISTのGlycine dipeptideは二分子が結合した比較対象に対応。保湿を一律に扱わない変更と整合。
+
+[CIR：アミノ酸の定義（表2・PDF 10ページ：Glycine）と用途（Use）](<https://cir-safety.org/sites/default/files/amacid092012rep.pdf>) ／ [COSMILE Europe：同一INCIの個別の化粧品用途](<https://cosmileeurope.eu/inci/detail/6084/glycine/>) ／ [ZFIN／ChEBI：グリシンの定義](<https://www.zfin.org/action/ontology/term/CHEBI:15428>) ／ [米国NIST：比較するジペプチドのグリシルグリシン](<https://webbook.nist.gov/cgi/cbook.cgi?ID=C556503&Mask=D>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　この区間5/5件、今回20/25件、第1回25/60件、累計75/643件。判断保留0件。次は第1回個別表26件目、台帳170「コーン油」。
+
+最終確認コミット `b03fed7cefb1d746717a6a656620be8875976837`（この区間の辞書・表示内容）。`guide:check` 合格。全959件の展開辞書と生成HTMLを開始基点と比較し、当区間までの是正成分以外は一致。対象カードの用途・本文・注記・出典ラベル・URLと展開辞書の一致、配合例の維持、カード内URLの重複なしを確認。
