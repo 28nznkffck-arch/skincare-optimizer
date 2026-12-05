@@ -4,7 +4,7 @@
 
 この台帳の検証はWorkによる是正後の自己検証。最終確認コミットは検証した辞書・生成HTMLを含む版を指す。5件単位で保存する。処置完了後に同種の疑義が出た場合は番号・根拠を「再確認候補」に記録してから個別に扱う。
 
-処置完了 45 ／ 判断保留 0 ／ 未処置 5。
+処置完了 50 ／ 判断保留 0 ／ 未処置 0。
 
 | 台帳番号 | 成分名 | 第5回独立監査 | 是正内容 | 根拠・照合箇所 | 是正後の検証 | 処置状態 | 最終確認コミット |
 |---:|---|---|---|---|---|---|---|
@@ -53,11 +53,11 @@
 | 213 | シクロヘキサンジカルボン酸ビスエトキシジグリコール | 軽微 | 是正 | 用途見出しと本文で対象を1,4体に限定。国内の位置番号なしの表示名、特許の構造・INCI、COSMILEの湿潤・乳化安定機能を区別。 [COSMILE Europe：BIS ETHOXYDIGLYCOL CYCLOHEXANE 1 4 DICARBOXYLATE](<https://cosmileeurope.eu/inci/detail/1741/bis-ethoxydiglycol-cyclohexane-1-4-dicarboxylate/>) ／ [公開特許：同一の1,4-ジエステルの構造・名称](<https://patents.google.com/patent/JP2016044180A/en>) ／ [厚生労働省 医薬部外品の添加物リスト](<https://www.mhlw.go.jp/web/t_doc?dataId=00tb3720&dataType=1&pageNo=1>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
 | 214 | シクロメチコン | 軽微 | 是正 | 本文へ到達できなかったCIR添付経路を整理し、公刊済みの同一報告の定義・化粧品用途に一本化。混合物の組成に関する注記を維持。 [CIR最終論文：シクロメチコンの定義と溶剤・エモリエント用途](<https://journals.sagepub.com/doi/full/10.1177/1091581811428184>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
 | 215 | シスツスモンスペリエンシス花/葉/茎エキス | 問題なし | 無修正 | COSMILEの同一INCIの原料名に花・葉・茎の3部位、機能欄に整肌。EPPOのCSTMOのNotes欄で地中海域の分布を確認。 [COSMILE Europe：CISTUS MONSPELIENSIS FLOWER LEAF STEM EXTRACT](<https://cosmileeurope.eu/inci/detail/29807/cistus-monspeliensis-flower-leaf-stem-extract/>) ／ [欧州・地中海植物防疫機関：シスツスの地中海域での分布](<https://gd.eppo.int/taxon/CSTMO>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `4b605adb25c3c9f27b4b84b603fb68240f9d72ac` |
-| 216 | ジステアリルジモニウムクロリド | 軽微 | — | — | — | 未処置 | — |
-| 217 | ジステアリン酸アルミニウム | 問題なし | — | — | — | 未処置 | — |
-| 218 | ジステアリン酸ソルビタン | 問題なし | — | — | — | 未処置 | — |
-| 219 | ジステアリン酸ポリエチレングリコール | 軽微 | — | — | — | 未処置 | — |
-| 220 | ジステアルジモニウムヘクトライト | 問題なし | — | — | — | 未処置 | — |
+| 216 | ジステアリルジモニウムクロリド | 軽微 | 是正 | PubChemのブラウザ確認に対し、国立環境研究所の同一CAS・和名・英名で二つのステアリル基とアンモニウム塩を確認。用途はCOSMILE。 [COSMILE Europe：DISTEARYLDIMONIUM CHLORIDE](<https://cosmileeurope.eu/inci/detail/5067/distearyldimonium-chloride/>) ／ [国立環境研究所：同一塩の化学名と別名（CAS 107-64-2）](<https://www.nies.go.jp/kisplus/dtl/chem/JPN00179>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `a47e6f17a62ca7cc85e748107a9792b0507c1246` |
+| 217 | ジステアリン酸アルミニウム | 問題なし | 無修正 | CIR表1・PDF17頁 Aluminum Distearate行の塩の定義、乳化安定・非水系粘度増加を確認。COSMILEの乳化安定・粘度調整とも対応し、油性部分への限定も適切。 [COSMILE Europe：ALUMINUM DISTEARATE](<https://cosmileeurope.eu/inci/detail/763/aluminum-distearate/>) ／ [CIR：同一成分の定義・乳化安定・非水系増粘用途（表1、PDF17ページ）](<https://www.accessdata.fda.gov/drugsatfda_docs/omuf/order/supportDoc/OTC000039/3.3_Literature_References/rev_cir2019-magnesium-stearate_090026f88e126456.pdf#page=17>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `a47e6f17a62ca7cc85e748107a9792b0507c1246` |
+| 218 | ジステアリン酸ソルビタン | 問題なし | 無修正 | CIR表1・PDF12頁と公刊論文表1のSorbitan Distearate行にジエステル、乳化用界面活性剤の記載。本文は配合目的を水と油を混ぜる働きとして説明する。 [CIR：同一成分の定義と乳化用途（表1・PDF 12ページ）](<https://cir-safety.org/sites/default/files/sorbes122014FAR.pdf#page=12>) ／ [CIR論文（表1）：Sorbitan Distearateの定義と機能](<https://journals.sagepub.com/doi/full/10.1177/1091581819871877>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `a47e6f17a62ca7cc85e748107a9792b0507c1246` |
+| 219 | ジステアリン酸ポリエチレングリコール | 軽微 | 是正 | メーカーの同一PDFを15頁指定の1件に統合。PEG-di-S系列と用途をラベルにも残した。 [日本エマルジョン：EMALEX PEG-di-S系の種類と乳化・増粘用途（PDF15ページ）](<https://www.nihon-emulsion.co.jp/shared/pdf/catalog.pdf#page=15>) | Work自己検証：修正後の主張・出典を照合。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `a47e6f17a62ca7cc85e748107a9792b0507c1246` |
+| 220 | ジステアルジモニウムヘクトライト | 問題なし | 無修正 | CIR PDF7頁の定義にヘクトライトとジステアリルジモニウム塩の反応物。COSMILEに粘度調整。Elementis BENTONE GEL ISD V (J)の製品説明にイソドデカン中の分散物と油系処方の流動性調整。注記は供給形態の一例として正確。 [COSMILE Europe：DISTEARDIMONIUM HECTORITE](<https://cosmileeurope.eu/inci/detail/5050/disteardimonium-hectorite/>) ／ [Elementis：同一成分を含む化粧品用油相の粘度調整原料](<https://www.elementis.com/products/bentone-gel-isd-v-j/>) ／ [CIR：ヘクトライトを改質する成分の定義（PDF7ページ）](<https://www.cir-safety.org/sites/default/files/Hector032012FR.pdf#page=7>) | Work自己検証：第5回の監査版と展開後辞書・カード全文一致。生成HTMLの見出し・本文・注記・リンク一致。 | 処置完了 | `a47e6f17a62ca7cc85e748107a9792b0507c1246` |
 
 ## 再確認候補
 
