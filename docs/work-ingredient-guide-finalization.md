@@ -1181,3 +1181,49 @@ COSMILEの同一成分の解説には水溶性、鉄・銅の捕捉、機能欄�
 **チェックポイント**　区間5/5、今回5/25、第1回60/60・第2回50/60・第3回0/30・第5回50/50、全体160/643、判断保留0。次は第2回の個別記録51件目、台帳70「N-オクタノイルグリシン」。
 
 最終確認コミット `1d0506c4adb76105847fee65623bca5a09621ef2`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
+
+### 第2回の個別記録51～55件目
+
+**51. 台帳70　N-オクタノイルグリシン**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+外原規PDF778頁に当該原料名・グリシンをカプリル酸でアシル化する定義があり、COSMILEは同じ成分の洗浄・皮脂に関する用途を明示。処方での配合目的にとどめた現行本文と一致。重複していた商品リンクも配合例に残る。
+
+[COSMILE Europe：CAPRYLOYL GLYCINE](<https://cosmileeurope.eu/inci/detail/2595/capryloyl-glycine/>) ／ [PMDA掲載の医薬部外品原料規格：N-オクタノイルグリシン](<https://www.pmda.go.jp/files/000240227.pdf#page=778>)
+
+今回の処置　無修正確定。処置完了。
+
+**52. 台帳71　n-オクチルシリル化ベンガラ**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+三好化成ALTの油相分散と疎水性、FDA表の酸化鉄、JP6815066B2の成分BおよびJP5285984B2のPDF8頁表1画像のベンガラを照合。追加のJP2013209315Aの処方例3に、n-オクチルシリル化ベンガラを使うゲル状ファンデーションが明記される。
+
+[日本特許：表面処理した酸化鉄の配合例](<https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8>) ／ [三好化成：オクチルシラン系表面処理の技術資料](<https://miyoshiamerica.com/products/alt-treatment/>) ／ [FDA：化粧品に用いられる着色料（酸化鉄・酸化クロム）](<https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics>) ／ [日本特許：黄・赤・黒の酸化鉄と化粧品への分散](<https://patents.google.com/patent/JP6815066B2/ja>) ／ [日本公開特許：同じ処理のベンガラを含むファンデーション（処方例3）](<https://patents.google.com/patent/JP2013209315A/en>)
+
+今回の処置　無修正確定。処置完了。
+
+**53. 台帳72　n-オクチルシリル化黒酸化鉄**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+JP5285984B2のPDF8頁表1の黒色の処理酸化鉄に加え、追加公報JP2024095590AのPDF21頁表6のB-18でn-オクチルシリル化処理黒酸化鉄の実配合を確認。黒色は母材、油への分散は三好化成の表面処理技術に対応する。
+
+[日本特許：表面処理した酸化鉄の配合例](<https://patentimages.storage.googleapis.com/aa/85/42/1512da4b9f51df/JP5285984B2.pdf#page=8>) ／ [三好化成：オクチルシラン系表面処理の技術資料](<https://miyoshiamerica.com/products/alt-treatment/>) ／ [FDA：化粧品に用いられる着色料（酸化鉄・酸化クロム）](<https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics>) ／ [日本特許：黄・赤・黒の酸化鉄と化粧品への分散](<https://patents.google.com/patent/JP6815066B2/ja>) ／ [日本公開特許：同じ処理の黒酸化鉄を含む化粧料（PDF21ページ B-18）](<https://patentimages.storage.googleapis.com/65/9b/33/0ddf15063e4e35/JP2024095590A.pdf#page=21>)
+
+今回の処置　無修正確定。処置完了。
+
+**54. 台帳73　n-オクチルシリル化酸化チタン**　監査時「問題なし」。差分：用途・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+三好化成ALTの油相分散と酸化チタンのサンスクリーン用途、旧来のJPWO2003015723A1表5に加え、追加されたJP2002205914A【0038】の表2を照合。微粒子酸化チタンを使った化粧下地兼用の日焼け止めの具体例で、現行見出しの処方例という限定と製品全体を評価する注記が妥当。
+
+[三好化成：オクチルシラン系表面処理の技術資料](<https://miyoshiamerica.com/products/alt-treatment/>) ／ [日本特許：オクチルシリル化酸化チタンの配合例](<https://patents.google.com/patent/JPWO2003015723A1/en>) ／ [日本公開特許：同じ処理の微粒子酸化チタンの配合例（表2）](<https://patents.google.com/patent/JP2002205914A/en>)
+
+今回の処置　無修正確定。処置完了。
+
+**55. 台帳74　N-ラウロイル-L-グルタミン酸ジ(コレステリル・ベヘニル・オクチルドデシル)**　監査時「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+味の素の比較表1頁のCL-301行でワックス状と原料構成、工業会102頁の規格523283と表示名称定義で混合アルコールのジエステルを照合。二つの結合部位と三種類のアルコールを区別した注記は過去指摘を解消。一方で旧版の脂肪酸・アミノ酸由来の説明と唇用の例が抜けたため、JP5334371B2の口唇用油性化粧料の候補CL-301も示して補った。
+
+[味の素：ELDEW比較表のCL-301行（PDF 1ページ）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf#page=1>) ／ [表示名称の定義：ラウロイルグルタミン酸とアルコール混合物のジエステル](<https://beaker.media/jsln_ingredients/552627>) ／ [日本化粧品工業会：医薬部外品規格名と原料の定義（PDF102ページ）](<https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=102>) ／ [日本特許：唇用の油性化粧料に使う原料例（CL-301）](<https://patents.google.com/patent/JP5334371B2/ja>)
+
+今回の処置　過去の軽微指摘は解消済み。是正時の説明の脱落を二次不具合1件として是正。処置完了。
+
+**チェックポイント**　区間5/5、今回10/25、第1回60/60・第2回55/60・第3回0/30・第5回50/50、全体165/643、判断保留0。次は第2回の個別記録56件目、台帳75「MA・ジイソブチレン共重合体ナトリウム液」。
+
+最終確認コミット `5a5b4ce3866d49385c02da5e36cd0269c18f0bbd`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
