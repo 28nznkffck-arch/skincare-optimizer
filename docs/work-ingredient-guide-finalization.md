@@ -629,3 +629,53 @@ CIR表1の植物名と種子油を確認。カナダ保健省NHPID 11506の収�
 - 開始基点と処置後の展開辞書・生成HTMLを全959成分について機械比較した。差分は是正13成分のみ、946件が一致。対象外934成分の全カード、前回までの処置済み80成分、カードの並び順・カード外HTMLはすべて一致。変更したファイルは辞書・生成HTML・処置管理台帳の3点。
 - 指定6検証はすべて合格。ガイド再生成・照合は959項目。全成分原本は女性457品・男性106品。探索検証はランダム360件・実データ部分集合36件すべて一致。`npm test` は187件全件合格。`git diff --check` は開始基点との差分も含めて合格。
 - 次回は第1回個別表56件目、台帳601「(アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー」。第1回の残りは56～60件目の5成分。
+
+## 第1回末尾5件・第2回先頭20件の差分再監査
+
+開始基点 `def9d51be8bed8bec5d4c3da2e2905ae7aaa9261`。第1回は `1ff7731ca75413199fd1a2957f93550fccb467f4`、第2回は `d94d3658cdb44f0a917fe8a71ce5a4f02780ca23` をそれぞれの監査時点とした。両報告書の掲載順で照合。差分は処置前の値で、男女のカタログを合わせた展開辞書・カード全体・ラベルを含む表示リンクも比較した。
+
+### 第1回の個別記録56～60件目
+
+**56. 台帳601　(アクリル酸ヒドロキシエチル/アクリロイルジメチルタウリンナトリウム)コポリマー**　監査時「問題なし」。差分：用途・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+製造元の製品別資料で粉末SEPINOV EMT 10と、同じ共重合体にイソヘキサデカン・ポリソルベート60を加えた液状SIMULGEL FLを識別。増粘・乳化安定は両グレードの用途。追加の2023年版カタログの掲載URLは404。国内取扱元の原料表に両方の製品名・剤形または適用処方・用途を確認。
+
+[Seppic：同じINCIの粉末原料 SEPINOV EMT 10](<https://www.seppic.com/en-DE/product/sepinov-emt10>) ／ [Seppic：同じINCIを含む液状混合原料 SIMULGEL FL](<https://www.seppic.com/en-US/product/simulgel-fl>) ／ [成和化成・セイワサプライ：SEPINOV EMT 10とSIMULGEL FLの形状・乳化増粘用途](<https://seiwakasei.jp/product/seiwa_supply/product01?is_product_confirm=1>)
+
+今回の処置　その他の新規指摘1件を是正。閲覧できる国内取扱元資料に交換。処置完了。
+
+**57. 台帳602　(アクリレーツ/アクリル酸アルキル(C10-30))クロスポリマー**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧ラベルの表2は物性表。現行の査読論文・公開PDFの表1（PDF19頁）に対象INCI、架橋の定義、水系増粘・乳化安定の各機能が同じ行にある。
+
+[定義と増粘・乳化安定の用途（CIR評価報告・表1：Acrylates/C10-30 Alkyl Acrylate Crosspolymer）](<https://journals.sagepub.com/doi/full/10.1177/1091581817707927>) ／ [CIR：同一INCIの構造・増粘・乳化安定の表1（PDF19ページ）](<https://www.cir-safety.org/sites/default/files/crossl092011final_for%20posting.pdf#page=19>)
+
+今回の処置　過去指摘は解消済み。無修正確定。処置完了。
+
+**58. 台帳603　(アクリロイルジメチルタウリンアンモニウム/メタクリル酸ベヘネス-25)クロスポリマー**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+Clariant「Aristoflex HMB」のINCI、疎水変性、水系のゲル化と水中油型乳化物の増粘・質感調整を照合。COSMILEの同じ架橋体の項目と整合し、原料例としての限定も表示される。
+
+[INCI名とゲル化・乳液の増粘用途（Clariant Aristoflex HMB）](<https://www.clariant.com/en/products/aristoflex-hmb>) ／ [COSMILE Europe：同一INCIの骨格と架橋構造](<https://cosmileeurope.eu/inci/detail/870/ammonium-acryloyldimethyltaurate-beheneth-25-methacrylate-crosspolymer/>)
+
+今回の処置　無修正確定。処置完了。
+
+**59. 台帳606　(ジメチコン/ビニルジメチコン)クロスポリマー**　監査時「軽微」。差分：用途・本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧版の汎用注記は個別注記に置き換わったが、ゲルだけの説明となり、初回指摘の「原料の形・油分による使用感の違い」が一部残存。是正時には旧本文の粉体例も消失した。信越KSG-15のA・B成分と油相増粘、ダウ9506の技術資料1頁の同一INCI・粉末・感触を照合。
+
+[成分名・シリコーンゲルの増粘と使用感（信越化学工業）](<https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml>) ／ [COSMILE Europe：同一INCIのシリコーン骨格・架橋構造](<https://cosmileeurope.eu/inci/detail/4636/dimethicone-vinyl-dimethicone-crosspolymer/>) ／ [ダウ：DOWSIL 9506の成分名・粉末の形状と使用感（技術資料1ページ）](<https://www.dow.com/documents/22/22-1761-01-dowsil-9506-powder.pdf?iframe=true#page=1>) ／ [信越シリコーン KSG-15](<https://www.silicone.jp/guide/cosme/products/ksg-15/>)
+
+今回の処置　過去指摘の残存1件および二次不具合1件（粉末例の脱落）を是正。ゲルと粉末を製品別に示し、展開時に優先される個別注記も一致。処置完了。
+
+**60. 台帳631　月見草油**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+CIR査読報告の表1にOenothera biennisの種子由来、Useに植物油の配合目的。COSMILEのOENOTHERA BIENNIS OILで種子油とエモリエント用途を独立に照合。油分を補い肌をなめらかに保つ範囲と一致。
+
+[CIR：植物油の由来・化粧品用途（査読済み本文PDF、表1・Use）](<https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf>) ／ [COSMILE Europe：月見草油の種子由来とエモリエント用途](<https://cosmileeurope.eu/inci/detail/9670/oenothera-biennis-oil/>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　区間5/5、今回5/25、第1回60/60・第2回0/60・第5回50/50、全体110/643、判断保留0。次は第2回の個別記録1件目、台帳8「アケビ茎エキス」。
+
+最終確認コミット `5d260e2742685dbc04347304688ce6e5bc9c3726`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
