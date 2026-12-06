@@ -1478,3 +1478,49 @@ CIR表5のDecyl Oleate行（PDF45頁）に定義とエモリエント用途が�
 **チェックポイント**　区間5件（完了5・保留0）、今回確認10/25、処置完了9、第1回60/60・第2回60/60・第3回19/30（ほか保留1）・第4回0/50・第5回50/50、全体189/643、判断保留1（台帳95）。次は第3回の個別記録21件目、台帳102「オレイン酸ポリオキシエチレン(6)ソルビタン」。
 
 最終確認コミット `63dc36d2c1430e011aaf19ad96ab7f6f8d906bdb`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
+
+### 第3回の個別記録21～25件目
+
+**21. 台帳102　オレイン酸ポリオキシエチレン(6)ソルビタン**　監査時「問題なし」。差分：本文・展開辞書・HTML。
+
+COSMILEのPEG-6 Sorbitan Oleate欄は平均反復数6、ソルビタン・オレイン酸由来の構造と乳化を記載。花王の同成分レオドールTW-O106Vでも親水性・乳化を確認した。[シリーズの解説](https://chemical.kao.com/content/dam/sites/kao/chemical-kao-com/ja/products/catalog_jpja_B0002691.pdf#page=1)はオキシエチレン基の水和を説明する。改訂で落ちた親水部分と親油部分の区別を戻し、なぜ水と油を混ぜられるかを説明した。
+
+[COSMILE Europe：PEG-6 Sorbitan Oleate](<https://cosmileeurope.eu/inci/detail/10975/peg-6-sorbitan-oleate/>) ／ [花王ケミカル：オレイン酸PEG-6ソルビタンの親水性と乳化用途](<https://chemical.kao.com/ja/products/B0008788_ja/>)
+
+今回の処置　二次不具合1件を是正。処置完了。
+
+**22. 台帳103　オレフィン(C14-16)スルホン酸ナトリウム**　監査時「問題なし」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEの洗浄・起泡とCIR査読論文の要旨で、異なる鎖長のスルホン酸塩の混合物、洗浄用界面活性剤、シャンプー等への配合を確認。追加されたCIRのリンク先は確定報告を再録した審議資料で、指定頁にも引用不可表示があった。刊行版に交換し、組成と働きの説明を維持。
+
+[COSMILE Europe：SODIUM C14 16 OLEFIN SULFONATE](<https://cosmileeurope.eu/inci/detail/14614/sodium-c14-16-olefin-sulfonate/>) ／ [CIR刊行論文：オレフィンスルホン酸塩の組成・洗浄用途と製品例（要旨）](<https://journals.sagepub.com/doi/10.1177/109158189801700504>)
+
+今回の処置　二次不具合1件を是正。確定報告の参照先を刊行版に修正。処置完了。
+
+**23. 台帳104　オレンジラフィー油**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+外原規PDF874頁で魚種とロウエステル混合物・液状を照合。ファンケルBC乳液は本成分をエモリエント剤と表示し、CIRの柑橘果皮油の定義は別原料との比較を支える。現行見出しと本文は配合例に限定される。
+
+[厚生労働省：医薬部外品原料規格（成分の定義）](<https://www.mhlw.go.jp/content/000839905.pdf#page=874>) ／ [ファンケル：オレンジラフィー油の一般的な配合目的](<https://www.fancl.co.jp/item/Seibun?category=01&item_id=3793-11>) ／ [CIR：区別するスイートオレンジ果皮油の定義](<https://journals.sagepub.com/doi/full/10.1177/1091581819862504>)
+
+今回の処置　無修正確定。処置完了。
+
+**24. 台帳105　オレンジ果実エキス**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEのANTIOXIDANTは化粧品成分の酸化、SKIN CONDITIONINGは肌の状態を対象にする。用途・本文とも対象を明記した変更で指摘が解消。追加のCIR刊行論文の果皮油の定義と比較して、果実抽出物との区別にも整合する。
+
+[COSMILE Europe：CITRUS SINENSIS FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/20349/citrus-sinensis-fruit-extract/>) ／ [CIR：区別するスイートオレンジ果皮油の定義](<https://journals.sagepub.com/doi/full/10.1177/1091581819862504>)
+
+今回の処置　過去の軽微指摘は解消済み。無修正確定。処置完了。
+
+**25. 台帳106　オレンジ果皮油**　監査時「問題なし」。差分：本文・注記・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+果皮油の部位と着香、果実エキスとの区別、登録商品での「オレンジ油」という表記を照合。改訂時に種子油との区別と、成分名だけでは香りの強さが決まらない説明が抜けていた。別原料の種子油の部位と、乳化処方中の香料の分配・放出を扱う総説を加え、本文と注記に戻した。
+
+[COSMILE Europe：CITRUS AURANTIUM DULCIS PEEL OIL](<https://cosmileeurope.eu/inci/detail/21738/citrus-aurantium-dulcis-peel-oil/>) ／ [CIR：スイートオレンジの果皮油の定義](<https://journals.sagepub.com/doi/full/10.1177/1091581819862504>) ／ [COSMILE Europe：区別するオレンジ果実エキス](<https://cosmileeurope.eu/inci/detail/20349/citrus-sinensis-fruit-extract/>) ／ [COSMILE Europe：果皮油と区別するオレンジ種子油の部位](<https://cosmileeurope.eu/inci/detail/3439/citrus-aurantium-dulcis-seed-oil/>) ／ [化粧品の乳化処方が香りの出方に与える影響（総説）](<https://onlinelibrary.wiley.com/doi/10.1111/ics.12896>) ／ [成分名対応](<https://www.ishampoo.jp/kaiseki/ingredients/1962>)
+
+今回の処置　二次不具合1件を是正。果皮油との比較および香りに関する説明を復元。処置完了。
+
+**チェックポイント**　区間5件（完了5・保留0）、今回確認15/25、処置完了14、第1回60/60・第2回60/60・第3回24/30（ほか保留1）・第4回0/50・第5回50/50、全体194/643、判断保留1（台帳95）。次は第3回の個別記録26件目、台帳107「カシア樹皮エキス」。
+
+最終確認コミット `20e6acf1e9644a015ddffa1c6efd1b7a3ff7d86c`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
