@@ -621,7 +621,16 @@ const specific={
   "イソステアリン酸イソセチル":{"use":"肌をやわらかく保つ","summary":"枝分かれのある脂肪酸のイソステアリン酸と、イソセチルアルコールからなるエステル（両者が結びついた成分）です。油分を補い、肌をなめらかに整えます。","refs":[{"label":"CIR：定義と配合目的（表5・PDF 47ページ：Isocetyl Isostearate）","url":"https://cir-safety.org/sites/default/files/alkyle032013rep.pdf"}]},
   "イソステアリン酸ヘキシルデシル":{"use":"肌の水分蒸発を抑える","summary":"イソステアリン酸と、枝分かれのあるヘキシルデカノールが結びついた油性成分です。肌を油分の薄い層で覆い、水分が逃げにくくなるようにする目的で使われます。","refs":[{"label":"CIR：定義と配合目的（表5・PDF 46ページ：Hexyldecyl Isostearate）","url":"https://cir-safety.org/sites/default/files/alkyle032013rep.pdf"}]},
   "イソノナン酸イソトリデシル":{"use":"肌をやわらかく保つ","summary":"イソノナン酸とイソトリデシルアルコールから作る、枝分かれのある油性のエステルです。肌の表面に油分を補い、なめらかな感触に整えます。","refs":[{"label":"CIR：定義と配合目的（表5・PDF 48ページ：Isotridecyl Isononanoate）","url":"https://cir-safety.org/sites/default/files/alkyle032013rep.pdf"}]},
-  "オレイン酸(トリエチレングリコール/プロピレングリコール)":{"note":"掲載の規格資料は、原料に含まれる成分の確認用です。同じ混合原料の配合目的までは確認できていません。","refs":[{"label":"日本化粧品工業会：医薬部外品原料の定義（PDF 20ページ、連番466・509027）","url":"https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=20"}]},
+  "オレイン酸(トリエチレングリコール/プロピレングリコール)":{
+    "use":"乳化を助ける（構成成分からの推定）",
+    "summary":"トリエチレングリコールとプロピレングリコールに、それぞれオレイン酸が1個または2個結びついた成分を主に含む混合原料です。どちらのグリコールでも、オレイン酸が1個結びついた成分は、水と油を混ざりやすくする乳化剤として使われます。",
+    "note":"混合原料にも乳化を助ける役割が考えられます。掲載商品での配合目的はメーカー資料では確認できていません。",
+    "refs":[
+      {"label":"日本化粧品工業会：医薬部外品原料の定義（PDF 20ページ、連番466・509027）","url":"https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=20"},
+      {"label":"欧州委員会：トリエチレングリコールのモノオレイン酸エステルの化学名と乳化用途（PEG-3 Oleate）","url":"https://www.legislation.gov.uk/eudn/2006/257/pdfs/eudn_20060257_adopted_en.pdf#page=317"},
+      {"label":"CIR：プロピレングリコールのモノオレイン酸エステルの構造と乳化用途（表1、Propylene Glycol Oleate）","url":"https://cir-safety.org/sites/default/files/PGEste_122014_FR.pdf#page=11"}
+    ]
+  },
   "酵母培養上澄液":{"note":"コーセーが説明に使う「発酵ヒアルロン酸」は、同製品の成分表示では「酵母培養上澄液」に当たります。この例は配合目的の説明で、ヒアルロン酸単体と同じ原料という意味ではありません。","refs":[{"label":"日本化粧品工業会：医薬部外品原料の定義（PDF 33ページ、連番812・520410）","url":"https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=33"},{"label":"コーセー：薬用乳液の保湿成分欄と「発酵ヒアルロン酸」の成分注記","url":"https://maison.kose.co.jp/site/onebykose/g/gMUUF/"}],"use":"保湿（薬用製品の配合例）","summary":"医薬部外品の原料規格では、酵母の培養液の上澄みをろ過した原料です。コーセーの薬用化粧品では、保湿成分の一つとして使われています。"},
   "オレイン酸エチル":{"use":"肌をやわらかく保つ・溶剤（溶剤はメーカーの原料例）","summary":"脂肪酸の一種であるオレイン酸とエタノールが結びついた液状の油性成分です。肌をやわらかく保つほか、メーカーの原料例では処方中のほかの成分を溶かすために使われます。","refs":[{"label":"Croda：オレイン酸エチルの用途","url":"https://www.crodabeauty.com/en-gb/products/product/507-crodamol_1_eo"},{"label":"COSMILE Europe：オレイン酸エチルの構造・エモリエント用途","url":"https://cosmileeurope.eu/inci/detail/5400/ethyl-oleate/"}]},
   "オレイン酸オレイル":{"use":"肌をやわらかく保つ","summary":"脂肪酸のオレイン酸と、長い炭素の鎖を持つオレイルアルコールからなるエステルです。油分として肌の表面をなめらかに整えます。","refs":[{"label":"CIR：定義と配合目的（表5・PDF 50ページ：Oleyl Oleate）","url":"https://cir-safety.org/sites/default/files/alkyle032013rep.pdf#page=50"},{"label":"PubChem：オレイルアルコールの炭素鎖（CID 5284499）","url":"https://pubchem.ncbi.nlm.nih.gov/compound/5284499"}]},
