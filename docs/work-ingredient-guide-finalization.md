@@ -1524,3 +1524,49 @@ COSMILEのANTIOXIDANTは化粧品成分の酸化、SKIN CONDITIONINGは肌の状
 **チェックポイント**　区間5件（完了5・保留0）、今回確認15/25、処置完了14、第1回60/60・第2回60/60・第3回24/30（ほか保留1）・第4回0/50・第5回50/50、全体194/643、判断保留1（台帳95）。次は第3回の個別記録26件目、台帳107「カシア樹皮エキス」。
 
 最終確認コミット `20e6acf1e9644a015ddffa1c6efd1b7a3ff7d86c`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
+
+### 第3回の個別記録26～30件目
+
+**26. 台帳107　カシア樹皮エキス**　監査時「問題なし」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEが樹種、樹皮、溶媒抽出と着香を明記し、別項目は樹皮の油。変更で「別の原料」とだけ説明され、取り出し方の違いが失われた。カシアの樹皮を水蒸気蒸留した原料の証明書で製法を確認し、エキスと精油がそれぞれ何を取り出すかを補った。
+
+[COSMILE Europe：CINNAMOMUM CASSIA BARK EXTRACT](<https://cosmileeurope.eu/inci/detail/3341/cinnamomum-cassia-bark-extract/>) ／ [COSMILE Europe：区別するカシア樹皮油](<https://cosmileeurope.eu/inci/detail/17237/cinnamomum-cassia-bark-oil/>) ／ [原料の分析証明書：カシアの樹皮を水蒸気蒸留した精油の例](<https://www.zayataroma.com/sites/zayataroma.com/files/coa-pdf/ZA.COA_CINNAMON_CASSIA.EAB246239CN21020A_0.pdf#page=1>)
+
+今回の処置　二次不具合1件を是正。処置完了。
+
+**27. 台帳108　加水分解イネ葉エキス**　監査時「問題なし」。差分：用途・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+メーカー発表のコラゲサポートCPXは7種の保湿成分を列記し、脚注で「イネ出穂前葉抽出加水分解物」と対応させる。単独効果を述べない現行見出しは妥当。追加された韓国協会の3リンクはいずれも直接取得で404案内。米抽出物の単独項目に米ぬかまで帰属させたラベルも改め、葉の項目と米・米ぬか・葉を別行で定義する資料を掲げた。
+
+[ドクターフィル コスメティクス：保湿成分の原料名と配合目的](<https://prtimes.jp/main/html/rd/p/000000030.000049980.html>) ／ [COSMILE Europe：加水分解イネ葉エキスの名称と加水分解の意味](<https://cosmileeurope.eu/inci/detail/6963/hydrolyzed-rice-leaf-extract/>) ／ [CosIng成分一覧（転載）：米・米ぬか・葉の抽出物の個別定義（PDF1065ページ）](<https://www.botanical-dermatology-database.info/pdfs/%232674COSING_Ingredients-Fragrance%20Inventory_v2.pdf#page=1065>)
+
+今回の処置　その他の新規指摘1件（同一サイトの3リンク）と二次不具合1件（出典ラベルの範囲）を是正。処置完了。
+
+**28. 台帳109　加水分解キシラン**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEの加水分解と整肌に加え、追加の総説（PMID 36748082）とシロイヌナズナの原著（PMC4528235）が植物細胞壁のキシランを裏付ける。背景説明と成分用途の両方に対応する出典がそろった。
+
+[COSMILE Europe：加水分解キシランの整肌用途](<https://cosmileeurope.eu/inci/detail/7041/hydrolyzed-xylan/>) ／ [キシランの総説：植物の細胞壁に含まれる多糖類（要旨）](<https://pubmed.ncbi.nlm.nih.gov/36748082/>) ／ [原著論文：植物細胞壁のキシランの同定と構造（本文 Introduction、Results）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4528235/>)
+
+今回の処置　過去の軽微指摘は解消済み。無修正確定。処置完了。
+
+**29. 台帳110　加水分解クチナシエキス**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEの調製区分は加水分解した抽出物、ANTIOXIDANTの対象は成分の酸化・劣化。現行の見出し・本文はいずれも製品中と明記。消費者庁の食品添加物規格PDF318頁はクチナシ果実由来の黄色素を定義し、別原料との比較だけに使われている。
+
+[COSMILE Europe：HYDROLYZED GARDENIA FLORIDA EXTRACT](<https://cosmileeurope.eu/inci/detail/6861/hydrolyzed-gardenia-florida-extract/>) ／ [消費者庁：区別する食品添加物「クチナシ黄色素」の定義（PDF318ページ）](<https://www.caa.go.jp/policies/policy/standards_evaluation/food_additives/official_documents_002/assets/001208483.pdf#page=318>)
+
+今回の処置　過去の軽微指摘は解消済み。無修正確定。処置完了。
+
+**30. 台帳111　加水分解コーンスターチ**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEのHUMECTANT・VISCOSITY CONTROLLING・BINDINGに対し、製品の水分・とろみ・粉体の結合を明示しており、過去指摘は解消。変更時に落ちた糖鎖の説明を欧州委員会の一覧で確認し、ブドウ糖なども含むことが分かる形に復元した。追加された韓国協会の定義リンクは直接開くと404案内のため、当該成分行を読める規格資料に交換した。
+
+[COSMILE Europe：HYDROLYZED CORN STARCH](<https://cosmileeurope.eu/inci/detail/6835/hydrolyzed-corn-starch/>) ／ [欧州委員会の成分一覧：加水分解コーンスターチの由来と糖の組成（PDF213ページ）](<https://www.legislation.gov.uk/eudn/2006/257/pdfs/eudn_20060257_adopted_en.pdf#page=213>)
+
+今回の処置　過去の軽微指摘は解消済み。二次不具合1件とその他の新規指摘1件を是正。処置完了。
+
+**チェックポイント**　区間5件（完了5・保留0）、今回確認20/25、処置完了19、第1回60/60・第2回60/60・第3回29/30（ほか保留1）・第4回0/50・第5回50/50、全体199/643、判断保留1（台帳95）。次は第4回の個別記録1件目、台帳112「加水分解コメエキス」。
+
+最終確認コミット `e4cf9f4685f02ff3fb908d374164883cfb23076d`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
