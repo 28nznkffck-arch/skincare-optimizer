@@ -880,3 +880,53 @@ IUPAC E02221はエーテル一般の結合を定義。監査時の説明にあ�
 - 開始時点と是正後を実データで比較。全959成分のうち差分11、一致948。対象外934成分（今回以前に処置した105成分を含む）の辞書・カード、カードの順序・カード外HTMLもすべて一致。差分ファイルは成分辞書・生成HTML・処置管理台帳の3点。
 - 指定検証はすべて合格。`npm run guide:build` と `npm run guide:check` は959項目。`npm run ingredients:check` は女性457品・男性106品の全原本と一致。`npm run search:verify` はランダム360件・実データ部分集合36件が一致。`npm test` は187件全件合格。`git diff --check` は開始基点からの差分も検査した。
 - 再確認候補は旧Seppic配布先を補足出典に持つ未処置カード。同じ資料番号が別配布先にある場合は、実ファイルの処方番号・INCI・該当ページを照合してから判断する。
+
+## 第2回の個別記録21～45件目の差分再監査
+
+第2回独立監査の固定版 `d94d3658cdb44f0a917fe8a71ce5a4f02780ca23` と今回の開始基点 `63fbcec756228afbfb69b0342880f05548455083` を比較。各欄の差分は今回の是正前の値。男女のカタログで展開した辞書と生成カードを全件比較し、処置対象は報告書の掲載順で特定した。
+
+### 第2回の個別記録21～25件目
+
+**21. 台帳33　アルゲエキス**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEのHUMECTANTは製品の保水、整肌の欄は皮膚の柔軟性・状態を指す。変更後の見出しで水分を保つ対象を製品だけに絞っていたが、オルビスのアクアフォース エキストラジェルの成分別資料ではアルゲエキスが「保湿」欄にある。製品の保水、スキンケアでの配合例、藻種・抽出法を特定できない点を併記。
+
+[Cosmetics Europe：藻類抽出物の定義と化粧品用途](<https://cosmileeurope.eu/inci/detail/627/algae-extract/>) ／ [オルビス：アクアフォース エキストラジェルの全成分と配合目的（1ページ）](<https://www.orbis.co.jp/cms/small/1151040/23.10%E3%82%A2%E3%82%AF%E3%82%A2%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%88%E3%83%A9%E3%82%B8%E3%82%A7%E3%83%AB%E5%8E%9F%E6%96%99%E5%A4%89%E6%9B%B4%E2%80%97%E9%85%8D%E5%90%88%E7%9B%AE%E7%9A%84.pdf#page=1>)
+
+今回の処置　二次不具合1件を是正。処置完了。
+
+**22. 台帳34　アルテア根エキス**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+旧製品ページの閲覧性の指摘は、LipoidのMarsh Mallow Herbasol資料（根由来、グリセリン抽出、Moisturizing）への交換で解消済み。COSMILEには整肌。是正後の「混合原料」の説明だけでは以前のクリームでの用途が見えなくなっていた。日本生協連の商品成分表では当該エキス単独の欄に「保湿剤」と明記。
+
+[Lipoid Kosmetik：アルテア根抽出物を含む保湿向け原料の例](<https://www.lipoid-kosmetik.com/wp-content/plugins/lipkos-product-finder/public/pdf.php?id=12612&single=1#page=1>) ／ [Cosmetics Europe：ビロウドアオイ根抽出物の用途](<https://cosmileeurope.eu/inci/detail/734/althaea-officinalis-root-extract/>) ／ [日本生協連：スキンケアクリームの成分・配合目的（アルテア根エキス）](<https://www.co-op.ne.jp/cosmetics/stuff/detail.html?JAN=4902220138319>)
+
+今回の処置　過去指摘は解消済み。二次不具合1件を是正。処置完了。
+
+**23. 台帳35　アルテロモナス発酵エキス**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+COSMILEは発酵由来と整肌用途。IPSが海洋微生物由来の多糖と保湿を説明し、資生堂が当該発酵エキス・酵母エキス・グリセリンの組み合わせを保湿保護と明記。メーカー例の説明を菌種すべてへの効果に広げていない。
+
+[IPSコスメティックス：発酵エキスの由来と用途](<https://www.ips-cosmetics.co.jp/products/ingredients.html>) ／ [資生堂：発酵エキスを含む保湿保護成分の例](<https://www.shiseido.co.jp/dprogram/product/lotion_emulsion/vitalizing_clear_emulsion/>) ／ [COSMILE Europe：アルテロモナス発酵エキスの定義と整肌用途](<https://cosmileeurope.eu/inci/detail/729/alteromonas-ferment-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**24. 台帳36　α-グルカン**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+シャンプー資料2頁に「α‐グルカン／保湿剤」。欧州公報6頁の定義とオリゴ糖の別表示も照合。監査時のNITE掲載表38頁はプルランの別名欄にα-グルカンを挙げ、保湿成分に分類する。用途をシャンプーだけに限る変更により抜けた例をこの原料に限って復元し、異なる糖鎖を区別する注記を維持。
+
+[環境保全研究所：α-グルカンの保湿用途](<https://kankyo-hozen.biz/wp-content/themes/code_kankyou/files/miduha/miduha%20pure%20shampoo_CDT.pdf#page=2>) ／ [欧州特許公報：α-グルカンのグルコースの結合の定義](<https://data.epo.org/publication-server/rest/v1.2/publication-dates/20230419/patents/EP3512955NWB1/document.pdf#page=6>) ／ [同一欧州特許：α-グルカンの結合と糖鎖の例（Description）](<https://patents.google.com/patent/EP3512955B1/en>) ／ [COSMILE Europe：区別するα-グルカンオリゴサッカリド](<https://cosmileeurope.eu/inci/detail/25304/alpha-glucan-oligosaccharide/>) ／ [NITE掲載資料：保湿成分の糖類に挙げられたプルランとα-グルカン（38ページ）](<https://www.nite.go.jp/data/000103622.pdf#page=38>)
+
+今回の処置　二次不具合1件を是正。処置完了。
+
+**25. 台帳37　アルミナ**　監査時「問題なし」。差分：本文・展開辞書・HTML。
+
+COSMILEのALUMINAに酸化アルミニウム、研磨、不透明化を確認。削除された「粉末」という原料形状は、厚労省掲載資料7頁に化粧品グレードの粒径と白色結晶粉末の記載がある。粉末を配合する場合の説明として復元。
+
+[Cosmetics Europe：アルミナの定義・化粧品用途](<https://cosmileeurope.eu/inci/detail/738/alumina/>) ／ [厚生労働省掲載資料：酸化アルミニウムの粉末と化粧品用の粒子（7ページ）](<https://www.mhlw.go.jp/content/11120000/001471320.pdf#page=7>)
+
+今回の処置　二次不具合1件を是正。処置完了。
+
+**チェックポイント**　区間5/5、今回5/25、第1回60/60・第2回25/60・第5回50/50、全体135/643、判断保留0。次は第2回の個別記録26件目、台帳38「アロエベラ葉エキス」。
+
+最終確認コミット `43910124e2bc6f30f2f5226afe3becfdcd4b4896`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
