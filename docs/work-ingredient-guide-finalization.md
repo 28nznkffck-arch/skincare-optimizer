@@ -2156,3 +2156,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正5、無修正0、保留0。累計255/643、未処置388。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳226〜230
+
+**台帳226　ジピバリン酸トリプロピレングリコール**　初回判定「軽微」。
+
+- 変更履歴（`90af6b44` → `4c50069f`）　初稿で酸の枝分かれと二つの結合を説明。水平展開は油剤用途を処方例に限定した一方、構造を「エステル油」だけに縮めた。
+- 開始時の指摘　二次｜ジエステルの構成が脱落。
+- 根拠・該当箇所　JP2026146482Aの（C）エステル油の候補に和名、欧州特許PDF15頁[0090]処方例2（7）に同じ英名と化粧水の実配合。dipivalateはピバル酸のジエステルを示す。NISTの2,2-dimethylpropanoic acid構造・別名pivalic acidで枝分かれを確認。
+- 処置と再照合　エステル名が表す構造を、枝分かれした酸を図示するNIST資料で補強して復元。実配合例を追加。 特許候補列に加えて実配合した処方を新規補完。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `a6d071eed85b602f3eca649ecf9b538de83e9bfc`。
+- [日本公開特許：化粧料のエステル油に挙げられた同成分（成分C）](<https://patents.google.com/patent/JP2026146482A/ja>) ／ [欧州特許庁：化粧水の処方例2・成分（7）（PDF15ページ）](<https://data.epo.org/publication-server/rest/v1.2/publication-dates/20150805/patents/EP2561862NWB1/document.pdf#page=15>) ／ [米国NIST：ピバル酸の化学名と枝分かれした構造](<https://webbook.nist.gov/cgi/cbook.cgi?ID=75-98-9>)
+
+**台帳227　ジフェニルシロキシフェニルトリメチコン**　初回判定「問題なし」。
+
+- 変更履歴（`d56ebf6a` → `4c50069f`）　初稿は液体・低粘度・低揮発を成分一般に記載。水平展開でKF-56Aの性状に限定。液状油の具体例を維持。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　信越KF-56AのINCIとPhenyl-functionalized silicone fluid、Low Viscosity、Non-Volatile Oil。フェニル基の環を述べ、製品例の低粘度・低揮発性を全原料の物性に広げていない。
+- 処置と再照合　無修正。フェニル基の記述と原料例に限定した使い方を維持。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `a6d071eed85b602f3eca649ecf9b538de83e9bfc`。
+- [信越化学工業：ジフェニルシロキシフェニルトリメチコンの物性](<https://www.shinetsusilicone-global.com/guide/cosme/products/kf-56a/>)
+
+**台帳228　ジブチルヒドロキシトルエン**　初回判定「問題なし」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿から製品の油分などを作用対象としていた。水平展開で見出しにも作用対象を明示し、フェノール系の構造資料を補った。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　COSMILEのName/description、ANTIOXIDANTの酸素による成分劣化抑制、Backgroundの製品保護。NTP PDF13頁冒頭にphenolic antioxidant、略称、構造式、脂質を含む食品への使用も記載。化粧品用途はCOSMILEで確認。
+- 処置と再照合　無修正。製品中の成分の酸化防止であること、BHTの別名・分類とも一致。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `a6d071eed85b602f3eca649ecf9b538de83e9bfc`。
+- [COSMILE Europe：BHT](<https://cosmileeurope.eu/inci/detail/1672/bht/>) ／ [米国NTP：BHTの名称とフェノール系構造（PDF13ページ）](<https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr150.pdf#page=13>)
+
+**台帳229　ジペプチド-15**　初回判定「軽微」。
+
+- 変更履歴（`a3db597e` → `4c50069f`）　初稿の「アミノ酸二つ」を水平展開でグリシン2個に具体化。正しい情報は維持し、構成の根拠だけを差し替えた。
+- 開始時の指摘　到達｜韓国協会の現URLは直接取得で404画面。検索経路には同名の本文が残る。 二次不具合なし。
+- 根拠・該当箇所　米山薬品の表示名称関連表はグリシルグリシン＝Dipeptide-15、日本コスメティック協会の同名項はグリシン2個。COSMILEのHAIR CONDITIONINGとSKIN CONDITIONING。
+- 処置と再照合　取得環境によってエラー画面が表示される協会ページを、成分の同定と構造を直接追える日本語資料に更新。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `a6d071eed85b602f3eca649ecf9b538de83e9bfc`。
+- [COSMILE Europe：DIPEPTIDE 15](<https://cosmileeurope.eu/inci/detail/17986/dipeptide-15/>) ／ [米山薬品工業：ジペプチド-15とグリシルグリシンの対応](<https://www.yone-yama.co.jp/amino/list/556-50-3jsqi.html>) ／ [日本コスメティック協会：グリシルグリシンを構成する二つのグリシン](<https://www.j-cosme.org/glossary/glycylglycine.html>)
+
+**台帳230　ジベヘン酸グリセリル**　初回判定「軽微」。
+
+- 変更履歴（`6a5b7aba` → `eb0027a5` → `4c50069f`）　初稿の「一つ・二つ・三つ」の比較を保持。eb0027a・4c50069では分子と用途の補足資料を増やしたが、単一分子と同名の混合原料との違いは未説明。
+- 開始時の指摘　初稿｜単体分子の説明だけでは、同名原料の規格が混合物を含み得ることが読み取れない。 ／ 到達｜旧用途・構造の参照経路にCookie・認証画面と取得失敗があり、独立して主張を追いにくい。 二次不具合なし。
+- 根拠・該当箇所　COSMILEのGLYCERYL DIBEHENATEはn-docosanoic acidとEMOLLIENT。PubChemの1,3-ジエステルの化学名、CIR表2 PDF15頁のmonoester、COSMILEのTribehenin（3:1）。USP同名規格のDEFINITIONはグリセリン・ベヘン酸のエステル化物で、ジエステル主体、モノ・トリも含む。
+- 処置と再照合　分子の構造と、モノ・トリエステルも含む同名原料の規格例を区別。確認できる直接資料に出典を整理。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `a6d071eed85b602f3eca649ecf9b538de83e9bfc`。
+- [COSMILE Europe：ジベヘン酸グリセリルのエモリエント用途](<https://cosmileeurope.eu/inci/detail/5987/glyceryl-dibehenate/>) ／ [PubChem：1,3-ジベヘン酸グリセリルの化学名（ジエステルの例）](<https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9810617/property/IUPACName/TXT>) ／ [CIR：比較するベヘン酸のモノエステル（表2）](<https://cir-safety.org/sites/default/files/glyest122015FAR.pdf#page=15>) ／ [COSMILE Europe：比較するベヘン酸のトリエステル](<https://cosmileeurope.eu/inci/detail/16302/tribehenin/>) ／ [米国薬局方：同名原料に含まれる3種のグリセリド（定義）](<https://doi.usp.org/USPNF/USPNF_M35488_03_01.html>)
+
+今回の5件は是正3、無修正2、保留0。累計260/643、未処置383。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
