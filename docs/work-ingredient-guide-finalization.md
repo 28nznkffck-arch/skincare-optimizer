@@ -1743,3 +1743,49 @@ PMDA946頁はバラ科カリンの学名・果実からの抽出、COSMILEは製
 **チェックポイント**　区間5件すべて完了、今回10/25。第1回60/60・第2回60/60・第3回30/30・第4回15/50・第5回50/50。全体215/643、判断保留0。次は第4回の個別記録16件目、台帳130「カルナウバロウ」。
 
 最終確認コミット `871f32b2d3cb8ae837438dcefd638ca631dfc8fd`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
+
+### 第4回の個別記録16～20件目
+
+**16. 台帳130　カルナウバロウ**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+第4回の指摘への追記は旧指令2008/84/ECのE 903で、定義に葉芽・葉、性状に硬くもろい固体の記載があり、過去の根拠不足は解消。ただし是正時点ですでに廃止された指令を単に「EU規格」としていた。後継規則231/2012の同一項目（PDF252頁）に交換し、食品添加物規格を由来・性状に限って参照することをラベルに明記。化粧品での皮膜形成・エモリエントはCOSMILEの機能欄で確認した。[廃止規定・第2条](https://www.legislation.gov.uk/eur/2012/231/article/2/adopted/data.html)
+
+[COSMILE Europe：COPERNICIA CERIFERA CERA](<https://cosmileeurope.eu/inci/detail/3787/copernicia-cerifera-cera/>) ／ [欧州委員会：食品添加物規格で確認できる葉由来と硬さ（規則231/2012、E 903、PDF252ページ）](<https://faolex.fao.org/docs/pdf/eur111209.pdf#page=252>)
+
+今回の処置　過去の軽微指摘は解消済み。二次不具合（追加出典の選択）を是正。処置完了。
+
+**17. 台帳131　カルボキシメチルグルカンナトリウム**　監査時「問題なし」。差分：なし。
+
+固定版から全欄・生成表示とも一致。監査済みのCIR表1のナトリウム塩、増粘・結合に関する判定を継承した。
+
+[CIR：微生物由来の多糖の構造と化粧品用途（表1）](<https://cir-safety.org/sites/default/files/microb092012rep.pdf>)
+
+今回の処置　無修正確定。処置完了。
+
+**18. 台帳132　カンゾウ根エキス**　監査時「問題なし」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+根の抽出物・整肌・なめらかさはCOSMILEの部位欄、SKIN CONDITIONINGとSMOOTHINGに対応する。改稿では個別例がジカリウム塩に限定され、以前明示されていた遊離酸との区別が読み取れなくなっていた。ジカリウム塩の資料が元の酸も特定することを確認し、抽出物全体・グリチルリチン酸・その塩の関係を復元した。
+
+[COSMILE Europe：GLYCYRRHIZA GLABRA ROOT EXTRACT](<https://cosmileeurope.eu/inci/detail/6154/glycyrrhiza-glabra-root-extract/>) ／ [COSMILE Europe：別原料のグリチルリチン酸ジカリウムの定義](<https://cosmileeurope.eu/inci/detail/4862/dipotassium-glycyrrhizate/>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**19. 台帳133　カンゾウ抽出末**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+工業会26頁613行の根及び根茎・水抽出、ヴァーナルの当該洗顔料の成分別表「湿潤剤」と照合。見出し・本文は特定の配合例に限定され、製品の表示から肌に対する保湿効果を読み込む表現は解消。ジカリウム塩と抽出物の区別も妥当。
+
+[ヴァーナル：薬用ウォッシュパウダーの配合目的](<https://www.vernal.co.jp/shop/g/g158533/>) ／ [日本化粧品工業会：医薬部外品の規格の定義（PDF 26ページ・連番613）](<https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=26>) ／ [COSMILE Europe：別原料のグリチルリチン酸ジカリウムの定義](<https://cosmileeurope.eu/inci/detail/4862/dipotassium-glycyrrhizate/>)
+
+今回の処置　過去の軽微指摘は解消済み。無修正確定。処置完了。
+
+**20. 台帳134　カンゾウ葉エキス**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+元の葉エキスはCOSMILEの部位がLeaves、機能がSKIN CONDITIONING。比較用に追加した別ページは同属同種の根を指定し、葉と根の区別に使われている。
+
+[COSMILE Europe：GLYCYRRHIZA GLABRA LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/6150/glycyrrhiza-glabra-leaf-extract/>) ／ [COSMILE Europe：区別するカンゾウ根エキスの部位](<https://cosmileeurope.eu/inci/detail/6154/glycyrrhiza-glabra-root-extract/>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　区間5件すべて完了、今回15/25。第1回60/60・第2回60/60・第3回30/30・第4回20/50・第5回50/50。全体220/643、判断保留0。次は第4回の個別記録21件目、台帳135「カンテン」。
+
+最終確認コミット `f870fb7c3dfc3dc63ad976dd87a5c5262507bc1f`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
