@@ -1952,3 +1952,49 @@ COSMILEは化学名と香料の補助剤用途、メーカー資料5頁はCITROF
 **チェックポイント**　区間5件すべて完了、今回5/20。第1回60/60・第2回60/60・第3回30/30・第4回35/50・第5回50/50。全体235/643、判断保留0。次は第4回個別記録36件目、台帳151「グリチルリチン酸アンモニウム」。
 
 最終確認コミット `736acfc6ae1734b7a25ed3f7f360f64e36c1d5e1`（検証した辞書・生成HTML）。ガイド再生成・照合959件、空白検査、全959カード・展開辞書の区間累計差分が是正対象に一致。処置区間の各表示項目・出典・配合例を照合した。
+
+### 第4回の個別記録36～40件目
+
+**36. 台帳151　グリチルリチン酸アンモニウム**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の甘草に関する根拠はEMA案5頁ですでに補われている。資料が意見募集稿だったため、甘草の基原部位とグリチルリチン酸を日本語で明記する東京生薬協会の局方解説に更新。各塩の同定・整肌には引き続きそれぞれのCOSMILEページを使う。
+
+[COSMILE Europe：AMMONIUM GLYCYRRHIZATE](<https://cosmileeurope.eu/inci/detail/904/ammonium-glycyrrhizate/>) ／ [東京生薬協会：甘草の根・ストロンと含有成分グリチルリチン酸](<https://www.tokyo-shoyaku.com/wakan.php?id=47>) ／ [COSMILE Europe：比較対象となるグリチルリチン酸ジカリウムの定義](<https://cosmileeurope.eu/inci/detail/4862/dipotassium-glycyrrhizate/>)
+
+今回の処置　出典を確定資料に更新。処置完了。
+
+**37. 台帳152　グルコース**　監査時「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の単糖・水溶性は、FDA掲載ラベル実頁7のD-glucose monohydrateとhexose、WHO局方の水への溶解性で解消。COSMILEの保水対象は製品。固定版から消えた水との関係を、グルコースの水和を調べた原著に基づいて復元した。
+
+[COSMILE Europe：GLUCOSE](<https://cosmileeurope.eu/inci/detail/5897/glucose/>) ／ [WHO国際薬局方：ブドウ糖の名称と水への溶解性](<https://digicollections.net/phint/en/d/Jb/6.1.167.html>) ／ [FDA掲載ラベル：D-グルコースの化学的な分類（DESCRIPTION、PDF 7ページ）](<https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/018883s044%2C020171s026lbl.pdf#page=7>) ／ [フロリダ大学：ブドウ糖の水和と水素結合（PDF 159ページ）](<https://ufdcimages.uflib.ufl.edu/UF/E0/00/06/71/00001/darrosbarbosa_r.pdf#page=159>)
+
+今回の処置　保水の仕組みと出典を補完。処置完了。
+
+**38. 台帳153　グルコサミン塩酸塩**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+固定版で問題のなかった毛髪の調整・帯電防止はCOSMILEに一致。水平展開後に追加されたPubChemの直接URLは認証画面で構造が表示されなかった。厚労省掲載報告の構造式（遊離体）と塩酸塩の識別番号を併読できる頁へ変更。
+
+[COSMILE Europe：GLUCOSAMINE HCL](<https://cosmileeurope.eu/inci/detail/5893/glucosamine-hcl/>) ／ [厚生労働省掲載の調査報告：グルコサミンの構造と塩酸塩の識別番号（PDF 37ページ）](<https://www.mhlw.go.jp/content/000566525.pdf#page=37>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**39. 台帳154　グルコシルヘスペリジン**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の柑橘由来と結合の典拠不足は解消。TOPCOの同一原料にヘスペリジンとグルコースの結合および柑橘由来の記述がある。製品の保水と肌の整肌はCOSMILEの機能欄に一致。
+
+[COSMILE Europe：GLUCOSYL HESPERIDIN](<https://cosmileeurope.eu/inci/detail/5903/glucosyl-hesperidin/>) ／ [TOPCO：同一INCI原料の組成と柑橘由来のヘスペリジン](<https://www.topcocorp.com/jp/product/detail/sales1_cosmetic_Alpha_Glucosyl_Hesperidin>)
+
+今回の処置　無修正確定。処置完了。
+
+**40. 台帳155　グルコシルルチン**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘のCID閲覧経路はPubChemLiteの同一CIDと構造図で解消。固定版から消えた親化合物の植物での存在はソバの例で復元。公報の要約・請求項1でレチノールを安定化する混合物を照合し、本文を直接開ける公報PDFを掲載した。
+
+[国際農研刊行誌：ソバに含まれるルチン](<https://www.jircas.go.jp/ja/publication/jarq/49/1/37>) ／ [韓国特許庁：レチノールを安定化する混合酸化防止剤（KR102301123B1）](<https://patentimages.storage.googleapis.com/4e/91/ed/f183561024895f/KR102301123B1.pdf>) ／ [ルクセンブルク大学 PubChemLite：同一CIDの構造図（5489459）](<https://pubchemlite.lcsb.uni.lu/e/compound/5489459>)
+
+今回の処置　親化合物の説明を補完し出典を整理。処置完了。
+
+**チェックポイント**　区間5件すべて完了、今回10/20。第1回60/60・第2回60/60・第3回30/30・第4回40/50・第5回50/50。全体240/643、判断保留0。次は第4回個別記録41件目、台帳156「グルコマンナン」。
+
+最終確認コミット `256b8aa03f437757458d3d00aee560ad054c6e67`（検証した辞書・生成HTML）。ガイド再生成・照合959件、空白検査、全959カード・展開辞書の区間累計差分が是正対象に一致。処置区間の各表示項目・出典・配合例を照合した。
