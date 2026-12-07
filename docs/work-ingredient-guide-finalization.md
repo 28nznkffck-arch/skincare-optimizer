@@ -1998,3 +1998,49 @@ COSMILEは化学名と香料の補助剤用途、メーカー資料5頁はCITROF
 **チェックポイント**　区間5件すべて完了、今回10/20。第1回60/60・第2回60/60・第3回30/30・第4回40/50・第5回50/50。全体240/643、判断保留0。次は第4回個別記録41件目、台帳156「グルコマンナン」。
 
 最終確認コミット `256b8aa03f437757458d3d00aee560ad054c6e67`（検証した辞書・生成HTML）。ガイド再生成・照合959件、空白検査、全959カード・展開辞書の区間累計差分が是正対象に一致。処置区間の各表示項目・出典・配合例を照合した。
+
+### 第4回の個別記録41～45件目
+
+**41. 台帳156　グルコマンナン**　監査時「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の構成糖・物性はEU規格E 425(ii)で解消。追加されたCIRの入口では表本文を表示できず、CIR確定版の実頁29へ変更。EU規則のFAOLEX配布PDF実頁145–146で二つの糖・冷温水への分散と粘稠液の形成を照合し、規格品で観察される性質を具体化。化粧品での機能はCOSMILEから確認した。
+
+[COSMILE Europe：GLUCOMANNAN](<https://cosmileeurope.eu/inci/detail/5887/glucomannan/>) ／ [CIR最終報告：グルコマンナンの構成糖（表1、PDF 29ページ）](<https://www.cir-safety.org/sites/default/files/plpogu092015final.pdf#page=29>) ／ [EU規格：コンニャクグルコマンナンの定義と水への分散性（E 425(ii)）](<https://faolex.fao.org/docs/pdf/eur111209.pdf#page=145>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**42. 台帳157　グルコン酸亜鉛**　監査時「軽微」。差分：本文・展開辞書・HTML。
+
+過去指摘の糖由来という主張と出典の不一致は記述削除で解消済み。COSMILEで亜鉛塩・整肌・防臭を、米国連邦規則184.1318(a)の本文でブドウ糖の酸化によりグルコン酸が得られることを確認。背景説明を復元し、亜鉛塩の製造工程を推定する表現は用いていない。
+
+[COSMILE Europe：ZINC GLUCONATE](<https://cosmileeurope.eu/inci/detail/17111/zinc-gluconate/>) ／ [米国連邦規則：ブドウ糖とグルコン酸の関係（21 CFR 184.1318(a)）](<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol3/xhtml/CFR-2024-title21-vol3-sec184-1318.html>)
+
+今回の処置　糖との関係と出典を補完。処置完了。
+
+**43. 台帳158　グルタミン酸ジ酢酸四ナトリウム**　監査時「問題なし」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+Nouryonの資料実頁2で四ナトリウム塩、9頁で化粧品中の微量金属・安定性・外観を確認。Jungbunzlauerの資料実頁4は水や他原料を金属イオンの由来として挙げる。同資料は由来の根拠だけに用い、GLDAの作用は同一原料の資料とCOSMILEに基づく。
+
+[COSMILE Europe：TETRASODIUM GLUTAMATE DIACETATE](<https://cosmileeurope.eu/inci/detail/17638/tetrasodium-glutamate-diacetate/>) ／ [Nouryon：同一原料の化学名・構造（PDF2ページ）](<https://www.nouryon.com/globalassets/inriver/resources/brochure-chelates-dissolvine-gl-global-en.pdf#page=2>) ／ [Jungbunzlauer：化粧品の原料や水に由来する金属イオン（PDF 4ページ）](<https://www.jungbunzlauer.com/wp-content/uploads/2025/06/JBL-FO-Personal-Care-156-23.pdf#page=4>)
+
+今回の処置　前回省かれた金属の由来を補完。処置完了。
+
+**44. 台帳159　クロルヒドロキシアルミニウム**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+ライオンのバン ロールオンは薬用の有効成分を明記。追加PubChemのCID 24856は無水塩を指し、ミョウバン結晶との対応が不明瞭で直接表示にも制限があった。国内公定資料で対象成分のアルミニウム・塩化物、比較対象の結晶（水和物）と焼ミョウバンの違いを照合。
+
+[ライオン：バン ロールオンの有効成分](<https://www.lion.co.jp/ja/products/329>) ／ [厚生労働省：クロルヒドロキシアルミニウムの規格（PDF 1157ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1157>) ／ [厚生労働省：硫酸アルミニウムカリウムと結晶の別名ミョウバン（PDF 460ページ）](<https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuten/dl/8e03.pdf#page=460>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**45. 台帳160　クロルフェネシン**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+追加された欧州委員会資料は画像PDF。実頁14の構造図・化学名・CAS 104-29-0を読み取り、芳香環の塩素とジオール部分を確認。COSMILEの防腐機能は製品内の微生物増殖に関するもので本文に一致。
+
+[COSMILE Europe：CHLORPHENESIN](<https://cosmileeurope.eu/inci/detail/3114/chlorphenesin/>) ／ [欧州委員会：クロルフェネシンの化学構造（PDF14ページ）](<https://ec.europa.eu/health/scientific_committees/consumer_safety/docs/scc_o_6.pdf#page=14>)
+
+今回の処置　無修正確定。処置完了。
+
+**チェックポイント**　区間5件すべて完了、今回15/20。第1回60/60・第2回60/60・第3回30/30・第4回45/50・第5回50/50。全体245/643、判断保留0。次は第4回個別記録46件目、台帳161「クロレラエキス」。
+
+最終確認コミット `ddee098dc97c8892e2b76e108ff463bc58d2f038`（検証した辞書・生成HTML）。ガイド再生成・照合959件、空白検査、全959カード・展開辞書の区間累計差分が是正対象に一致。処置区間の各表示項目・出典・配合例を照合した。
