@@ -2453,3 +2453,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正5、無修正0、保留0。累計285/643、未処置358。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳261〜266
+
+**台帳261　スーパーオキシドジスムターゼ**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `fa73cddd` → `4c50069f`）　fa73cddで酸化防止の対象を製品成分に限定、4c50069で酵素反応の資料を追加。両変更とも妥当。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　IUBMB EC 1.15.1.1のReaction・Other namesに反応物、生成物、SODという略称。COSMILEのANTIOXIDANTは製品成分の酸化・劣化、SKIN CONDITIONINGは肌をすこやかに保つ用途。
+- 処置と再照合　「別の物質」を酸素と過酸化水素に具体化。製品中の酸化防止と整肌は維持。 既存の反応式から生成物名を補完。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0a53d86aa1336aa994c3799544b93a6a9ccc7cd2`。
+- [COSMILE Europe：SUPEROXIDE DISMUTASE](<https://cosmileeurope.eu/inci/detail/15738/superoxide-dismutase/>) ／ [国際生化学・分子生物学連合：酵素の反応と略称（EC 1.15.1.1）](<https://iubmb.qmul.ac.uk/enzyme/EC1/15/1/1.html>)
+
+**台帳262　スギナエキス**　初回判定「問題なし」。
+
+- 変更履歴（`2e7ab8f0` → `4c50069f`）　初稿から用途・本文は同一。4c50069で植物学的説明の根拠が補強された。薬用植物園の生薬部位を化粧品の原料部位として転用していない。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　熊本大学「植物解説」の胞子茎（つくし）と栄養茎。外原規1608頁「スギナエキス」はEquisetum arvense L.の全草を水やエタノールなどで抽出。COSMILEは同じ学名の抽出物にADSTRINGENT・EMOLLIENT。
+- 処置と再照合　ツクシとスギナの関係を具体化し、外原規の抽出部位と溶媒の例を補完。 国内規格の全草抽出を補完。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0a53d86aa1336aa994c3799544b93a6a9ccc7cd2`。
+- [COSMILE Europe：EQUISETUM ARVENSE EXTRACT](<https://cosmileeurope.eu/inci/detail/5271/equisetum-arvense-extract/>) ／ [熊本大学薬学部薬用植物園：スギナとツクシの関係（植物解説）](<https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/007224.php>) ／ [厚生労働省：スギナエキスの原料部位と抽出溶媒（外原規2021、PDF1608ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1608>)
+
+**台帳263　スクレロチウムガム**　初回判定「問題なし」。
+
+- 変更履歴（`59b8ed86` → `4c50069f`）　4c50069で属名と増粘の対象（水性部分）が明確になった。初稿の組成・乳化安定は維持。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　CIR確定報告PDF20頁表1のSclerotium Gum行。S. rolfsiiが作るグルコースの主鎖と分岐、aqueous viscosity increasing、emulsion stabilizerを確認。すぐ下の加水分解スクレロチウムガムは別の行。
+- 処置と再照合　確定報告の該当行に直接リンクし、ブドウ糖のつながりが枝分かれしていることを補完。 多糖の分岐と資料内の位置を補完。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0a53d86aa1336aa994c3799544b93a6a9ccc7cd2`。
+- [CIR確定報告：スクレロチウムガムの由来、糖の構造、水系増粘・乳化安定（表1）（PDF20ページ）](<https://cir-safety.org/sites/default/files/microb092012rep.pdf#page=20>)
+
+**台帳264　ステアラルコニウムヘクトライト**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿で油分・油性化粧品が対象だったが、4c50069で処理剤を明確にした際に作用対象が「製品」に広がった。
+- 開始時の指摘　二次｜増粘・ゲル化の対象が油分である具体的な説明が脱落。
+- 根拠・該当箇所　COSMILEのGEL FORMING・VISCOSITY CONTROLLING。CIR PDF7頁表1はヘクトライトと塩化ステアラルコニウムのイオン交換生成物。Elementis BENTONE 27 V PDF1頁のINCI、GENERAL INFORMATION・KEY PROPERTIESがエステル油、植物油などの増粘・ゲル化を支持。
+- 処置と再照合　処理剤の正確な名称を残し、油分に対する作用を対象原料の技術資料から復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0a53d86aa1336aa994c3799544b93a6a9ccc7cd2`。
+- [COSMILE Europe：STEARALKONIUM HECTORITE](<https://cosmileeurope.eu/inci/detail/15435/stearalkonium-hectorite/>) ／ [CIR確定報告：対象鉱物と処理剤（表1、PDF7ページ）](<https://www.cir-safety.org/sites/default/files/Hector032012FR.pdf#page=7>) ／ [Elementis：BENTONE 27 Vの成分名と植物油・エステル油への用途（PDF1ページ）](<https://www.elementis.com/typo3temp/drive_products/42_TDS_BENTONE_27_V.pdf#page=1>)
+
+**台帳266　ステアリン酸コレステリル**　初回判定「問題なし」。
+
+- 変更履歴（`ebd4693f`）　初稿から開始版まで変更なし。配合例にあるアイクリームに、口紅固有の機能を当てはめていない。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　日本化粧品技術者会「ステアリン酸コレステリル」。ステアリン酸とコレステロールのエステル、クリーム・乳液のエモリエント剤、口紅等での展延性・付着性向上が本文に明記される。
+- 処置と再照合　無修正。肌への用途、口紅での伸びと密着という具体例を維持。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0a53d86aa1336aa994c3799544b93a6a9ccc7cd2`。
+- [日本化粧品技術者会：ステアリン酸コレステリルの性質と用途](<https://www.sccj-ifscc.com/library/glossary_detail/869>)
+
+今回の5件は是正4、無修正1、保留0。累計290/643、未処置353。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
