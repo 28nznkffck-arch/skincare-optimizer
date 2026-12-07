@@ -1697,3 +1697,49 @@ AICIS評価書10頁のINCI、炭素数8の構造式、金属との錯形成を�
 **チェックポイント**　区間5件すべて完了、今回5/25。第1回60/60・第2回60/60・第3回30/30・第4回10/50・第5回50/50。全体210/643、判断保留0。次は第4回の個別記録11件目、台帳124「カムカムエキス」。
 
 最終確認コミット `02688b0f155a3a95e18813d55b905a31b6875ab1`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
+
+### 第4回の個別記録11～15件目
+
+**11. 台帳124　カムカムエキス**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+アルビオン製品の説明に3種の保湿成分とその1つのカムカムエキスを確認。二次不具合として、本文の変更で失われたビタミンC単体との区別を復元。新規所見として、韓国協会の果実抽出物リンクは検索時の記録に定義が残る一方、直接取得した本文は404案内だった。COSMILEの果実抽出物の例とアスコルビン酸の名称欄に置換・補足し、すべての国内原料の使用部位は限定していない。
+
+[アルビオン：カムカムエキスの配合目的](<https://albion.co.jp/site/g/gAAAORC/>) ／ [COSMILE Europe：カムカムの果実から得る抽出物の例](<https://cosmileeurope.eu/inci/detail/9219/myrciaria-dubia-fruit-extract/>) ／ [COSMILE Europe：アスコルビン酸とビタミンCの名称](<https://cosmileeurope.eu/inci/detail/1234/ascorbic-acid/>)
+
+今回の処置　二次不具合・新規所見を是正。処置完了。
+
+**12. 台帳126　ガラクトアラビナン**　監査時「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の多糖類の出典はCIR表1が追記され、カラマツ属の定義も正しい。ただし追加URLの直接表示はINCIPediaのアプリ案内のみだったので、同じ定義を読めるCIR確定報告に交換。薄い膜と乾燥との関係が改稿で脱落していたため、原料の乾燥試験に限定して復元。肌・髪の一般用途はCOSMILE、試験は資料3頁の容器上での観察を根拠とする。
+
+[Cosmetics Europe：ガラクトアラビナンの皮膜形成用途](<https://cosmileeurope.eu/inci/detail/5746/galactoarabinan/>) ／ [CIR確定報告：カラマツ属から得る多糖類の定義（表1、PDF29ページ）](<https://www.cir-safety.org/sites/default/files/plpogu092015final.pdf#page=29>) ／ [LaraCare A200の技術資料：乾燥後の皮膜を観察した原料試験（PDF3ページ）](<https://glenncorp.com/wp-content/uploads/2014/12/2014_09_LaraCare_A200_TDS_lowres.pdf#page=3>)
+
+今回の処置　過去指摘の出典追加は確認済み。二次不具合（説明の脱落）・新規所見（出典の閲覧性）を是正。処置完了。
+
+**13. 台帳127　カラメル**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+化粧品着色はCOSMILEと21 CFR 73.2085。後者から参照される73.85(a)(1)は食用糖質を管理下で加熱して作る暗褐色の液体または固体と定義。工程と用途の出典がそろった。
+
+[COSMILE Europe：CARAMEL](<https://cosmileeurope.eu/inci/detail/2640/caramel/>) ／ [米国連邦規則：カラメルの化粧品用途と規格の参照先（21 CFR 73.2085）](<https://www.law.cornell.edu/cfr/text/21/73.2085>) ／ [米国連邦規則：糖質の加熱による着色料の定義（21 CFR 73.85(a)）](<https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-73/subpart-A/section-73.85>)
+
+今回の処置　過去の軽微指摘は解消済み。無修正確定。処置完了。
+
+**14. 台帳128　カリンエキス**　監査時「問題なし」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+PMDA946頁はバラ科カリンの学名・果実からの抽出、COSMILEは製品の湿潤と整肌を示す。Kewの2種の分類とマルメロ種子のCOSMILEも一致。従前の韓国協会リンクだけは直接取得で404案内となったので削除した。由来・用途はそれぞれ独立した既存出典で確認でき、説明の欠落はない。
+
+[PMDA：カリンの学名と果実からの抽出](<https://www.pmda.go.jp/files/000240227.pdf#page=946>) ／ [COSMILE Europe：カリン果実エキスの湿潤と整肌](<https://cosmileeurope.eu/fr/inci/ingredient/3029/chaenomeles-sinensis-fruit-extract/>) ／ [Kew：カリンとバラ科の分類、Chaenomeles sinensisは別名](<https://powo.science.kew.org/taxon/730448-1>) ／ [Kew：別種のマルメロの分類](<https://powo.science.kew.org/taxon/724549-1>) ／ [COSMILE Europe：別原料のマルメロ種子エキス](<https://cosmileeurope.eu/inci/detail/13479/pyrus-cydonia-seed-extract/>)
+
+今回の処置　新規所見（出典の閲覧性）を是正。処置完了。
+
+**15. 台帳129　カリ含有石ケン素地**　監査時「問題なし」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+工業会規格579行は主にナトリウム塩とカリウム塩を含む基剤、580行は別の規格。化粧石けんの成分表1頁で洗浄用途を確認。改稿で油汚れを水ですすげる仕組みが脱落していたため、石鹸洗剤工業会の説明と規格の組成に沿って復元した。
+
+[環境保全研究所：化粧石けんの成分と配合目的](<https://www.kankyo-hozen.co.jp/khlweb/wp-content/uploads/2022/02/Awaomoi-Makeup-soap-All-ingredients.pdf#page=1>) ／ [日本化粧品工業会：医薬部外品規格のカリウム含有石けん用素地の定義（PDF25ページ、連番579）](<https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=25>) ／ [日本石鹸洗剤工業会：石けんが水と油になじんで手の油汚れを落とす仕組み](<https://jsda.org/w/03_shiki/a_kaimen01.html>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**チェックポイント**　区間5件すべて完了、今回10/25。第1回60/60・第2回60/60・第3回30/30・第4回15/50・第5回50/50。全体215/643、判断保留0。次は第4回の個別記録16件目、台帳130「カルナウバロウ」。
+
+最終確認コミット `871f32b2d3cb8ae837438dcefd638ca631dfc8fd`（辞書・生成HTMLの検証版）。ガイド再生成・照合959件、空白検査、開始時と全959カード・展開辞書を比較。変更成分が是正対象と一致し、処置済み区間の各項目と表示出典、配合例リンクを照合した。
