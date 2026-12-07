@@ -2407,3 +2407,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正4、無修正1、保留0。累計280/643、未処置363。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳254〜259
+
+**台帳254　水添ヒマシ油**　初回判定「軽微」。
+
+- 変更履歴（`d56ebf6a` → `6065b193` → `4c50069f`）　初稿の閉塞を6065b19でエモリエントに是正。4c50069でメーカー例に限定した際に増粘する対象を油分から製品全体に変えた。
+- 開始時の指摘　二次｜メーカーが明記する油への作用が不明確になった。 ／ 到達｜CIR出版サイトで該当資料を直接閲覧できず。
+- 根拠・該当箇所　外原規1195頁はヒマシ油を水素添加した白いろう状物質。FAO定義は種子からの油。Kahl PDF10頁の2178行はOil Binder/Thickener、乳化物・ペースト・無水処方。COSMILEのEMOLLIENTとVISCOSITY CONTROLLING。隣の大豆ワックスのsemi-occlusiveは別原料。
+- 処置と再照合　油を増粘する説明を復元。製品例にある乳化物・ペーストを示し、一般的な肌の用途から区別。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0d558529d1834f77ca2d2901f223aee98aebba1a`。
+- [厚生労働省：硬化ヒマシ油の製法と性状（外原規2021、PDF1195ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1195>) ／ [COSMILE Europe：水添ヒマシ油の定義・粘度調整・エモリエント用途](<https://cosmileeurope.eu/inci/detail/6589/hydrogenated-castor-oil/>) ／ [Kahl：水添ヒマシ油の固形規格と油の増粘用途（KAHLWAX 2178）](<https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-bdc82576-1b77-405b-95be-b6e9ea936910/0ca993cc-11d9-46b7-95ff-93ff012bfb5a.pdf#page=10>) ／ [FAO／WHO合同専門家委員会：元のヒマシ油は種子から得る（定義）](<https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-120.pdf#page=1>)
+
+**台帳255　水添ホスファチジルコリン**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `4c50069f`）　4c50069は脂肪酸部分への水添と整肌を明確化した一方、初稿にあった乳化と構造の関係を削除。
+- 開始時の指摘　二次｜水と油の両方になじむ構造の説明が脱落。
+- 根拠・該当箇所　SCCS PDF9頁3.4はホスファチジルコリンの構造、不飽和脂肪酸部分への水添を記載。OpenStax 2.5のPhospholipidsに親水性頭部・疎水性脂肪酸。COSMILEの乳化・整肌。
+- 処置と再照合　水と油へのなじみ方を、リン脂質のどの部分に由来するかまで示して復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0d558529d1834f77ca2d2901f223aee98aebba1a`。
+- [COSMILE Europe：HYDROGENATED PHOSPHATIDYLCHOLINE](<https://cosmileeurope.eu/inci/detail/6692/hydrogenated-phosphatidylcholine/>) ／ [欧州委員会SCCS：水添ホスファチジルコリンの製法（PDF9ページ）](<https://ec.europa.eu/health/ph_risk/committees/04_sccs/docs/sccs_o_002.pdf#page=9>) ／ [OpenStax：リン脂質の水になじむ頭部と油になじむ脂肪酸部分（2.5、Phospholipids）](<https://openstax.org/books/anatomy-and-physiology/pages/2-5-organic-compounds-essential-to-human-functioning>)
+
+**台帳256　水添ポリイソブテン**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿の粘り・のびを4c50069で粘度規格があるという記述に縮小。全規格ののびを一律にはいえないが、特定規格の感触はメーカーが直接記載。
+- 開始時の指摘　二次｜粘度規格が使用感にどう関わるかの具体例が脱落。 ／ 到達｜CIR出版版を直接閲覧できず。
+- 根拠・該当箇所　CIR既刊確定報告を収録した公開PDF173頁のDefinition・図2に飽和した分岐炭化水素構造。日油旧カタログPDF62頁のBase Oil、Emollient、Lipophilic Thicknersと規格別粘度、新カタログPDF72頁はV・HV・SVの密着性とスキンケアへのコク付与。COSMILEのEMOLLIENT。
+- 処置と再照合　規格による感触の違いを高粘度のメーカー規格の例で復元。構造は公開の確定報告に差し替えた。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0d558529d1834f77ca2d2901f223aee98aebba1a`。
+- [COSMILE Europe：HYDROGENATED POLYISOBUTENE](<https://cosmileeurope.eu/inci/detail/6702/hydrogenated-polyisobutene/>) ／ [CIR：水添ポリイソブテンの定義と構造（既刊確定報告、図2）（PDF173ページ）](<https://www.cir-safety.org/sites/default/files/polyene.pdf#page=173>) ／ [日油：同一成分の異なる粘度規格（PDF62ページ）](<https://www.nof.co.jp/files/business/oleo/english/catalog.pdf#page=62>) ／ [日油：高粘度のPARLEAM各規格の密着性と感触（PDF72ページ）](<https://www.nof.co.jp/contents/cosmeticlounge/pdf/cosmetics_general_catalog_e.pdf#page=72>)
+
+**台帳258　水添リゾレシチン**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `4c50069f`）　eb0027a5で類似原料を列挙する注記を追加し、4c50069で加水分解の説明を補足した。内容は維持し、組成や工程の違いが読める注記に変更。
+- 開始時の指摘　到達｜追加されたDOIから確定報告の本文に直接到達できず。 二次不具合なし。
+- 根拠・該当箇所　CIR確定報告PDF20頁表1の3行でレシチンの加水分解、リゾレシチンへの水添、レシチンへの直接水添を区別。COSMILEでCLEANSING・EMULSIFYING。外原規1592頁に酵素処理・水添の順序、日本精化LP70Hに両表示名と乳化。
+- 処置と再照合　製法の違いを具体化し、登録品の大豆由来の表示名を外原規・原料メーカーで確認。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0d558529d1834f77ca2d2901f223aee98aebba1a`。
+- [COSMILE Europe：HYDROGENATED LYSOLECITHIN](<https://cosmileeurope.eu/inci/detail/6656/hydrogenated-lysolecithin/>) ／ [CIR確定報告：レシチン類の組成・加工と用途（表1）（PDF20ページ）](<https://www.cir-safety.org/sites/default/files/lecith032015rep.pdf#page=20>) ／ [厚生労働省：水素添加大豆リゾリン脂質の製法（外原規2021、PDF1592ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1592>) ／ [日本精化：LP70Hの表示名と乳化用途](<https://nipponseika-cosme.com/products/lp70h>)
+
+**台帳259　水添レシチン**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　4c50069は整肌を本文にも入れたが、初稿の乳化とリン脂質構造の関係を削除。
+- 開始時の指摘　二次｜乳化を理解するためのリン脂質の性質が脱落。 ／ 到達｜CIRのDOIで報告本文を直接閲覧できず。
+- 根拠・該当箇所　CIR確定報告PDF20頁表1のLecithinの組成とHydrogenated Lecithinの製法・乳化・整肌用途。OpenStaxのPhospholipidsの水・油への親和性。外原規1593頁は登録品の大豆由来規格。COSMILEの機能欄と照合。
+- 処置と再照合　複数のリン脂質を含む原料であることを明示し、水と油を混ぜる構造上の理由を復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0d558529d1834f77ca2d2901f223aee98aebba1a`。
+- [COSMILE Europe：HYDROGENATED LECITHIN](<https://cosmileeurope.eu/inci/detail/6653/hydrogenated-lecithin/>) ／ [CIR確定報告：レシチン類の組成・加工と用途（表1）（PDF20ページ）](<https://www.cir-safety.org/sites/default/files/lecith032015rep.pdf#page=20>) ／ [OpenStax：リン脂質の水になじむ頭部と油になじむ脂肪酸部分（2.5、Phospholipids）](<https://openstax.org/books/anatomy-and-physiology/pages/2-5-organic-compounds-essential-to-human-functioning>) ／ [厚生労働省：水素添加大豆リン脂質の定義（外原規2021、PDF1593ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1593>)
+
+今回の5件は是正5、無修正0、保留0。累計285/643、未処置358。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
