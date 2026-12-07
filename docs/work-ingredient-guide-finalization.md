@@ -2106,3 +2106,53 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 - 開始基点の全959カードと展開辞書を終了版に照合。差分は上記15成分のみ。対象内の無修正5成分・対象外939成分（既処置230を含む）の計944成分と、カード外のHTML・並び順が一致。男女別展開でも差分は対象内のみ（女性11・男性6、重複あり）。表示上の用途・本文・注記・出典ラベル・URL、配合例の保持を確認した。
 - `npm run guide:build` と `npm run guide:check` は959件一致。`npm run ingredients:check` は女性457品・男性106品の全成分確認済み。`npm run search:verify` はランダム360件・実データ部分集合36件合格。`npm test` は187件すべて合格。`git diff --check` も合格。変更ファイルは成分辞書・生成HTML・本台帳の3点。
 - 今後未処置成分を確認する際の候補は、リンク先が成分本文を表示しない協会・データベースのページ、引用に適さない草案、化学名が無水塩と水和物のどちらを示すか不明瞭な比較出典。今回の処置対象は上の20成分のみ。
+
+## 未監査393成分の初回監査（2026-12-07開始）
+
+開始時のブランチ先端は `53edb506b9a962088cfcb33b2ad2202f9e398bc5`。調査台帳643行と処置済み250件を番号・成分名で突合し、221〜235、237〜246を選定した。236は処置済み。各行の初回判定はこの開始版に対する判定。過去に解消した指摘は履歴に記し、今回の指摘数から除外した。到達性の記述は今回の取得環境での結果。
+
+### 未監査成分の初回監査　台帳221〜225
+
+**台帳221　システイン**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿は製品の酸化防止と還元を一続きに説明。水平展開で製品と毛髪用の作用を分け、構造・パーマ剤の資料を追加。内容の脱落なし。
+- 開始時の指摘　到達｜追加されたPubChemの通常URLで認証画面が表示された。発生時期不明。 二次不具合なし。
+- 根拠・該当箇所　COSMILEのANTIOXIDANT、HAIR WAVING OR STRAIGHTENING、REDUCING。ChEBI 17561の分子式にはSがあり、構造はチオールを持つアミノ酸。厚労省PDF12頁§4は第1剤にシステインなど、第2剤に酸化剤を規定。
+- 処置と再照合　構造の参照先をChEBIの分子式・構造へ変更。「薬用のパーマ剤」を規格の「医薬部外品のパーマ剤」に明確化。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `78f37231ff419d91bd08f5a57ac54fc5c8fc964b`。
+- [COSMILE Europe：CYSTEINE](<https://cosmileeurope.eu/inci/detail/4094/cysteine/>) ／ [ChEBI：L-システインの分子式と構造](<https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17561>) ／ [厚生労働省：システインを有効成分とするパーマ剤の区分（PDF12ページ）](<https://www.mhlw.go.jp/content/000836281.pdf#page=12>)
+
+**台帳222　シソ葉エキス**　初回判定「軽微」。
+
+- 変更履歴（`2e7ab8f0` → `6065b193` → `4c50069f`）　初稿は葉エキスと同種の種子油を対比。6065b19で部外品の葉・枝先を区別したが、4c50069で「同じ種」と搾油の例をともに削った。近縁植物を含む規格全体への一般化は復元しない。
+- 開始時の指摘　二次｜葉抽出と種子搾油の比較から、植物の関係と具体的な製法が脱落。
+- 根拠・該当箇所　COSMILEの葉抽出物のFRAGRANCE・SKIN CONDITIONING。外原規PDF1464頁はvar. crispa等の葉及び枝先、613頁はvar. frutescensの種子油。太田油脂の圧搾製法欄で種子への加圧を確認。登録カードにシソエキス（１）の配合名あり。
+- 処置と再照合　シソとエゴマの関係、および種子から搾る例を、国内規格と搾油法の資料に基づき復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `78f37231ff419d91bd08f5a57ac54fc5c8fc964b`。
+- [COSMILE Europe：PERILLA FRUTESCENS LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/11457/perilla-frutescens-leaf-extract/>) ／ [厚生労働省：シソエキス（1）の植物・使用部位（PDF1464ページ。エゴマ油は613ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1464>) ／ [太田油脂：エゴマの種子を搾って油を得る製法](<https://www.egoma-maruta.jp/about-oil/maruta_egoma_seihou/>)
+
+**台帳223　シナノキエキス**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿から本文はフユボダイジュを例示。水平展開で見出しにも例示限定を付け、和名資料を追加。説明の脱落なし。
+- 開始時の指摘　到達｜旧機関の和名PDFの本文を現URLから取得できず。 二次不具合なし。
+- 根拠・該当箇所　外原規PDF1473頁はT. cordataなど3種の花又は葉の溶媒抽出物。日本植木協会「フユボダイジュ」の属・学名欄、COSMILE同種抽出物のREFRESHING・SKIN CONDITIONINGを照合。
+- 処置と再照合　閲覧できる和名・学名資料に更新し、同名の国内規格で使用する部位を補足。 国内同名規格の部位を新規補完。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `78f37231ff419d91bd08f5a57ac54fc5c8fc964b`。
+- [COSMILE Europe：TILIA CORDATA EXTRACT](<https://cosmileeurope.eu/inci/detail/16180/tilia-cordata-extract/>) ／ [厚生労働省：シナノキエキスの原料植物・部位（PDF1473ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1473>) ／ [日本植木協会：フユボダイジュの和名・属・学名](<https://www.ueki.or.jp/plantsdetail.php?PlantsID=1998>)
+
+**台帳224　ジヒドロキシプロピルアルギニン塩酸塩**　初回判定「軽微」。
+
+- 変更履歴（`a3db597e` → `fa73cddd` → `4c50069f`）　初稿の「水分」の対象を水平展開で製品に限定し、「水になじむ基」を水酸基の数・結合に具体化。作用や構造の説明を維持。
+- 開始時の指摘　到達｜通常の構造ページは認証画面を表示。 二次不具合なし。
+- 根拠・該当箇所　PubChem CID 71587788のIUPAC名に2,3-dihydroxypropylaminoとhydrochloride。COSMILEのHUMECTANTは製品の水分保持、HAIR CONDITIONINGは柔らかさ等。
+- 処置と再照合　化学名を本文として直接表示できる同じPubChemの資料へリンクを更新。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `78f37231ff419d91bd08f5a57ac54fc5c8fc964b`。
+- [COSMILE Europe：DIHYDROXYPROPYL ARGININE HCL](<https://cosmileeurope.eu/inci/detail/4514/dihydroxypropyl-arginine-hcl/>) ／ [PubChem：アルギニン誘導体の二つの水酸基と塩酸塩を示す化学名](<https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71587788/property/IUPACName/TXT>)
+
+**台帳225　ジヒドロキシリグノセロイルフィトスフィンゴシン**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `4c50069f`）　初稿の長鎖脂肪酸との結合と単体との区別は単独の用途資料では支えきれず、水平展開で構造説明ごと製品の保湿例に置換された。
+- 開始時の指摘　二次｜構造と単体との違いが脱落。
+- 根拠・該当箇所　ロート HEALTH VALUES REPORT 2019 印刷19頁右の当該成分名入り構造図で、二つのOHを持つ脂肪酸鎖とアミド結合を確認。COSMILEは整肌・毛髪調整、ケアセラの保湿成分の注記に同一成分。
+- 処置と再照合　当該成分の構造図から長鎖脂肪酸とフィトスフィンゴシンの結合を復元し、製品例を維持。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `78f37231ff419d91bd08f5a57ac54fc5c8fc964b`。
+- [COSMILE Europe：DIHYDROXYLIGNOCEROYL PHYTOSPHINGOSINE](<https://cosmileeurope.eu/inci/detail/24082/dihydroxylignoceroyl-phytosphingosine/>) ／ [ロート製薬：同成分の構造図（PDF21ページ・冊子19ページ）](<https://www.rohto.co.jp/-/media/cojp/news/whatsnew/2019/hv_report2019.pdf#page=21>) ／ [ロート製薬：ケアセラで保湿成分として配合されるセラミドの内訳](<https://jp.rohto.com/carecera/ceramide/>)
+
+今回の5件は是正5、無修正0、保留0。累計255/643、未処置388。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
