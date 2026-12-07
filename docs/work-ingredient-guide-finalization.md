@@ -2202,3 +2202,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正3、無修正2、保留0。累計260/643、未処置383。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳231〜235
+
+**台帳231　ジペンタエリトリット脂肪酸エステル(1)**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `eb0027a5` → `4c50069f`）　初稿は混合酸の主成分、ペースト油剤のつやを記載。水平展開後は「など」に変わり三酸が主であることが消え、用途は特許候補だけを説明。
+- 開始時の指摘　二次｜混合酸の主成分とメーカーの具体例が本文から後退。 ／ 到達｜メーカー告知と特許英訳の直接取得が不安定。日本語公報原本と規格の本文を併記。
+- 根拠・該当箇所　PMDA資料PDF1463頁「主として12-ヒドロキシステアリン酸、ステアリン酸、ロジン酸」、性状はワセリン様又はろう状。日清オイリオ製品欄の168ARVは部外品の同名原料で光沢性を持つ油剤。特開2017-75119原本PDF4頁の成分Bの半固形油剤候補に168ARV。
+- 処置と再照合　主な三つの酸と規格の性状を復元し、メーカーの光沢用途と口唇化粧料の例を区別。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ae8cc7547cda759f2ae66ab0791866809d160ac1`。
+- [PMDA掲載の医薬部外品原料規格：成分の定義](<https://www.pmda.go.jp/files/000240227.pdf#page=1463>) ／ [日清オイリオ：同規格原料の用途（コスモール168ARV）](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/427/>) ／ [特開2017-75119：口唇化粧料の半固形油剤とコスモール168ARV（PDF4ページ）](<https://patentimages.storage.googleapis.com/7d/e5/19/9662b03ab2ebf9/JP2017075119A.pdf#page=4>)
+
+**台帳232　ジポリヒドロキシステアリン酸ポリエチレングリコール-30**　初回判定「軽微」。
+
+- 変更履歴（`2a9a3650` → `eb0027a5` → `4c50069f`）　初稿は油中水型クリームを例示。水平展開で「メーカーの例」と限定する際、「製品」に抽象化。英語版も追加され日本語版と内容が重複。
+- 開始時の指摘　二次｜根拠を付けられるクリームの例が脱落。 ／ 二次｜同じCithrol DPHS製品ページの日英リンクが重複。
+- 根拠・該当箇所　米国薬局方の同系規格5の定義にPEG両末端のポリ（12-ヒドロキシステアリン酸）エステル。Croda BeautyのCithrol DPHSのINCI、Give me an oil-break creamの本文及びSprayable Emulsion W/Oの配合原料欄に同じ原料。
+- 処置と再照合　同じ原料製品の日英二重リンクを整理。製造元のクリームとスプレーの両処方を示し、構造に公開定義を付けた。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ae8cc7547cda759f2ae66ab0791866809d160ac1`。
+- [Croda：乳化剤Cithrol DPHSの成分名と用途](<https://www.crodabeauty.com/ja-jp/products/product/701-cithrol_1_dphs>) ／ [米国薬局方：PEGの両端に脂肪酸の鎖が結合した構造（同系規格5の定義）](<https://doi.usp.org/USPNF/USPNF_M12736_02_01.html>) ／ [Croda：Cithrol DPHSを使う油中水型クリームの処方](<https://www.crodabeauty.com/en-gb/formulations/formulation/6476-givemeanoilbreakcream>) ／ [Croda：Cithrol DPHSを使う油中水型の処方例](<https://www.crodabeauty.com/en-gb/formulations/formulation/3000-sprayable-emulsion-wo>)
+
+**台帳233　ジポリヒドロキシステアリン酸ポリグリセリル-2**　初回判定「軽微」。
+
+- 変更履歴（`6a5b7aba` → `4c50069f`）　初稿の「二つ」を平均に改めたのは妥当。水平展開で「乳液やクリーム」が「製品」となり、追加した韓国協会リンクは直接取得で404画面。
+- 開始時の指摘　二次｜メーカー資料にもある剤形例が脱落。 ／ 到達｜構造の協会リンクは直接取得で本文を表示しない。
+- 根拠・該当箇所　BASF技術資料1頁のChemical description、INCI、Example of useに低粘度W/O・他の乳化剤併用時のクリーム。J. Oleo Sci. 50巻PDF6頁表2・直後の本文に同じ原料のlotions and creams、ボディローション。COSMILEのSubstance informationは数字が平均グリセリン単位数を示す。
+- 処置と再照合　グリセリン数が平均であることを保ち、油中水型の乳液・クリームの実用例を復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ae8cc7547cda759f2ae66ab0791866809d160ac1`。
+- [BASF：ジポリヒドロキシステアリン酸ポリグリセリル-2の技術資料](<https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Cuidados%20de%20la%20Piel/Dehymuls%C2%AE%20PGPH.pdf>) ／ [COSMILE Europe：グリセリンの平均単位数と脂肪酸の種類](<https://cosmileeurope.eu/inci/detail/12149/polyglyceryl-2-dipolyhydroxystearate/>) ／ [日本油化学会誌掲載論文：同じ原料の乳液・クリームでの用途（PDF6ページ・表2）](<https://www.jstage.jst.go.jp/article/jos/50/5/50_5_433/_pdf#page=6>)
+
+**台帳234　ジメチコノール**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿本文は一貫。水平展開で公刊CIR資料を追加。会議資料のDraft Final Reportは採用せず、直接の命名規約を使用。
+- 開始時の指摘　到達｜CIR公刊論文の現リンクは直接取得で本文に到達できなかった。 二次不具合なし。
+- 根拠・該当箇所　PCPC命名規約PDF26頁、シリコーン命名のe項はジメチコン骨格の末端が水酸基の場合をジメチコノールと定義。COSMILEは同じ化学名、ANTIFOAMINGとSKIN CONDITIONING - EMOLLIENTを掲載。
+- 処置と再照合　構造の根拠を公開のINCI命名資料に更新。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ae8cc7547cda759f2ae66ab0791866809d160ac1`。
+- [COSMILE Europe：DIMETHICONOL](<https://cosmileeurope.eu/inci/detail/4638/dimethiconol/>) ／ [Personal Care Products Council：ジメチコノールの末端水酸基の命名規約（PDF26ページ）](<https://pcpc-incipedia-cw.powerappsportals.com/INCI%20Nomenclature%20-%20Conventions%20and%20Reference%20Information.pdf#page=26>)
+
+**台帳235　シメチコン**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿の「微細」「調製時」を水平展開で外し、二酸化ケイ素の正式名と組成資料を追加。薬局方が粒径を限定しない点は尊重し、微粉末を具体的な原料例に限定。
+- 開始時の指摘　二次｜微粉末という原料の特徴と消泡する場面が脱落。
+- 根拠・該当箇所　米国薬局方のDEFINITIONはポリジメチルシロキサンと二酸化ケイ素の混合物。COSMILEのANTIFOAMINGは製造・使用時の発泡を抑制。モメンティブPDF12頁のTSA750・TSA750S欄で表示名・INCI、微粉末および製造・充填時の目的が一致。
+- 処置と再照合　シリコーンの種類を特定し、シリカ微粉末と製造・充填時の消泡を同名原料の例として復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ae8cc7547cda759f2ae66ab0791866809d160ac1`。
+- [COSMILE Europe：SIMETHICONE](<https://cosmileeurope.eu/inci/detail/14485/simethicone/>) ／ [米国薬局方：シメチコンを構成するシリコーンと二酸化ケイ素の定義](<https://doi.usp.org/USPNF/USPNF_M75400_04_01.html>) ／ [モメンティブ：シメチコン原料の微粉末と製造・充填時の消泡（PDF12ページ、TSA750・TSA750S）](<https://www.momentive.com/content/dam/momentive/ja-jp/tds---brochure/2025/momentive2025_0710final_jp.pdf#page=12>)
+
+今回の5件は是正5、無修正0、保留0。累計265/643、未処置378。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
