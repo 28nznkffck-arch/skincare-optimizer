@@ -2248,3 +2248,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正5、無修正0、保留0。累計265/643、未処置378。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳237〜241
+
+**台帳237　ジメチルイソソルバイド**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　初稿で「イソソルバイドをもとに作る」と記述。水平展開で構造資料を追加し、本文は維持したが、構造表示だけでは製法の裏付けにはならない。
+- 開始時の指摘　初稿｜記載した出発物質からの製法例を示す根拠が不足。 二次不具合なし。
+- 根拠・該当箇所　COSMILE同名欄のSOLVENTとVISCOSITY CONTROLLING。PubChemLite CID 62990はIsosorbide dimethyl ether。Beilstein J. Org. Chem. 12 (2016) 2256–2266の図式6・表4（PDF8頁）で出発物質と生成物DMIが対応。
+- 処置と再照合　構造名だけでなく、イソソルバイドから実際に得られることを確認できる合成資料を追加。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `73ea7012261538b04ac14e8015e0ecc66ccb44d3`。
+- [COSMILE Europe：DIMETHYL ISOSORBIDE](<https://cosmileeurope.eu/inci/detail/4692/dimethyl-isosorbide/>) ／ [ルクセンブルク大学：ジメチルイソソルバイドの構造（CID 62990）](<https://pubchemlite.lcsb.uni.lu/e/compound/62990>) ／ [Beilstein Journal of Organic Chemistry：イソソルバイドからの合成（PDF8ページ、表4・図式6）](<https://www.beilstein-journals.org/bjoc/content/pdf/1860-5397-12-218.pdf#page=8>)
+
+**台帳238　ジメチルシロキサン・メチル(ウンデシルグリセリルエーテル)シロキサン共重合体**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `eb0027a5` → `4c50069f`）　初稿は末端変性を区別しつつも別原料の口紅用途を主な用途の根拠にした。eb0027aで同名の乳化用途へ変更した判断は妥当。4c50069の「使う処方例」は候補列と実配合例の区別が不明瞭。
+- 開始時の指摘　二次｜同名原料を列挙した特許の候補と、使用が確認された処方を区別していない。
+- 根拠・該当箇所　PMDA収載PDF1477頁の英文名・定義。特開2022-81227 PDF7頁[0029]で同名成分は油中水型の非イオン界面活性剤Dの候補。特許6037715 PDF8頁[0039]・14頁の合成例は両末端にも炭化水素基を導入した口紅原料。
+- 処置と再照合　同名成分を挙げる原本に更新し、界面活性剤の候補という記載に合わせた。口紅用の類似原料は末端の違いを示す注記に限定。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `73ea7012261538b04ac14e8015e0ecc66ccb44d3`。
+- [PMDA掲載の医薬部外品原料規格：共重合体の定義](<https://www.pmda.go.jp/files/000240227.pdf#page=1477>) ／ [特開2022-81227：油中水型化粧料の成分Dの候補（PDF7ページ）](<https://patentimages.storage.googleapis.com/7d/22/7e/b69c514c4ad002/JP2022081227A.pdf#page=7>) ／ [特許6037715：口紅用の類似原料の両末端変性（PDF8ページ）](<https://patentimages.storage.googleapis.com/1d/f0/49/7361d5049ad3f6/JP6037715B2.pdf#page=8>)
+
+**台帳239　ジモルホリノピリダジノン**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `4c50069f`）　初稿の段階で製品の保護と皮膚の日焼け防止を区別。水平展開で見出しに対象を出し、PubChemを追加。構造と作用の脱落なし。
+- 開始時の指摘　到達｜PubChemの通常URLで認証画面を表示。 二次不具合なし。
+- 根拠・該当箇所　COSMILEのUV-ABSORBERの説明は化粧品自体をUVによる損傷から保護。PubChem CID 9878472の化学名4,5-dimorpholin-4-yl-1H-pyridazin-6-oneにモルホリン環が対応。
+- 処置と再照合　製品を紫外線による変化から守る用途を維持し、構造の確認先を化学名の本文に変更。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `73ea7012261538b04ac14e8015e0ecc66ccb44d3`。
+- [COSMILE Europe：Dimorpholinopyridazinoneの機能](<https://cosmileeurope.eu/de/inci/inhaltsstoff/4752/dimorpholinopyridazinone/>) ／ [PubChem：モルホリン環を持つ同成分の化学名（CID 9878472）](<https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9878472/property/IUPACName/TXT>)
+
+**台帳240　ショ糖脂肪酸エステル**　初回判定「軽微」。
+
+- 変更履歴（`5274d479` → `eb0027a5` → `4c50069f`）　初稿は食品用の原料資料と個別のステアレートに依拠。水平展開で化粧品の乳化用途全体をステアリン酸の例に限定。化粧品用の同名資料では成分群の用途として明示される。
+- 開始時の指摘　二次｜出典範囲に合わせる際、根拠を確保できる成分群の乳化用途まで限定した。
+- 根拠・該当箇所　三菱ケミカル「サーフホープ SE COSME」冒頭で外原規の同名・乳化剤・可溶化剤、銘柄ごとの構成脂肪酸とHLB。英語版Sugar EsterのHLB欄は脂肪酸種とエステル化度が親水性・親油性のバランスを左右すると記載。COSMILEはSUCROSE STEARATEの乳化。特開2022-75265原本PDF5頁[0011]にも同名の例。
+- 処置と再照合　化粧品用の同名規格資料により、成分群の乳化用途を復元。可溶化も説明し、ステアリン酸の例と水・油へのなじみ方を維持。 可溶化用途も直接確認。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `73ea7012261538b04ac14e8015e0ecc66ccb44d3`。
+- [三菱ケミカル：化粧品用ショ糖脂肪酸エステルの構造・乳化・可溶化用途](<https://foodhealthcare.mcgc.com/products/series/37/>) ／ [三菱ケミカル：種類・結合数で異なる水と油へのなじみやすさの指標](<https://www.m-chemical.co.jp/en/products/departments/mcc/food/product/1201443_9380.html>) ／ [COSMILE Europe：ステアリン酸スクロースの乳化用途](<https://cosmileeurope.eu/inci/detail/15694/sucrose-stearate/>) ／ [特開2022-75265：ステアリン酸スクロースの乳化処方での例示（PDF5ページ、段落0011）](<https://patentimages.storage.googleapis.com/e8/7c/1f/ac9e8b9095e990/JP2022075265A.pdf#page=5>)
+
+**台帳241　シラカバエキス**　初回判定「重大」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿から樹皮での着香例だけを掲載し、実際の登録品を説明できていなかった。水平展開で種や部位による違いの説明を葉と樹皮の対比に狭めたが、登録品との照合は追加しなかった。
+- 開始時の指摘　初稿｜登録された薬用製品の主な配合目的を示さず、別原料の着香例だけを提示。 ／ 二次｜抽出する種と部位による違いを、葉と樹皮の部位差だけに縮小。
+- 根拠・該当箇所　外原規PDF1566頁はヨーロッパシラカバ等の葉、樹皮又は木部からの抽出。石澤研究所の成分別配合目的表は薬用ウォッシュ、薬用ローションともシラカバエキスを「保湿剤、収れん作用」と明記。COSMILEのBETULA ALBA BARK EXTRACTにはFRAGRANCE、LEAF EXTRACTは葉を使用。
+- 処置と再照合　登録2品の保湿・収れん用途を主に説明。国内規格の葉・樹皮・木部を示し、着香は特定の樹皮エキスの例に限定。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `73ea7012261538b04ac14e8015e0ecc66ccb44d3`。
+- [厚生労働省：医薬部外品のシラカバエキスの植物と使用部位（PDF1566ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1566>) ／ [石澤研究所：薬用ウォッシュ・薬用ローションのシラカバエキスの配合目的](<https://www.ishizawa-lab.co.jp/seibun/mens_acne.html>) ／ [COSMILE Europe：BETULA ALBA BARK EXTRACT](<https://cosmileeurope.eu/inci/detail/1651/betula-alba-bark-extract/>)
+
+今回の5件は是正5、無修正0、保留0。累計270/643、未処置373。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
