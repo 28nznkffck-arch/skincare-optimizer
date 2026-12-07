@@ -2367,9 +2367,9 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 **台帳247　水酸化レシチン**　初回判定「軽微」。
 
 - 変更履歴（`a3ff2f9b` → `4c50069f`）　初稿は水と油へのなじみ方を説明したが、4c50069で用途を残して性質の説明を削除。比較資料のCIR出版版は直接取得できなかった。 eb0027a5の後段処理で注記と成分名対応リンクが追加された。
-- 開始時の指摘　二次｜水への分散性という乳化に関わる説明が脱落。 ／ 到達｜比較対象の水添レシチンの出版版PDFに直接到達できず。 ／ 二次｜後段で上書きする注記と本文に水酸基の説明が重複。
-- 根拠・該当箇所　FCCのDescriptionは未加工レシチンより水中で分散・水和しやすいと明記。COSMILEのSURFACTANT–EMULSIFYING、SKIN CONDITIONING。外原規1584頁は大豆リン脂質への水酸基導入、1593頁は水素添加。
-- 処置と再照合　水酸化によって変わる水へのなじみ方を復元。登録品にある大豆由来規格と水素添加との違いを国内資料で示す。 後段の注記・成分名対応リンクを外し、表示名に直接対応する外原規を付した。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `5d28f0b6eb25403b786013067ee24637d50f8f1d`。
+- 開始時の指摘　二次｜水への分散性という乳化に関わる説明が脱落。 ／ 到達｜比較対象の水添レシチンの出版版PDFに直接到達できず。 ／ 二次｜後段で上書きする注記と本文に水酸基の説明が重複。 ／ 配合例｜生成カードの「配合成分の表示を確認する」が、全成分を掲載していない販売ページを指していた。
+- 根拠・該当箇所　FCCのDescriptionは未加工レシチンより水中で分散・水和しやすいと明記。COSMILEのSURFACTANT–EMULSIFYING、SKIN CONDITIONING。外原規1584頁は大豆リン脂質への水酸基導入、1593頁は水素添加。 ウエルシア162101は商品名・価格のみ。リスタの公式「ローションⅠ」注26で水酸化レシチン、肌ラボの公式全成分で水酸化大豆リン脂質を確認。
+- 処置と再照合　水酸化によって変わる水へのなじみ方を復元。登録品にある大豆由来規格と水素添加との違いを国内資料で示す。 後段の注記・成分名対応リンクを外し、表示名に直接対応する外原規を付した。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `3d3a43a47c15eaf4ce0b32c5298761411c4cb325`。
 - [COSMILE Europe：HYDROXYLATED LECITHIN](<https://cosmileeurope.eu/inci/detail/7124/hydroxylated-lecithin/>) ／ [米国薬局方FCC：水酸化レシチンと未加工レシチンの水中での分散性](<https://doi.usp.org/USPFCC/FCC_F100381_04_01.html>) ／ [厚生労働省：水酸化大豆リン脂質の定義。水素添加大豆リン脂質は1593ページ（外原規2021、PDF1584ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1584>)
 
 **台帳248　スイゼンジノリ多糖体(サクラン)**　初回判定「軽微」。
@@ -2484,9 +2484,9 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 
 - 変更履歴（`049a4db9` → `4c50069f`）　初稿で油分・油性化粧品が対象だったが、4c50069で処理剤を明確にした際に作用対象が「製品」に広がった。
 - 開始時の指摘　二次｜増粘・ゲル化の対象が油分である具体的な説明が脱落。
-- 根拠・該当箇所　COSMILEのGEL FORMING・VISCOSITY CONTROLLING。CIR PDF7頁表1はヘクトライトと塩化ステアラルコニウムのイオン交換生成物。Elementis BENTONE 27 V PDF1頁のINCI、GENERAL INFORMATION・KEY PROPERTIESがエステル油、植物油などの増粘・ゲル化を支持。
-- 処置と再照合　処理剤の正確な名称を残し、油分に対する作用を対象原料の技術資料から復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0a53d86aa1336aa994c3799544b93a6a9ccc7cd2`。
-- [COSMILE Europe：STEARALKONIUM HECTORITE](<https://cosmileeurope.eu/inci/detail/15435/stearalkonium-hectorite/>) ／ [CIR確定報告：対象鉱物と処理剤（表1、PDF7ページ）](<https://www.cir-safety.org/sites/default/files/Hector032012FR.pdf#page=7>) ／ [Elementis：BENTONE 27 Vの成分名と植物油・エステル油への用途（PDF1ページ）](<https://www.elementis.com/typo3temp/drive_products/42_TDS_BENTONE_27_V.pdf#page=1>)
+- 根拠・該当箇所　COSMILEのGEL FORMING・VISCOSITY CONTROLLING。CIR PDF7頁表1はヘクトライトと塩化ステアラルコニウムのイオン交換生成物。Elementis BENTONE 27 V PDF1頁のINCI、GENERAL INFORMATION・KEY PROPERTIESがエステル油、植物油などの増粘・ゲル化を支持。 元のメーカーURLにはPDFを読める経路と、原料検索トップに転送される経路があり、販売元掲載の同一規格の技術資料で成分・対象油・機能を再照合。
+- 処置と再照合　処理剤の正確な名称を残し、油分に対する作用を対象原料の技術資料から復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `3d3a43a47c15eaf4ce0b32c5298761411c4cb325`。
+- [COSMILE Europe：STEARALKONIUM HECTORITE](<https://cosmileeurope.eu/inci/detail/15435/stearalkonium-hectorite/>) ／ [CIR確定報告：対象鉱物と処理剤（表1、PDF7ページ）](<https://www.cir-safety.org/sites/default/files/Hector032012FR.pdf#page=7>) ／ [Elementis技術資料（販売元掲載）：BENTONE 27 Vの成分名と各種油への用途（PDF1ページ）](<https://www.essentialingredients.com/pdf/Bentone27VTDS.pdf#page=1>)
 
 **台帳266　ステアリン酸コレステリル**　初回判定「問題なし」。
 
@@ -2545,3 +2545,5 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正4、無修正1、保留0。累計295/643、未処置348。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+追加照合（台帳247・264）　247の販売ページは商品名・価格のみを表示するため、この成分の辞書に限りメーカーのローションⅠ・注26を参照するよう訂正した。配合例欄の同一URLと統合した。264はメーカー技術資料が検索トップに転送される経路を確認し、販売元で直接読める同規格の技術資料へ差し替えた。両件とも上記の個票に反映した。再生成後の全959件比較、男女別、全検証に合格。累計は295成分のまま。
