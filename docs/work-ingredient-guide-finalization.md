@@ -1902,3 +1902,53 @@ COSMILEは化学名と香料の補助剤用途、メーカー資料5頁はCITROF
 - 対象外を今後確認する際の候補は、韓国協会の旧URL、JavaScriptやブラウザー確認に依存する出典、差し替えによりPDFのページ番号が変わる出典。今回の対象外のカードには適用していない。
 
 最終照合で台帳144の本文に、監査固定版と処置前の説明にあった化学分類「エステル」を明記した。香料の基剤と防臭処方の説明は別文のまま。最終確認コミット `63bbde668a8e0d3396d5ff8d9768977ef0a23f45`。全6検証、25成分の表示内容と全959件の範囲比較を再実行し合格。上記の処置件数・次回開始位置に変更はない。
+
+## 第4回個別記録31～50件目の差分再監査
+
+開始基点 `554470dff750b351ab0a35f73ead48fe23916073`、監査固定版 `fa73cddd47583be75a03786ac1b1daa9f88347bb`。第4回報告書の掲載順で、用途・本文・注記・出典URL・ラベル・展開辞書・生成HTML・表示リンクを比較。台帳95の保留解除を含む既処置230成分との重複はない。
+
+### 第4回の個別記録31～35件目
+
+**31. 台帳145　クマザサエキス**　監査時「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の部位・溶媒の過度な一般化は開始時に解消。外原規PDF実頁1091は当該種の葉とエタノール溶液を指定し、COSMILEの整肌と矛盾しない。前回削られた抽出溶媒の情報をこの規格に限って具体化した。
+
+[COSMILE Europe：SASA VEITCHII LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/14192/sasa-veitchii-leaf-extract/>) ／ [厚生労働省：医薬部外品のクマザサエキスの定義（PDF 1091ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1091>)
+
+今回の処置　規格内の抽出条件を補完。処置完了。
+
+**32. 台帳146　グリコーゲン**　監査時「軽微」。差分：本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の構造出典不足は解消。ZFIN掲載のChEBI定義はグルコースの分岐鎖を明示し、COSMILEは製品の保水と肌の整肌を区別する。削除された由来の説明はメーカーが製法を明示する化粧品原料に限って復元した。
+
+[COSMILE Europe：GLYCOGEN](<https://cosmileeurope.eu/inci/detail/6112/glycogen/>) ／ [ZFIN／ChEBI：グリコーゲンの分岐した構造（CHEBI:28087）](<https://www.zfin.org/action/ontology/term/CHEBI:28087>) ／ [グリコ栄養食品：化粧品用グリコーゲンの由来原料](<https://www.glico.com/nutrition/product/cosmetic/bioglycogen/>)
+
+今回の処置　由来の具体例と出典を補完。処置完了。
+
+**33. 台帳147　クリサンテルムインジクムエキス**　監査時「軽微」。差分：出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+科名の出典不足は解消。Kew MPNSのAccepted name欄でChrysanthellum indicum DC.とAsteraceaeを確認。COSMILEの整肌・抽出物、ロート公式全成分の「ブライトエフェクター」とも一致し、固有注記と表示リンクを維持した。
+
+[COSMILE Europe：CHRYSANTHELLUM INDICUM EXTRACT](<https://cosmileeurope.eu/inci/detail/3151/chrysanthellum-indicum-extract/>) ／ [Kew：クリサンテルム・インジクムの植物分類](<https://mpns.science.kew.org/mpns-portal/plantDetail?dbs=wcsCmp&plantId=3116248>) ／ [ロート製薬：登録商品の全成分と原料の呼び名](<https://www.shop.rohto.co.jp/category/skincare/159741.html?cgid=skincare>)
+
+今回の処置　無修正確定。処置完了。
+
+**34. 台帳149　クリスマムマリチマムカルス培養液**　監査時「問題なし」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+追加された大韓化粧品協会のURLは成分本文のない404画面。アスカに培養液のろ過と水分保持、メーカー発表に同名成分を保湿成分とする配合例、PlantNETに海岸での分布を確認。ろ過するものを明確にし、前回削られた傷口とカルスの関係を理研資料で補った。
+
+[アスカ：クリスマムマリチマムカルス培養液の定義と配合目的](<https://www.aska-corp.jp/askanet/NetServlet?HD_ingredientCode=5479&bn=searchIngredientDetail>) ／ [アースアンドユー：カルス培養液を保湿成分として使用した例](<https://www.a-ms2.com/cms/wp-content/uploads/2020/05/be_release_facesheet.pdf>) ／ [理化学研究所：植物の傷口にできるカルス](<https://www.riken.jp/press/2022/20221025_1/index.html>) ／ [シドニー王立植物園：原料植物の海岸での生育](<https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Crithmum~maritimum&page=nswfl>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**35. 台帳150　グリセリン脂肪酸エステル**　監査時「軽微」。差分：用途・本文・出典URL・出典ラベル・展開辞書・HTML・表示リンク。
+
+過去指摘の用途見出しはモノエステルに限定済み。追加CIR資料は引用不可と明記された意見募集稿。農水省の分類で脂肪酸の結合数を明示し、花王の化粧品用途・鎖長の異なる2例の推算水溶解度と照合した。
+
+[花王：グリセリンモノ脂肪酸エステルの用途](<https://chemical.kao.com/content/dam/sites/kao/chemical-kao-com/jpja/pdf/technology/saicm/article_05/SafetySummary_jpja_GMFAE.pdf>) ／ [農林水産省：グリセリンと脂肪酸の結合数による分類](<https://www.maff.go.jp/j/syouan/seisaku/trans_fat/t_kihon/fat_oil.html>)
+
+今回の処置　二次不具合を是正。処置完了。
+
+**チェックポイント**　区間5件すべて完了、今回5/20。第1回60/60・第2回60/60・第3回30/30・第4回35/50・第5回50/50。全体235/643、判断保留0。次は第4回個別記録36件目、台帳151「グリチルリチン酸アンモニウム」。
+
+最終確認コミット `736acfc6ae1734b7a25ed3f7f360f64e36c1d5e1`（検証した辞書・生成HTML）。ガイド再生成・照合959件、空白検査、全959カード・展開辞書の区間累計差分が是正対象に一致。処置区間の各表示項目・出典・配合例を照合した。
