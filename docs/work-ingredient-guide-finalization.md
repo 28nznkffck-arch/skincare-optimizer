@@ -2653,3 +2653,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正4、無修正1、保留0。累計305/643、未処置338。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳282〜286
+
+**台帳282　セイヨウニワトコエキス**　初回判定「重大」。
+
+- 変更履歴（`04532efe` → `4c50069f`）　初稿は花の資料だけで果実と区別。4c50069は見出しを花の例に限定して果実の資料を追加したが、国内規格上の名称範囲は調べず本文を維持。
+- 開始時の指摘　初稿｜部位を含まない和名から果実を対象外と読ませる記述。 二次不具合なし。
+- 根拠・該当箇所　外原規1710頁は同じ和名でセイヨウニワトコの花又は果実を抽出。COSMILEの花はSKIN CONDITIONING、果実はADSTRINGENT。一丸ファルコスの製品特徴・表示名称では花抽出物に化粧品用「セイヨウニワトコ花エキス」と部外品用「セイヨウニワトコエキス」を併記。
+- 処置と再照合　国内で表示名が指しうる両部位を明記し、用途を部位ごとに示した。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ecae2730fa52df09409ddb6d1b226f284d2b0420`。
+- [厚生労働省：セイヨウニワトコエキスの原料部位（外原規2021、PDF1710ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1710>) ／ [COSMILE Europe：花の抽出物・整肌用途](<https://cosmileeurope.eu/inci/detail/14125/sambucus-nigra-flower-extract/>) ／ [COSMILE Europe：果実の抽出物・収れん用途](<https://cosmileeurope.eu/inci/detail/14128/sambucus-nigra-fruit-extract/>) ／ [一丸ファルコス：花を使った原料の化粧品・医薬部外品表示名](<https://www.ichimaru.co.jp/dev/cosmetics/129>)
+
+**台帳283　セイヨウネズ果実エキス**　初回判定「軽微」。
+
+- 変更履歴（`2e7ab8f0` → `4c50069f`）　4c50069は初稿の「実」を見直しEMAを追加したが、資料にある球果を「実のような部分」とだけ記載。
+- 開始時の指摘　二次｜部位の言い換えで実際に抽出する部分が曖昧になった。
+- 根拠・該当箇所　EMAのJuniperi galbulus (pseudo-fructus) はJuniperus communisのjuniper cone berryを特定。米国森林局のJuniperus節は鱗片が合着して肉厚の球果になり、berriesと呼ばれ種子を含むと説明。COSMILEの同一原料にFRAGRANCE・SKIN CONDITIONING。
+- 処置と再照合　「実のような部分」を、種子を包む肉厚の球果と説明。着香と整肌は維持。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ecae2730fa52df09409ddb6d1b226f284d2b0420`。
+- [COSMILE Europe：JUNIPERUS COMMUNIS FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/7669/juniperus-communis-fruit-extract/>) ／ [欧州医薬品庁：セイヨウネズのジュニパー・コーンベリー（学名と部位）](<https://www.ema.europa.eu/en/medicines/herbal/juniperi-galbulus-pseudo-fructus>) ／ [米国森林局：ジュニパーベリーと呼ばれる球果の形と種子](<https://www.fs.usda.gov/nsl/Wpsm/Juniperus.pdf#page=2>)
+
+**台帳284　セスキイソステアリン酸ソルビタン**　初回判定「軽微」。
+
+- 変更履歴（`1698300f` → `eb0027a5` → `6065b193` → `4c50069f`）　eb0027aでCIRの雑誌版を重ね、6065b19はPDFの表位置を明示。4c50069で分岐の根拠を追加。組成や用途の脱落なし。
+- 開始時の指摘　二次｜同じ評価の雑誌リンクが重複し、掲載先で本文が開けない。
+- 根拠・該当箇所　外原規1719頁の主成分はイソステアリン酸とソルビタンのモノ・ジエステル。CIR表1の同一成分行は乳化用途、脂肪酸資料PDF56頁は枝分かれした炭素18の脂肪酸。日本エマルジョンSPIS-150の表示名称・特徴と主用途はクリーム、乳液等。
+- 処置と再照合　国内規格で主成分の範囲を示し、同じ評価の掲載先を整理。クリーム・乳液の配合例を追加。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ecae2730fa52df09409ddb6d1b226f284d2b0420`。
+- [厚生労働省：主成分の組成（外原規2021、PDF1719ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1719>) ／ [CIR：同一成分の定義と乳化用途（表1・PDF 11ページ）](<https://cir-safety.org/sites/default/files/sorbes122014FAR.pdf#page=11>) ／ [CIR：枝分かれしたイソステアリン酸の定義（成分表、PDF56ページ）](<https://www.cir-safety.org/sites/default/files/Fatty%20Acids.pdf#page=56>) ／ [日本エマルジョン：SPIS-150の表示名とクリーム・乳液での使用例](<https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20SPIS-150>)
+
+**台帳285　セスキオレイン酸ソルビタン**　初回判定「軽微」。
+
+- 変更履歴（`1698300f` → `eb0027a5` → `6065b193`）　初稿はソルビタンのみを挙げた。eb0027aは同じ評価の雑誌版を重ね、6065b19は表・頁を明示。
+- 開始時の指摘　初稿｜混合物のアルコール側をソルビタンだけで説明。 ／ 二次｜同じ評価の雑誌リンクが重複し、掲載先で本文が開けない。
+- 根拠・該当箇所　外原規1722頁はオレイン酸とソルビタン及びソルバイドのジ・モノエステル。CIR表1の該当行はソルビトールに由来する脱水物の混合エステルを乳化剤に分類。花王AO-15Vの製品特長は単独でW/O、親水性活性剤と組み合わせてO/W。
+- 処置と再照合　規格が含むソルバイドも示し、メーカーが説明する乳化型の使い分けを原料例として追加。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ecae2730fa52df09409ddb6d1b226f284d2b0420`。
+- [厚生労働省：オレイン酸の混合エステルの組成（外原規2021、PDF1722ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1722>) ／ [CIR：同一成分の定義と乳化用途（表1・PDF 11ページ）](<https://cir-safety.org/sites/default/files/sorbes122014FAR.pdf#page=11>) ／ [花王：レオドール AO-15V単独・他の乳化剤と組み合わせた場合の乳化型](<https://chemical.kao.com/ja/products/B0008755_ja/>)
+
+**台帳286　セタノール**　初回判定「軽微」。
+
+- 変更履歴（`049a4db9` → `4c50069f`）　4c50069は初稿の「ロウ状」を単に「固体」とし、エタノールと区別する構造根拠を追加した。
+- 開始時の指摘　二次｜原料の具体的な性状が「固体」に後退。
+- 根拠・該当箇所　外原規1727頁は主にセチルアルコール、C16、白色のろう状物質又は固体。日本化粧品技術者会「セタノール」はクリーム・乳液中の乳化安定助剤。COSMILEは粘度調整、ChEBIはエタノールの構造を記載。
+- 処置と再照合　ろう状の性状を復元し、炭素数と乳化安定助剤の役割を明確にした。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `ecae2730fa52df09409ddb6d1b226f284d2b0420`。
+- [厚生労働省：セタノールの分子式・性状（外原規2021、PDF1727ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1727>) ／ [日本化粧品技術者会：セタノールの乳化安定化とクリーム・乳液用途](<https://www.sccj-ifscc.com/library/glossary_detail/903>) ／ [COSMILE Europe：CETYL ALCOHOL](<https://cosmileeurope.eu/inci/detail/2973/cetyl-alcohol/>) ／ [欧州分子生物学研究所ChEBI：セタノールとは別のエタノールの定義](<https://www.ebi.ac.uk/chebi/CHEBI:16236>)
+
+今回の5件は是正5、無修正0、保留0。累計310/643、未処置333。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
