@@ -2904,3 +2904,49 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は是正4、無修正1、保留0。累計330/643、未処置313。
 
 全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳308〜312
+
+**台帳308　タウリン**　初回判定「軽微」。
+
+- 変更履歴（`04532efe` → `4c50069f`）　4c50069は構造分類を正しくしたが、初稿の「変わりにくいように」を「調整する」と変更し、見出しの安定化と本文の説明がずれた。
+- 開始時の指摘　二次｜緩衝と単なるpH調整の区別が抜けた。
+- 根拠・該当箇所　COSMILE TAURINEは2-aminoethanesulphonic acid、BUFFERING。ChEBIはアミノ基を持つエタンスルホン酸と定義。OECD資料PDF66頁のBuffering欄は水系のpHを狭い範囲に安定させる機能を説明。皮膚のpHへの効果は示していない。
+- 処置と再照合　「緩衝」が製品のpHの変動を抑える働きであることを復元し、含まれる二つの基を説明。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0fba350cf60cd1c3d9f2fad838f7590da4928c4c`。
+- [COSMILE Europe：TAURINE](<https://cosmileeurope.eu/inci/detail/15877/taurine/>) ／ [欧州分子生物学研究所ChEBI：タウリンの構造分類](<https://www.ebi.ac.uk/chebi/CHEBI:15891>) ／ [OECD：化粧品中の緩衝機能とpHの定義（PDF66ページ）](<https://one.oecd.org/document/ENV/CBC/MONO%282024%294/en/pdf#page=66>)
+
+**台帳309　タチジャコウソウ花/葉エキス**　初回判定「問題なし」。
+
+- 変更履歴（`80954f3e`）　初稿以来、個別解説・用途・出典・注記に変更なし。大根の個別照合記録と対象INCI・用途が一致。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　COSMILE THYMUS VULGARIS FLOWER/LEAF EXTRACTはCommon Thymeの花・葉の溶媒抽出物、FRAGRANCEとSKIN CONDITIONING。一丸ファルコスのエコファーム タイム Bでも同じ和名・INCIを確認。
+- 処置と再照合　無修正。花と葉、着香と整肌の両方を確認。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0fba350cf60cd1c3d9f2fad838f7590da4928c4c`。
+- [COSMILE Europe：THYMUS VULGARIS FLOWER LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/16168/thymus-vulgaris-flower-leaf-extract/>)
+
+**台帳310　タチバナ果皮エキス**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `4c50069f`）　4c50069は保湿を化粧水の例に限定して日油・三粧を追加。部位・精油との区別は維持。旧クラブと三粧の直リンクは通常の直接取得で本文に到達できず、三粧は検索経由で商品名と本文を確認できた。
+- 開始時の指摘　到達｜用途の旧公式通販リンクが不安定で、化粧水の記述を直接照合しづらい。 二次不具合なし。
+- 根拠・該当箇所　日油のチンピエキス資料PDF2頁はCitrus tachibanaの果皮をBG水溶液で抽出。プロメロッソの公式商品説明は三つの植物由来保湿成分と、全成分のタチバナ果皮エキスを明記。販売店の商品説明でも照合。コーセー発表資料PDF3頁の雪肌精 エッセンス ソープ※1はタチバナ果皮エキス（保湿）。
+- 処置と再照合　抽出溶媒と、化粧水・登録石けんでの保湿用途を具体化。精油との違いは製法・原料の違いとして残した。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0fba350cf60cd1c3d9f2fad838f7590da4928c4c`。
+- [日油：タチバナ果皮エキスの学名・使用部位・抽出（PDF2ページ）](<https://www.nof.co.jp/files/product/catalog/kobetsu/CHINPI.pdf#page=2>) ／ [プロメ・ロッソ：保湿用の植物エキスと化粧水の全成分表示](<https://aer-eiki.jp/1_1.html>) ／ [コーセー：雪肌精 エッセンス ソープの保湿成分（PDF3ページ・※1）](<https://prtimes.jp/a/?c=41232&f=d41232-436-aee10c531cb12ec82b616ade5e96c156.pdf&r=436#page=3>)
+
+**台帳311　タベブイアインペチギノサ樹皮エキス**　初回判定「軽微」。
+
+- 変更履歴（`90af6b44` → `4c50069f`）　4c50069は学名出典を追加した際に初稿の「パウダルコ」を削除。通称の範囲を示せば保持可能だった。
+- 開始時の指摘　二次｜根拠を補って残せる別名を削除。
+- 根拠・該当箇所　COSMILEはTabebuia impetiginosaの樹皮抽出物に整肌用途、Pink Ipê等の通称。Kewは当該名をHandroanthus impetiginosusの異名とし、MPNSのpau d’arco一覧には同種の樹皮と別種も掲載。通称を使って他種の用途を流用していない。
+- 処置と再照合　樹木の現行学名と、複数種で使われる通称パウダルコを区別し、削除されていた呼び名を復元。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0fba350cf60cd1c3d9f2fad838f7590da4928c4c`。
+- [COSMILE Europe：TABEBUIA IMPETIGINOSA BARK EXTRACT](<https://cosmileeurope.eu/inci/detail/15796/tabebuia-impetiginosa-bark-extract/>) ／ [英国キュー王立植物園：現在の学名とTabebuia impetiginosaの対応](<https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:117330-2>) ／ [英国キュー王立植物園：pau d’arcoが指す樹種と部位](<https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=pau+d%27arco>)
+
+**台帳312　ダマスクバラ花水**　初回判定「問題なし」。
+
+- 変更履歴（`04532efe` → `4c50069f`）　4c50069は蒸留の説明と油・水を区別する資料を追加。以前の有用な情報は維持された。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　COSMILEの花・水蒸気蒸留、FRAGRANCEとSKIN CONDITIONINGを確認。CIR確定報告PDF14頁表1のFlower Waterは花の水蒸気蒸留物の水溶液、Flower Oilは精油。配合例の花王公式「エビータ ビューティホイップソープ」商品特長はローズ水（ダマスクバラ花水）を保湿成分に列挙。
+- 処置と再照合　原料の定義と二用途は妥当。新規補完として蒸留の水性部分と、登録商品の保湿用途を具体化。 登録商品に特有の保湿目的はメーカーの配合例に限定した。 用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `0fba350cf60cd1c3d9f2fad838f7590da4928c4c`。
+- [COSMILE Europe：ROSA DAMASCENA FLOWER WATER](<https://cosmileeurope.eu/inci/detail/13810/rosa-damascena-flower-water/>) ／ [CIR確定報告：精油と芳香水を区別する定義（表1、PDF14ページ）](<https://cir-safety.org/sites/default/files/FR_RosaDamascena_032022.pdf#page=14>)
+
+今回の5件は是正4、無修正1、保留0。累計335/643、未処置308。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
