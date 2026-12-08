@@ -2603,3 +2603,53 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 250・254・256は、削除された主張そのものを対象とする追加調査で見つかった直接資料を反映し、各個票の最終確認コミットを更新した。254の閉塞用途は初稿で引用されていたCIR報告の誌面36頁に明記されており、これを外した過去の判断を訂正した。
 
 開始時点と最終時点で全959成分の展開辞書・生成カードとも差分は22成分のみ。対象外934成分と対象内無修正3成分は同一。女性全展開900中21、男性全展開464中7の更新はすべて対象内。選択肢に絞った女性888・男性386の順序も一致。カード順、カード外HTML、既存アンカー、商品別の表示名・配合例ラベルとリンクは維持。対象25カードの出典URL重複は0。既存の配合例とその成分欄を照合し、247の販売ページは公式の成分記載に訂正済み。
+
+## 未監査成分の初回監査　277番からの25成分
+
+開始時のブランチ先端は `7a2a97fa3d9747a0009ad4f8ece094db6782cbbf`。調査台帳643行と処置完了300件を番号・名称で照合した。277〜302番のうち、処置済み291番を除く25成分を対象とする。初回判定は今回の開始版についてのもの。Git履歴と大根の個別照合記録を読み、解消済みの問題と今回発見した問題を区別した。
+
+### 未監査成分の初回監査　台帳277〜281
+
+**台帳277　ステアロイルメチルタウリンナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿は油汚れがすすぎ水になじむ説明があった。4c50069でNa塩を補った際に「すすぎやすくする」だけに簡略化した。
+- 開始時の指摘　二次｜油汚れと水を結び付けて洗い流す説明が脱落。
+- 根拠・該当箇所　COSMILEのSubstance informationに親水性のN-メチルタウリン部分、親油性の脂肪酸部分とアミド結合。CLEANSING・FOAMINGおよび洗浄の説明。CIR PDF11頁表1の同一成分行はステアリン酸アミドのNa塩、洗浄用途。外原規1693頁の和名と登録表示も一致。
+- 処置と再照合　脂質をすすぎの水に移しやすくする仕組みを復元し、アミド結合とナトリウム塩を明記。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `2f7b9647aca20f9026403197f1f443c2d0810ac5`。
+- [COSMILE Europe：SODIUM METHYL STEAROYL TAURATE](<https://cosmileeurope.eu/inci/detail/14939/sodium-methyl-stearoyl-taurate/>) ／ [CIR確定報告：ステアロイルメチルタウリンナトリウムの定義・構造（表1、PDF11ページ）](<https://www.cir-safety.org/sites/default/files/taurat122015FR.pdf#page=11>)
+
+**台帳278　スピルリナプラテンシスエキス**　初回判定「軽微」。
+
+- 変更履歴（`80954f3e` → `4c50069f`）　4c50069で食品との曖昧な比較を全細胞粉末と明確にし、根拠を追加した。PDFは検索経由で読めたが直接取得に失敗し、現行HTMLでも同文を確認。
+- 開始時の指摘　到達｜粉末の一次資料PDFは経路により開けない。 二次不具合なし。
+- 根拠・該当箇所　TGA Compositional guidelineのSynonym、DefinitionにSpirulina platensis、光合成するらせん状の藍藻、全細胞の乾燥粉末。COSMILEのType of preparationは溶媒抽出、機能はSKIN PROTECTING。TGAの粉末規格に化粧品の用途を帰していない。
+- 処置と再照合　比較対象の粉末と化粧品用抽出物の違いを残し、同じ規制当局のHTML本文に更新。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `2f7b9647aca20f9026403197f1f443c2d0810ac5`。
+- [COSMILE Europe：SPIRULINA PLATENSIS EXTRACT](<https://cosmileeurope.eu/inci/detail/15409/spirulina-platensis-extract/>) ／ [オーストラリアTGA：藍藻の学名・形状と、全細胞から作る粉末の定義](<https://www.tga.gov.au/resources/resources/compositional-guidelines/arthrospira-platensis>)
+
+**台帳279　スフィンゴモナスエキス**　初回判定「軽微」。
+
+- 変更履歴（`6ee78d80` → `4c50069f`）　初稿にあった生菌との区別を4c50069で維持し、由来を明確化したが、本文冒頭と末尾で発酵物の抽出を繰り返した。別の混合ジェルの表示対応資料はビオセラG資料とも重なる。
+- 開始時の指摘　二次｜発酵物を抽出したことを本文で二度説明。
+- 根拠・該当箇所　コープ化粧品は発酵由来原料を保湿目的と説明。大日本化成ビオセラG資料1頁はスフィンゴ糖脂質を含む混合原料、2頁は抽出物の和名・INCIとグリセリン等を別記。JP2010208950Aの説明は菌体由来スフィンゴ糖脂質・リン脂質の例。COSMILEは同じINCIのEMULSION STABILISINGを掲載。メーカーの混合原料の保湿試験結果を抽出物単独の効果にしていない。
+- 処置と再照合　抽出物の説明を一度にまとめ、保湿用途の原料に含まれる脂質を例示。処方中の役割も補足。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `2f7b9647aca20f9026403197f1f443c2d0810ac5`。
+- [日本生活協同組合連合会：スフィンゴモナスエキスの配合目的](<https://www.co-op.ne.jp/cosmetics/element/detail.html?CD=8003211>) ／ [大日本化成：ビオセラGに含まれる脂質と表示名（PDF1〜2ページ）](<https://www.dainihonkasei.com/products/pdf/biosera-qd-g.pdf#page=1>) ／ [COSMILE Europe：発酵抽出物の区分と乳化安定用途](<https://cosmileeurope.eu/inci/detail/15387/sphingomonas-ferment-extract/>) ／ [特許JP2010208950A：スフィンゴ糖脂質とリン脂質を含む菌体抽出原料の例](<https://patents.google.com/patent/JP2010208950A/ja>)
+
+**台帳280　スルホコハク酸セテアリル二ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　4c50069でナトリウム塩を明記したが、初稿の混合物という由来と油汚れをすすぎやすくする作用の説明を落とした。
+- 開始時の指摘　二次｜原料アルコールが混合物であることと洗浄の具体例が脱落。
+- 根拠・該当箇所　COSMILEではCetearylをセチル／ステアリルアルコールの混合物に由来するC16・18の鎖と説明し、CLEANSING、FOAMING、EMULSIFYING、FOAM BOOSTINGを掲げる。CIR公開資料PDF23頁のDisodium Cetearyl Sulfosuccinate行は、セテアリルアルコールとスルホコハク酸のハーフエステルの二ナトリウム塩。同表のCetylは別行。
+- 処置と再照合　由来する混合アルコールと二ナトリウム塩を明示。洗浄・起泡・乳化が何をするかを具体化。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `2f7b9647aca20f9026403197f1f443c2d0810ac5`。
+- [COSMILE Europe：DISODIUM CETEARYL SULFOSUCCINATE](<https://cosmileeurope.eu/inci/detail/4909/disodium-cetearyl-sulfosuccinate/>) ／ [CIR再審議資料：混合アルコールのモノエステル・二ナトリウム塩と各用途（PDF23ページ）](<https://www.cir-safety.org/sites/default/files/Sulfosuccinates_RR.pdf#page=23>)
+
+**台帳281　セイヨウシロヤナギ樹皮エキス**　初回判定「問題なし」。
+
+- 変更履歴（`2e7ab8f0` → `4c50069f`）　4c50069ではサリチル酸そのものの出典を追加。初稿の原料部位、二つの用途、区別の説明は維持された。
+- 開始時の指摘　0件。 二次不具合なし。
+- 根拠・該当箇所　COSMILEのSALIX ALBA BARK EXTRACTはWhite Willow、部位Bark、溶媒抽出、SKIN CONDITIONINGとADSTRINGENT。別資料SALICYLIC ACIDはo-Hydroxybenzoic Acid。抽出物中のサリチル酸の有無や量、角質を除く効果は本文で断定していない。
+- 処置と再照合　無修正。樹皮の抽出物と単一成分のサリチル酸との違い、整肌・収れんの用途を維持。  用途・本文・注記と下記資料を再照合し、カード表示とリンクを検証。処置完了。最終確認 `2f7b9647aca20f9026403197f1f443c2d0810ac5`。
+- [COSMILE Europe：SALIX ALBA BARK EXTRACT](<https://cosmileeurope.eu/inci/detail/14080/salix-alba-bark-extract/>) ／ [COSMILE Europe：別成分としてのサリチル酸の定義](<https://cosmileeurope.eu/inci/detail/14076/salicylic-acid/>)
+
+今回の5件は是正4、無修正1、保留0。累計305/643、未処置338。
+
+全959件の展開辞書とカードを開始基点と比較。男女別の展開、並び順、カード外HTML、表示欄・出典ラベル・URLを照合。差分はここまでの是正対象のみ。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
