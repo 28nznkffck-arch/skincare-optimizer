@@ -3116,3 +3116,55 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 開始版と最終確認版の全959件の展開辞書・生成カードを機械比較した。いずれも差分は是正・補完22件のみで、対象外934件と無修正3件は一致。女性版は展開900件中22件、男性版は464件中8件が変更。選択可能な女性888件・男性386件でも変更対象は同じで、選択順、カード順、ID・旧アンカー、カード外HTML、生成索引は不変。対象25件の見出し・用途・本文・注記、出典ラベルとリンク計132件を展開辞書と両カタログに照合し、カード内のURL重複は0件。うち配合例44件の表示とリンクは維持した。変更ファイルは辞書・生成HTML・本台帳の3件。
 
 累計処置完了350/643、判断保留0、未処置293成分。次回は台帳330番「テトラ(カプリル/カプリン酸)ペンタエリスリチル」から未処置を選定する。
+
+## 未監査成分の初回監査　330番からの25成分
+
+開始版 `e5ce4d188780a31656baa005bc36311151e724ee`。調査台帳643件と処置済み350件を番号・名称で突合。330〜354番の25件はすべて未処置。初回判定はこの開始版を対象に、初稿からの生成カードの推移、辞書、大根の主張別記録、参照先の本文を照合した。処置完了後の検証はWorkの自己検証で、独立再検証は未実施。
+
+### 未監査成分の初回監査　台帳330〜334
+
+確認日 2026-12-12。区間開始版 `e5ce4d188780a31656baa005bc36311151e724ee`。
+
+**台帳330　テトラ(カプリル/カプリン酸)ペンタエリスリチル**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `eb0027a5` → `4c50069f`）　初稿の用途と本文は不変。eb0027a5で配合例の重複を解消し、4c50069fで構造出典を追加。
+- 開始時の指摘　二次｜4c50069fで「CIR確定報告」とした[旧PDF](<https://www.cir-safety.org/sites/default/files/120_final_penttet.pdf#page=38>)は審議資料。
+- 根拠・該当箇所　旧PDF38頁には引用不可の表示。2012年8月23日の確定版表1のCAS 68441-68-9行はカプリル酸・カプリン酸の混合物を使うテトラエステルで、閉塞と非水系増粘を記載。CosIngで閉塞の対象、COSMILEで柔軟用途を確認。アベンヌのリペアミルクとバリアクリームの全成分に同じ表示。
+- 処置と再照合　確定版に変更し、結合数と2種類の脂肪酸、肌と処方への用途を具体化。生成カードと根拠を再照合し、処置完了。最終確認 `fd190bfcb55f5860146ae3abf9efd1bb07ee92f8`。
+- [COSMILE Europe：PENTAERYTHRITYL TETRACAPRYLATE TETRACAPRATE](<https://cosmileeurope.eu/inci/detail/17697/pentaerythrityl-tetracaprylate-tetracaprate/>) ／ [CIR確定報告：脂肪酸の組み合わせと用途（表1、PDF10ページ）](<https://cir-safety.org/sites/default/files/Pentae122011FINAL%20for%20posting.pdf#page=10>) ／ [欧州委員会CosIng：肌表面の水分蒸発を抑える用途（PDF3ページ）](<https://api.tech.ec.europa.eu/cosing20/1.0/api/functions/export-pdf#page=3>)
+
+**台帳331　テトライソステアリン酸ソルベス-30**　初回判定「軽微」。
+
+- 変更履歴（`2a9a3650` → `eb0027a5` → `4c50069f`）　重複リンク整理後、4c50069fが日油の例に限定し構造資料を追加。
+- 開始時の指摘　二次｜乳化の説明が抜け、初稿にあったすすぎやすさの理由が油膜感の説明だけになった。
+- 根拠・該当箇所　日油の用途欄と総合カタログ50頁はST-30ISのすすぎ時の微細な乳化滴と油膜感を説明。CIR表1は6か所の付加数の合計が平均30で乳化用途。韓国化粧品協会8878の定義とも一致するが直接取得時にエラー画面があり確定報告へ集約。ティスの成分欄はソルベス-30。
+- 処置と再照合　平均の対象と、乳化して流れやすくなる過程を復元した。生成カードと根拠を再照合し、処置完了。最終確認 `fd190bfcb55f5860146ae3abf9efd1bb07ee92f8`。
+- [日油：ユニオックス ST-30IS](<https://www.nof.co.jp/contents/cosmeticlounge/material/unioxst30is.html>) ／ [日油：ユニオックス ST-30ISのすすぎ時の乳化と洗い上がり（PDF50ページ）](<https://www.nof.co.jp/files/product/catalog/sogo/AA0029.pdf#page=50>) ／ [CIR確定報告：Sorbeth-30 Tetraisostearateの構造と乳化用途（表1、PDF23ページ）](<https://www.cir-safety.org/sites/default/files/PSorba_062015_FR_0.pdf#page=23>)
+
+**台帳332　テトライソステアリン酸ペンタエリトリット**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `eb0027a5` → `4c50069f`）　重複リンクの整理後、4c50069fでテトラエステルと分岐の出典を追加。本文の欠落なし。
+- 開始時の指摘　二次｜分岐の根拠として追加された[CIR資料](<https://www.cir-safety.org/sites/default/files/Fatty%20Acids.pdf#page=56>)が審議用の草案。
+- 根拠・該当箇所　旧資料56頁の定義は分岐を支持するが表紙はDraft Final Report。外原規1865頁の別名と定義、韓国化粧品協会3628、CIR確定版表1の同一エステル行を照合。分岐は高級アルコール工業の原料例で確認。COSMILEは柔軟・乳化等を記載。ルシードとギャツビーの薬用乳液の成分欄はいずれもペンタエリトリット表記。
+- 処置と再照合　国内規格と確定資料に変更。肌の水分を保つ働きと乳化用途を補足。生成カードと根拠を再照合し、処置完了。最終確認 `fd190bfcb55f5860146ae3abf9efd1bb07ee92f8`。
+- [COSMILE Europe：PENTAERYTHRITYL TETRAISOSTEARATE](<https://cosmileeurope.eu/inci/detail/11374/pentaerythrityl-tetraisostearate/>) ／ [厚生労働省：テトライソステアリン酸ペンタエリトリットの定義と別名（外原規2021、PDF1865ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1865>) ／ [高級アルコール工業：分岐したイソステアリン酸の原料例](<https://www.kak.co.jp/product/liquid_higher_fatty_acid_liquid_higher_alcohol/item_83>) ／ [CIR確定報告：Pentaerythrityl Tetraisostearateの用途（表1、PDF11ページ）](<https://cir-safety.org/sites/default/files/Pentae122011FINAL%20for%20posting.pdf#page=11>) ／ [欧州委員会CosIng：肌表面の水分蒸発を抑える用途（PDF3ページ）](<https://api.tech.ec.europa.eu/cosing20/1.0/api/functions/export-pdf#page=3>)
+
+**台帳333　テトライソブタン**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `eb0027a5` → `4c50069f`）　eb0027a5で同一リンクを整理。4c50069fで特許の候補に限定し、噴射剤の資料を追加。
+- 開始時の指摘　二次｜候補と実配合の区別は適切だが、初稿のクリームの例まで削除し、候補を示す出典のラベルだけが「使用例」のまま残った。
+- 根拠・該当箇所　特開2021-172607の炭化水素油の列挙と特開2023-40098の処方例1・2の配合表を区別。COSMILEのISOBUTANEはPROPELLANT。アクアレーベルのジェルクリームとHAKUの全成分でテトライソブタンの表示を確認した。
+- 処置と再照合　候補の資料は日本語の該当公報にし、具体的な処方例と噴射剤の区別を記載。生成カードと根拠を再照合し、処置完了。最終確認 `fd190bfcb55f5860146ae3abf9efd1bb07ee92f8`。
+- [特開2021-172607：肌用組成物に使用できる炭化水素油の候補](<https://patents.google.com/patent/JP2021172607A/ja>) ／ [特開2023-40098：日焼け止めクリームと乳液の配合表（処方例1・2）](<https://patents.google.com/patent/JP2023040098A/ja>) ／ [COSMILE Europe：区別するイソブタンの噴射剤用途](<https://cosmileeurope.eu/inci/detail/7363/isobutane/>)
+
+**台帳334　テトラオレイン酸ポリオキシエチレンソルビット**　初回判定「軽微」。
+
+- 変更履歴（`2a9a3650` → `eb0027a5` → `4c50069f`）　初稿のすすぎ用途を4c50069fで乳化とクレンジング処方例に限定。4と60の資料を追加したが、30の用途が追いにくい。
+- 開始時の指摘　二次｜選択上まとめた表示名と、参考にした4・60の規格との違いが汎用注記から分からない。
+- 根拠・該当箇所　外原規1868頁でテトラエステル、CIR表1と花王レオドール430Vで30の乳化用途を確認。特開2006-306780の配合成分（1）はレオドール430。現行430Vとは品名を区別した。COSMILEの4・60は別規格。ビオレ2品はともにソルベス-30。
+- 処置と再照合　実際の選択名と付加数を明記。30の乳化・処方の直接資料を採用。331のすすぎ試験は転用しなかった。生成カードと根拠を再照合し、処置完了。最終確認 `fd190bfcb55f5860146ae3abf9efd1bb07ee92f8`。
+- [厚生労働省：テトラオレイン酸ポリオキシエチレンソルビットの定義（外原規2021、PDF1868ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=1868>) ／ [CIR確定報告：Sorbeth-30 Tetraoleateの構造と乳化用途（表1、PDF25ページ）](<https://www.cir-safety.org/sites/default/files/PSorba_062015_FR_0.pdf#page=25>) ／ [花王：レオドール430Vの化粧品・部外品の表示名と乳化用途](<https://chemical.kao.com/ja/products/B0012244_ja/>) ／ [特許JP2006306780A：同じテトラオレイン酸POEソルビットのクレンジング処方例](<https://patents.google.com/patent/JP2006306780A/ja>) ／ [日油：付加数30・40・60の原料と表示名（PDF17ページ）](<https://www.nof.co.jp/files/product/catalog/sogo/AA0029.pdf#page=17>)
+
+今回の5件は問題なし0・軽微5・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計355/643、未処置288。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は330・331・332・333・334のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
