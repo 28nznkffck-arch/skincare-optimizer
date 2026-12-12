@@ -4031,3 +4031,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計435/643、未処置208。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は414・415・416・417・418のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳419〜423（419・420・421・422・423）
+
+確認日 2026-12-13。区間開始版 `930db5620bb7c597359bfe425f78a44067190c93`。
+
+**台帳419　ヒラマメ種子エキス**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `eb0027a5`）　初稿からの別名と使用部位を、和名と英名の両方で確認。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　日本豆類協会のレンズまめの項で平たい形、ひらまめとlentilという呼称を確認。COSMILEで種子、溶媒抽出、外部の影響から肌を守る用途に対応。アベンヌのミルキージェルに同名の表示がある。
+- 処置と再照合　情報補完のみ。和名の由来を補い、皮膚保護の意味を具体化。生成カードと根拠を再照合し、処置完了。最終確認 `cb3378baedda0115dbf79b3911b108c4187e4ab8`。
+- [COSMILE Europe：LENS ESCULENTA SEED EXTRACT](<https://cosmileeurope.eu/inci/detail/8217/lens-esculenta-seed-extract/>) ／ [日本豆類協会：レンズ豆の形とヒラマメの別名](<https://www.mame.or.jp/syurui/feature/syurui_14.html>)
+
+**台帳420　ビルベリー果実エキス**　初回判定「問題なし」。
+
+- 変更履歴（`04532efe` → `eb0027a5` → `4c50069f`）　同種の葉を使う原料の出典が追加されている。植物の通称と分類を区別して照合。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの果実の項にEuropean Blueberry、果肉の溶媒抽出と整肌、別項に同じ植物の葉の抽出物。日本メディカルハーブ協会の植物学の説明でVaccinium myrtillusとブルーベリー類が同属と確認。テックスメックスの成分欄は果実エキス。
+- 処置と再照合　情報補完のみ。ブルーベリーとの関係を同属と明確にし、果肉を使う例を示した。生成カードと根拠を再照合し、処置完了。最終確認 `cb3378baedda0115dbf79b3911b108c4187e4ab8`。
+- [COSMILE Europe：VACCINIUM MYRTILLUS FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/16782/vaccinium-myrtillus-fruit-extract/>) ／ [COSMILE Europe：同じ植物の葉エキスは別の使用部位](<https://cosmileeurope.eu/inci/detail/16786/vaccinium-myrtillus-leaf-extract/>) ／ [日本メディカルハーブ協会：ビルベリーの学名とブルーベリーとの関係](<https://www.medicalherb.or.jp/archives/4608?PageSpeed=noscript>)
+
+**台帳421　ビルベリー葉エキス**　初回判定「問題なし」。
+
+- 変更履歴（`04532efe` → `4c50069f`）　初稿の抽出成分の差に関する断定は、使用部位の違いに修正済み。抽出条件をそろえた比較データは両項にない。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの葉の項で部位、溶媒抽出、ADSTRINGENTとSKIN CONDITIONINGを確認。果実の項は果肉。50の恵の2品は葉エキスの表示。
+- 処置と再照合　無修正。現在の比較は根拠のある部位に限られており、収れんの意味も本文で説明されている。生成カードと根拠を再照合し、処置完了。最終確認 `cb3378baedda0115dbf79b3911b108c4187e4ab8`。
+- [COSMILE Europe：VACCINIUM MYRTILLUS LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/16786/vaccinium-myrtillus-leaf-extract/>) ／ [COSMILE Europe：同じ植物の果実を使うエキス](<https://cosmileeurope.eu/inci/detail/16782/vaccinium-myrtillus-fruit-extract/>)
+
+**台帳422　ピログルタミン酸イソステアリン酸ポリオキシエチレン水添ヒマシ油**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `eb0027a5` → `6065b193` → `4c50069f`）　PEG-40とPEG-60の表示を区別した注記がある。水添と硬化の表記、規格と銘柄、可溶化の意味を確認。
+- 開始時の指摘　二次｜4c50069fで構成を補った際、ポリオキシエチレン鎖が水になじむ部分であるという説明が抜けた。
+- 根拠・該当箇所　外原規2267頁の主成分はジエステル。油化学誌391頁はポリオキシエチレン鎖の親水性、花王のQ&Aは可溶化剤の働きを説明。日本エマルジョンのCPI-40と60の規格コードはともに502118で化粧品表示は別。不二化成の40とニベアメンの表示が対応し、両カタログ中で確認したのは40のみ。
+- 処置と再照合　親水性を復元し、油性成分の可溶化を説明。規格上の結合と、登録商品の表示例を明示し、混ぜられる量や採用品の銘柄は特定しない。生成カードと根拠を再照合し、処置完了。最終確認 `cb3378baedda0115dbf79b3911b108c4187e4ab8`。
+- [厚生労働省：ピログルタミン酸イソステアリン酸ポリオキシエチレン硬化ヒマシ油の定義（外原規2021、PDF2267ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=2267>) ／ [日本エマルジョン：PYROTER CPI-40の規格と可溶化用途](<https://www.nihon-emulsion.co.jp/products/detail/PYROTER%20CPI-40>) ／ [日本エマルジョン：同じ医薬部外品規格名の別品種PYROTER CPI-60](<https://www.nihon-emulsion.co.jp/products/detail/PYROTER%20CPI-60>) ／ [不二化成 PCAイソステアリン酸PEG-40水添ヒマシ油](<https://fuji-kasei-database.com/materials/00996/>) ／ [油化学：ポリオキシエチレン鎖と親水性（391頁、PDF1ページ）](<https://www.jstage.jst.go.jp/article/jos1956/6/7/6_7_391/_pdf/-char/en#page=1>) ／ [花王：化粧水で可溶化剤が果たす役割](<https://www.kao.com/jp/cosmetics_qa/detail/18109/>)
+
+**台帳423　ピロリドンカルボン酸**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `eb0027a5` → `4c50069f`）　別名と保湿目的を確認。PCAとそのナトリウム塩の物性を混同しないよう、酸自体を扱う資料を照合。
+- 開始時の指摘　二次｜4c50069fで保水の対象を分けた際に、水分を引きつけて保つ性質の説明まで削られた。
+- 根拠・該当箇所　COSMILEはPCAの別名、製品中の保水と肌への保湿を記載。総説Natural products in cosmeticsの図14に続くPCAの記述で天然保湿因子と吸湿性を確認。東京化成工業G0061の物性欄でDL体は水に可溶。アクアレーベルの2品はPCA表記。
+- 処置と再照合　肌に存在する成分であることと水分を保つ性質を補い、水溶性は確認できたDL体の例とした。生成カードと根拠を再照合し、処置完了。最終確認 `cb3378baedda0115dbf79b3911b108c4187e4ab8`。
+- [COSMILE Europe：PCA](<https://cosmileeurope.eu/inci/detail/10309/pca/>) ／ [総説 Natural products in cosmetics：角層の天然保湿因子とPCAの吸湿性（図14の説明）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9702281/>) ／ [東京化成工業：DL-ピログルタミン酸の水への溶解性](<https://www.tcichemicals.com/JP/ja/p/G0061>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計440/643、未処置203。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は419・420・422・423のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
