@@ -3983,3 +3983,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計430/643、未処置213。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は410・411・412・413のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳414〜418（414・415・416・417・418）
+
+確認日 2026-12-13。区間開始版 `9f64a7b8642b74dec074a832a1bddb239ef56268`。
+
+**台帳414　ピバリン酸イソデシル**　初回判定「軽微」。
+
+- 変更履歴（`8cfe16b3` → `eb0027a5` → `4c50069f`）　初稿の使用感と顔料分散について、個々の原料の特徴として限定したことは妥当。
+- 開始時の指摘　二次｜外原規を明示した際、エステルを主成分とする規格上の限定が抜けている。
+- 根拠・該当箇所　厚生労働省の外原規2223頁で「主として」の限定と無色の液であることを確認。不二化成のネオライト100Pの欄には医薬部外品と化粧品の両表示名、軽くドライな感触と顔料分散性がある。HAKUはピバリン酸イソデシル表記。
+- 処置と再照合　規格上の組成と性状を明示し、同じ原料の表示名を併記。粉を均一に散らす用途を具体化。生成カードと根拠を再照合し、処置完了。最終確認 `76275c9917c8eae3bf948a70ac8e224fe4e978cc`。
+- [厚生労働省：ピバリン酸イソデシルの定義と性状（外原規、PDF2223ページ）](<https://www.mhlw.go.jp/content/001455270.pdf#page=2223>) ／ [不二化成：ネオライト100Pの表示名称と用途](<https://fuji-kasei-database.com/materials/00347/>)
+
+**台帳415　ビブリオアルギノリチクス培養液**　初回判定「軽微」。
+
+- 変更履歴（`6ee78d80` → `4c50069f`）　保湿用途を配合例とした修正を確認。生菌の有無の注意と原料の定義を分けて再調査。
+- 開始時の指摘　初稿｜微生物由来の液体とだけ説明し、表示名称が培養液のろ液を指すことと、その定義の根拠が抜けている。二次不具合なし。
+- 根拠・該当箇所　Beaker mediaの表示名称561791の定義とINCIは培養液のろ液。COSMILEの同一INCIに整肌。全薬の美容乳液は保湿成分欄と全成分に、オバジは成分欄に同名を表示。
+- 処置と再照合　ろ液であることを明示し、整肌と保湿の配合例を区別。生菌の有無は断定していない。生成カードと根拠を再照合し、処置完了。最終確認 `76275c9917c8eae3bf948a70ac8e224fe4e978cc`。
+- [Beaker media：ビブリオアルギノリチクス培養液の表示名称とろ液の定義（561791）](<https://beaker.media/jsln_ingredients/561791>) ／ [COSMILE Europe：VIBRIO ALGINOLYTICUS FERMENT FILTRATE](<https://cosmileeurope.eu/inci/detail/16852/vibrio-alginolyticus-ferment-filtrate/>) ／ [全薬グループ：保湿成分としての配合例](<https://www.zenyaku.co.jp/product/detail/geleerich_lueur_em.html>)
+
+**台帳416　ヒマシ油**　初回判定「軽微」。
+
+- 変更履歴（`d56ebf6a` → `eb0027a5` → `6065b193` → `4c50069f`）　別成分の水添ヒマシ油の機能を転用していないか、元の報告の用途欄を再確認。
+- 開始時の指摘　二次｜6065b193で整肌に置き換え、ヒマシ油自体の水分蒸発を抑える用途が脱落した。 ／ 二次｜4c50069fで種子を搾る工程とクリームの配合例を削った。
+- 根拠・該当箇所　外原規2247頁でトウゴマ種子の圧搾を、JECFAの定義でリシノレイン酸のトリグリセリドを確認。CIR確定報告6頁は未水添の種子油にも閉塞性を明記。DermNetのOcclusivesが油膜と蒸発抑制の説明に対応。COSMILEは整肌とクリームの例。エリクシールのクリームではヒマシ油と硬化ヒマシ油の誘導体は別記。
+- 処置と再照合　搾油とクリームの例を復元。脂肪酸が結合している形と肌表面の油膜の働きを補い、CIRの抄録を本文の該当ページに変更。生成カードと根拠を再照合し、処置完了。最終確認 `76275c9917c8eae3bf948a70ac8e224fe4e978cc`。
+- [厚生労働省：ヒマシ油の植物名・部位と圧搾（外原規2021、PDF2247ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=2247>) ／ [FAO／WHO合同専門家委員会：ヒマシ油の種子由来と主な脂肪酸の定義](<https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-120.pdf#page=1>) ／ [COSMILE Europe：ヒマシの種子油の整肌用途](<https://cosmileeurope.eu/inci/detail/13770/ricinus-communis-seed-oil/>) ／ [CIR確定報告：ヒマシ油と水添ヒマシ油それぞれの閉塞性（PDF6ページ）](<https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6>) ／ [DermNet：肌の表面の油膜と水分蒸発の抑制（Occlusives）](<https://dermnetnz.org/topics/emollients-and-moisturisers>)
+
+**台帳417　ヒマシ油脂肪酸**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `eb0027a5` → `4c50069f`）　この項目でまとめているナトリウム塩とカリウム塩の表示を、元の脂肪酸と分けて照合。
+- 開始時の指摘　二次｜4c50069fで塩の洗浄用途だけが残り、石けんで油汚れをすすぎやすくする働きが消えた。
+- 根拠・該当箇所　JECFAのヒマシ油の定義、欧州委員会320頁のPOTASSIUM CASTORATE、COSMILE両塩の洗浄欄と石けんでの界面活性剤の説明を確認。ホネケーキのルビーレッドにヒマシ脂肪酸Na、エメラルドにヒマシ油脂肪酸Kと表示。
+- 処置と再照合　二つの表示名と塩の対応を読みやすくし、洗浄用の界面活性剤の働きを復元。生成カードと根拠を再照合し、処置完了。最終確認 `76275c9917c8eae3bf948a70ac8e224fe4e978cc`。
+- [COSMILE Europe：ヒマシ油脂肪酸ナトリウムの用途](<https://cosmileeurope.eu/inci/detail/14668/sodium-castorate/>) ／ [欧州委員会：ヒマシ油脂肪酸カリウムの定義・用途](<https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out123cm_en.pdf#page=320>) ／ [COSMILE Europe：ヒマシ油脂肪酸カリウム塩の洗浄用途](<https://cosmileeurope.eu/fr/inci/ingredient/12637/potassium-castorate/>) ／ [FAO／WHO合同専門家委員会：元のヒマシ油の脂肪酸構成の定義](<https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-120.pdf#page=1>)
+
+**台帳418　ヒメフウロエキス**　初回判定「問題なし」。
+
+- 変更履歴（`90af6b44` → `4c50069f`）　メーカーの例に限定した整肌用途は同じ製品の配合目的欄にある。部位と別の植物の和名も確認。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　一丸ファルコスのプリンセスケアはフウロソウ科のGeranium robertianumを表示。MARKS＆WEBの成分説明に全草の抽出と保湿、配合目的欄に整肌がある。Beaker mediaの560824とCOSMILEでニオイテンジクアオイ油の植物と着香を確認。50の恵の2品の表示とも照合。
+- 処置と再照合　情報補完のみ。全草を用いる例と保湿用途、比較対象の和名と学名の対応を補った。生成カードと根拠を再照合し、処置完了。最終確認 `76275c9917c8eae3bf948a70ac8e224fe4e978cc`。
+- [一丸ファルコス：プリンセスケア（ヒメフウロエキス）](<https://www.ichimaru.co.jp/cosmetics/257>) ／ [MARKS＆WEB：ヒメフウロの全草を用いた例と保湿・整肌の配合目的](<https://www.marksandweb.com/products/bbmr001>) ／ [Beaker media：ニオイテンジクアオイ油の表示名称と基原植物（560824）](<https://beaker.media/jsln_ingredients/560824>) ／ [COSMILE Europe：区別するニオイテンジクアオイの精油と着香用途](<https://cosmileeurope.eu/inci/detail/18151/pelargonium-graveolens-oil/>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計435/643、未処置208。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は414・415・416・417・418のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
