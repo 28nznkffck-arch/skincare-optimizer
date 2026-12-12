@@ -3806,3 +3806,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計415/643、未処置228。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は394・395・396・397・398のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳399〜403（399・400・401・402・403）
+
+確認日 2026-12-13。区間開始版 `b4a83511d7c7a7885c6ebb7c3393e77a728aa6b0`。
+
+**台帳399　ビターオレンジ花油**　初回判定「軽微」。
+
+- 変更履歴（`a3db597e` → `4c50069f`）　初稿の着香・整肌は維持可能。複数の部位の油が同じ植物の項にあるため、表示名称と採油部位を照合。
+- 開始時の指摘　二次｜追加したキュー王立植物園の植物別名称一覧にはネロリの名はあるが、ラベルが示す採油部位と通称の対応をその行から特定できない。
+- 根拠・該当箇所　COSMILEの花・油・着香・整肌欄と山本香料のNEROLI OILの表示名称、花、水蒸気蒸留が対応。生活の木は枝葉の油と花を区別。柑橘王子クレイフォームの成分欄に花油と葉／枝油の両方を確認。
+- 処置と再照合　名称一覧を採油部位が明示された資料に差し替え、蒸留の例と葉・枝油との違いを補足。生成カードと根拠を再照合し、処置完了。最終確認 `8731e15cc502ac216c0d44f3489b85185ebdb2ad`。
+- [COSMILE Europe：CITRUS AURANTIUM AMARA FLOWER OIL](<https://cosmileeurope.eu/inci/detail/3406/citrus-aurantium-amara-flower-oil/>) ／ [山本香料：ネロリの化粧品表示名称・採油部位・蒸留方法](<https://www.ypcyy.co.jp/product/natural/floral/neroli-oil-tunisia/>) ／ [生活の木：プチグレンの原料部位と蒸留、ネロリとの違い](<https://www.treeoflife.co.jp/library/aromablendlab/essentialoil/201702151722.html>)
+
+**台帳400　ビターオレンジ葉/枝油**　初回判定「軽微」。
+
+- 変更履歴（`a3db597e` → `4c50069f`）　キュー王立植物園のプチグレンの項には花・果皮・葉・枝が併記されるため、通称と部位が一対一で確認できる資料を調査。
+- 開始時の指摘　二次｜4c50069fで加えた比較用出典のラベルにある「ネロリ」の呼称を、リンク先のCOSMILEの花油の項では確認できない。
+- 根拠・該当箇所　COSMILEで葉・枝と着香、生活の木で枝葉の蒸留とプチグレンの呼称、山本香料でネロリの花を照合。クレイフォームは葉／枝油。ホイップの[マツキヨ表示](<https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4936201106431>)に「葉／技油」とあるが、[クー公式の同名360mL品](<https://coointer.com/shop/products/21017300>)の成分欄は「葉/枝油」。
+- 処置と再照合　両精油の資料を差し替え、蒸留と別表記を補足。商品データと自動付加リンクは維持。生成カードと根拠を再照合し、処置完了。最終確認 `8731e15cc502ac216c0d44f3489b85185ebdb2ad`。
+- [COSMILE Europe：CITRUS AURANTIUM AMARA LEAF TWIG OIL](<https://cosmileeurope.eu/inci/detail/3411/citrus-aurantium-amara-leaf-twig-oil/>) ／ [生活の木：プチグレンの原料部位と蒸留、ネロリとの違い](<https://www.treeoflife.co.jp/library/aromablendlab/essentialoil/201702151722.html>) ／ [山本香料：ネロリの化粧品表示名称・採油部位・蒸留方法](<https://www.ypcyy.co.jp/product/natural/floral/neroli-oil-tunisia/>)
+
+**台帳401　ビタミンB12(シアノコバラミン)**　初回判定「軽微」。
+
+- 変更履歴（`a3db597e` → `eb0027a5` → `4c50069f`）　本文は初稿から同じ。シアノコバラミンの構造、成分の範囲と経口摂取との違いを確認。
+- 開始時の指摘　二次｜eb0027a5で追加した注記が、本文にある「ビタミンB12の一種」という説明を肯定と否定の両方で繰り返している。
+- 根拠・該当箇所　COSMILEの整肌欄、NIHのIntroductionのコバルトと複数形態、NCBI Bookshelfの冒頭のコバルト錯体の説明を照合。NIHは直接取得時403だが同資料の掲載本文を検索経由で確認。カラミーの成分表示はシアノコバラミン。
+- 処置と再照合　本文では化粧品の用途と摂取時の区別を保持。注記は別の形態を例示して違いが分かるようにし、構造の出典を追加。生成カードと根拠を再照合し、処置完了。最終確認 `8731e15cc502ac216c0d44f3489b85185ebdb2ad`。
+- [COSMILE Europe：CYANOCOBALAMIN](<https://cosmileeurope.eu/inci/detail/3997/cyanocobalamin/>) ／ [米国NIH：シアノコバラミンの分類と、ビタミンB12に含まれるコバルト](<https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/>) ／ [NCBI Bookshelf：シアノコバラミンの分子に含まれるコバルト（StatPearls）](<https://www.ncbi.nlm.nih.gov/sites/books/NBK555964/>)
+
+**台帳402　ヒドロキシエチルウレア**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `fa73cddd` → `4c50069f`）　ヒドロキシエチル基だけの性質と誘導体全体の物性を区別。尿素とは異なることを重ねて説明していた。
+- 開始時の指摘　二次｜保水と肌の保湿を分けた際、水となじみ水分を取り込む性質が失われた。
+- 根拠・該当箇所　COSMILEの化学名・製品の保水・整肌を確認。韓国化粧品協会の定義欄は構造図参照で、直接取得時にエラー画面となるため、CIR報告2頁の図1とその直下で結合、高い水溶性と吸湿性を照合。Nouryonの1頁は同じINCIの水溶液の保湿用途。肌ラボ2品に同名を確認。
+- 処置と再照合　誘導体の構造を明示し、物性は化合物全体について復元。製品と肌で水分を保つ対象を明記。生成カードと根拠を再照合し、処置完了。最終確認 `8731e15cc502ac216c0d44f3489b85185ebdb2ad`。
+- [COSMILE Europe：HYDROXYETHYL UREA](<https://cosmileeurope.eu/inci/detail/7106/hydroxyethyl-urea/>) ／ [CIR：ヒドロキシエチルウレアの構造と水溶性・吸湿性（PDF2ページ、図1と物性欄）](<https://www.cir-safety.org/sites/default/files/hyurea122018FR.pdf#page=2>) ／ [Nouryon技術資料：ヒドロキシエチルウレアの保湿向け原料例（Hydrovance）](<https://cms.safic-alcan.com/app/uploads/2026/01/tds_HYDROVANCE_TDS_2021_EN-59900.pdf#page=1>)
+
+**台帳403　ヒドロキシエチルセルロース**　初回判定「軽微」。
+
+- 変更履歴（`428c84fc` → `4c50069f`）　厚生労働省資料の加水時の記載と溶解操作を確認。Ashlandの原料ページは直接取得時503、検索経由で同社の本文を確認。
+- 開始時の指摘　二次｜塗り広げやすさを一律に保証しない修正の際、ジェルに配合する例も削られた。
+- 根拠・該当箇所　日本薬局方英語版の追補69頁に部分置換、水を加えたときの粘性と溶解操作。COSMILEに皮膜形成・粘度調整・乳化安定化、Dowの17頁に水系増粘剤、MakingCosmeticsのNatural Gel Baseに同じINCIを確認。肌ラボ2品の表示とも一致。
+- 処置と再照合　ジェルの例を復元し、肌の上での皮膜形成と製品の増粘を区別。乳化安定化を補った。生成カードと根拠を再照合し、処置完了。最終確認 `8731e15cc502ac216c0d44f3489b85185ebdb2ad`。
+- [Cosmetics Europe：ヒドロキシエチルセルロースの化粧品用途](<https://cosmileeurope.eu/inci/detail/7114/hydroxyethylcellulose/>) ／ [厚生労働省：ヒドロキシエチルセルロースの定義と水への溶解性（PDF69ページ）](<https://www.mhlw.go.jp/content/11120000/000597173.pdf#page=69>) ／ [ダウ：ヒドロキシエチルセルロースの水系増粘用途（PDF17ページ）](<https://www.dow.com/documents/27/27-2/27-2338-42-personal-care-comprehensive-product-guide.pdf?iframe=true#page=17>) ／ [MakingCosmetics：保湿ジェルの成分例（Natural Gel Base、PDF1ページ）](<https://www.makingcosmetics.com/on/demandware.static/-/Sites-makingcosmetics-master/default/dw2f0d6bd3/fact-sheets/fact-sheet-base-natural-gel2.pdf#page=1>)
+
+今回の5件は問題なし0・軽微5・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計420/643、未処置223。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は399・400・401・402・403のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
