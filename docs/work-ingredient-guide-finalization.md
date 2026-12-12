@@ -3710,3 +3710,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計405/643、未処置238。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は384・385・386・387・388のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳389〜393（389・390・391・392・393）
+
+確認日 2026-12-13。区間開始版 `404be20069fb3dd39bab0d55e43d4f00cb7444f7`。
+
+**台帳389　パルミトイルサルコシンナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `eb0027a5` → `4c50069f`）　初稿から追加されたナトリウム塩の説明を確認。界面活性剤に共通する説明と本成分の用途を分けた。
+- 開始時の指摘　二次｜4c50069fで個別の性能試験との混同を避ける際、洗浄の仕組みの説明がすべて削られた。
+- 根拠・該当箇所　COSMILEの物質情報はサルコシンのアシル誘導体とナトリウム塩、機能欄は洗浄。背景説明に油と水を細かく混ぜる作用、石けんでの油汚れの洗浄がある。ばら園の石けんでは末尾がNaの表示。
+- 処置と再照合　塩の説明を保持し、肌の油汚れを洗い流す仕組みを洗浄用界面活性剤の一般的な働きとして復元。生成カードと根拠を再照合し、処置完了。最終確認 `1a2e8f41d93e815b548fb48724c693f811e7efcf`。
+- [COSMILE Europe：SODIUM PALMITOYL SARCOSINATE](<https://cosmileeurope.eu/inci/detail/15002/sodium-palmitoyl-sarcosinate/>)
+
+**台帳390　パルミトイルテトラペプチド-7**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `eb0027a5` → `4c50069f`）　出典追加後も、ペプチドの長さと整肌用途の記述は初稿と同じ。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　韓国化粧品協会3548の反応物の定義、CIR確定報告3頁の図1と直後のPal-GQPRの説明、COSMILEの整肌欄を照合。アクアレーベルのゴールデンリペアに390と391の両方を確認。
+- 処置と再照合　情報補完のみ。同じ製品に配合された391との違いが分かるよう、四つのアミノ酸の並びを補った。生成カードと根拠を再照合し、処置完了。最終確認 `1a2e8f41d93e815b548fb48724c693f811e7efcf`。
+- [COSMILE Europe：PALMITOYL TETRAPEPTIDE 7](<https://cosmileeurope.eu/inci/detail/10194/palmitoyl-tetrapeptide-7/>) ／ [韓国化粧品協会：パルミチン酸とテトラペプチド-7の結合](<https://kcia.or.kr/cid/search/ingd_view.php?no=3548>) ／ [CIR確定報告：パルミトイルテトラペプチド-7の四つのアミノ酸と構造（PDF3ページ）](<https://www.cir-safety.org/sites/default/files/tripep062014final.pdf#page=3>)
+
+**台帳391　パルミトイルトリペプチド-1**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `eb0027a5` → `4c50069f`）　大根の記録に取得できなかった資料があるため、追加出典と元の用途欄を再取得。本文は初稿から同じ。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　韓国化粧品協会3549で反応物、CIR確定報告3頁の図1直後でGHKの配列と末端への結合、COSMILEで整肌を確認。アクアレーベルの成分表示でも390と別記されている。
+- 処置と再照合　情報補完のみ。三つのアミノ酸の並びを補い、混合原料の試験結果は含めていない。生成カードと根拠を再照合し、処置完了。最終確認 `1a2e8f41d93e815b548fb48724c693f811e7efcf`。
+- [COSMILE Europe：PALMITOYL TRIPEPTIDE 1](<https://cosmileeurope.eu/inci/detail/26603/palmitoyl-tripeptide-1/>) ／ [韓国化粧品協会：パルミチン酸とトリペプチド-1の結合](<https://kcia.or.kr/cid/search/ingd_view.php?no=3549>) ／ [CIR確定報告：トリペプチド-1の三つのアミノ酸と構造（PDF3ページ）](<https://www.cir-safety.org/sites/default/files/tripep062014final.pdf#page=3>)
+
+**台帳392　バンブサアルンジナセア茎**　初回判定「軽微」。
+
+- 変更履歴（`90af6b44` → `4c50069f`）　抽出物の出典追加後も初稿の限定が残るため、和名とINCIの対応を確認。
+- 開始時の指摘　初稿｜表示名称が茎の粉末を指すことが分からず、粉末は一例とされている。二次不具合なし。
+- 根拠・該当箇所　Beaker mediaの表示名称成分詳細558150で当該和名、茎を乾燥・粉砕した粉末の定義とINCIが一致。COSMILEの部位・調製法と研磨の機能、抽出物の別項を照合。オキシーの成分表示も同名だが、商品説明中のスクラブの成分までは特定しない。
+- 処置と再照合　見出しと本文で粉末の位置付けを修正し、肌表面の汚れを取る用途に具体化。生成カードと根拠を再照合し、処置完了。最終確認 `1a2e8f41d93e815b548fb48724c693f811e7efcf`。
+- [Beaker media：バンブサアルンジナセア茎の表示名称・定義とINCI（558150）](<https://beaker.media/jsln_ingredients/558150>) ／ [COSMILE Europe：BAMBUSA ARUNDINACEA STEM POWDER](<https://cosmileeurope.eu/inci/detail/1450/bambusa-arundinacea-stem-powder/>) ／ [COSMILE Europe：区別するバンブサアルンジナセア茎の抽出物](<https://cosmileeurope.eu/inci/detail/1449/bambusa-arundinacea-stem-extract/>)
+
+**台帳393　ヒアルロン酸ジメチルシラノール**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `eb0027a5` → `4c50069f`）　誘導体をエステルと特定し、肌の保湿と製品の保水を分けた修正を確認。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの当該エステルの定義とHUMECTANT、MOISTURISING、SKIN CONDITIONING、韓国化粧品協会4961とナトリウム塩の別項に対応。自動付加のツルハの成分表示リンクは直接取得時に405。花王公式のDEWの成分欄とエビータのWヒアルロン酸αの内訳で両成分を確認できる。
+- 処置と再照合　無修正。自動付加リンクを解説の根拠に使用せず、エステルと塩の区別、三つの用途を維持。生成カードと根拠を再照合し、処置完了。最終確認 `1a2e8f41d93e815b548fb48724c693f811e7efcf`。
+- [COSMILE Europe：DIMETHYLSILANOL HYALURONATE](<https://cosmileeurope.eu/inci/detail/4748/dimethylsilanol-hyaluronate/>) ／ [韓国化粧品協会：ヒアルロン酸とジメチルシラノールのエステルの定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=4961>) ／ [COSMILE Europe：別原料のヒアルロン酸ナトリウムの定義](<https://cosmileeurope.eu/inci/detail/14809/sodium-hyaluronate/>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計410/643、未処置233。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は389・390・391・392のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
