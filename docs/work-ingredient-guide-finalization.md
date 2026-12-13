@@ -4256,3 +4256,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計455/643、未処置188。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は437・438・440・441のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳443〜447（443・444・445・446・447）
+
+確認日 2026-12-13。区間開始版 `650a6ff1d4bb1df8f5b8439488c758a9f6caaa7a`。
+
+**台帳443　プロピレングリコール**　初回判定「軽微」。
+
+- 変更履歴（`1698300f` → `eb0027a5` → `4c50069f`）　「均一に」は削除を維持。製品の保水、肌への使用、溶媒としての使用を個別に確認。
+- 開始時の指摘　二次｜4c50069fで保水の対象を製品に限定した際、プロピレングリコール自体の肌の保湿用途が脱落。
+- 根拠・該当箇所　Dowの化粧品グレード欄に吸湿性・溶剤、JECFAの1頁に液状・水溶性。COSMILEのHUMECTANTは製品の保水。CosmeticsInfoの保湿剤の説明は肌を対象にしている。ビオレ・キュレルの表示はPG。
+- 処置と再照合　肌と製品の両方を明示し、PGの略称を追加。水溶性と混和性の表現も資料に合わせた。生成カードと根拠を再照合し、処置完了。最終確認 `abe2545c53ecbe29b1189fc2022024195dd14c97`。
+- [Dow：化粧品用プロピレングリコールの用途](<https://www.dow.com/en-us/pdp.propylene-glycol-cosmetic-grade-jsqi.385174z.html>) ／ [FAO／WHO合同専門家委員会：プロピレングリコールの吸湿性と水溶性（PDF1ページ）](<https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-359.pdf#page=1>) ／ [COSMILE Europe：同一成分の製品の保水用途](<https://cosmileeurope.eu/inci/detail/13188/propylene-glycol/>) ／ [CosmeticsInfo：プロピレングリコールを肌の保湿に使う理由](<https://www.cosmeticsinfo.org/ingredient/propylene-glycol/>)
+
+**台帳444　プロポリスエキス**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `4c50069f`）　比較対象のハチミツの定義とエキスの項目が追加済み。原料と抽出物を区別している。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのPROPOLIS EXTRACTの背景説明はミツバチと樹脂・花粉・分泌物、機能は整肌。Codexのハチミツの組成は主にブドウ糖と果糖で、HONEY EXTRACTに別項目がある。50の恵の表示も確認。
+- 処置と再照合　無修正。ハチミツそのものの糖の説明を抽出物の組成に広げていない。生成カードと根拠を再照合し、処置完了。最終確認 `abe2545c53ecbe29b1189fc2022024195dd14c97`。
+- [COSMILE Europe：PROPOLIS EXTRACT](<https://cosmileeurope.eu/inci/detail/13177/propolis-extract/>) ／ [FAO掲載Codex：区別するハチミツの定義と主な糖類](<https://www.fao.org/4/w0076e/w0076e30.htm>) ／ [COSMILE Europe：別原料のハチミツエキスの表示](<https://cosmileeurope.eu/inci/detail/22039/honey-extract/>)
+
+**台帳445　プロリン**　初回判定「問題なし」。
+
+- 変更履歴（`e38525e9` → `eb0027a5` → `4c50069f`）　環の構造資料は追加済み。整肌と毛髪の両用途は妥当。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　ChEBI 26271のピロリジン環を持つアミノ酸の定義とCOSMILEの整肌・毛髪の柔軟性等を確認。ミノンの洗顔料と化粧水にプロリンの表示があり、同シリーズの「9種の保潤アミノ酸・GL」注1にも記載。
+- 処置と再照合　情報補完。スキンケアでのグリセリンなどとの保湿配合例を追加。生成カードと根拠を再照合し、処置完了。最終確認 `abe2545c53ecbe29b1189fc2022024195dd14c97`。
+- [COSMILE Europe：PROLINE](<https://cosmileeurope.eu/inci/detail/13164/proline/>) ／ [欧州分子生物学研究所ChEBI：環状のアミノ酸の構造](<https://www.ebi.ac.uk/chebi/CHEBI:26271>) ／ [第一三共ヘルスケア：ミノンの保潤アミノ酸とグリセリンの内訳（注1）](<https://www.daiichisankyo-hc.co.jp/site_minon-aminomoist/line/dry-skin-care/>)
+
+**台帳446　ヘーゼルナッツ油**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `fa73cddd` → `4c50069f`）　原料例に限定した脂肪酸の説明は維持。COSMILEの機能欄は香りの用途なので柔軟性の裏付けを別に確認した。
+- 開始時の指摘　二次｜fa73cdddで原料資料に明記された保湿用途を削除。 ／ 二次｜4c50069fで同じ資料にある搾油工程も脱落。
+- 根拠・該当箇所　化成品商事掲載の原料資料1頁に搾油、オレイン酸とリノール酸、肌の保湿。Naturochimの同種種子油にも圧搾と保湿・エモリエント性。COSMILEで植物・部位を照合し、50の恵ではヘーゼルナッツ油と表示。
+- 処置と再照合　製法と保湿を原料例に沿って復元し、肌を柔らかくする用途の根拠も追加した。生成カードと根拠を再照合し、処置完了。最終確認 `abe2545c53ecbe29b1189fc2022024195dd14c97`。
+- [化成品商事：精製ヘーゼルナッツ油の原料資料](<https://www.kaseihin.co.jp/securewp/wp-content/uploads/2025/06/TX008022_Hazelnut_Oil_Refined_JPN_ver2.pdf>) ／ [COSMILE Europe：ヘーゼルナッツ種子油の植物名と使用部位](<https://cosmileeurope.eu/inci/detail/3867/corylus-avellana-seed-oil/>) ／ [Naturochim：ヘーゼルナッツ種子油の搾油と保湿・エモリエント用途](<https://www.naturochim.com/en/our-product/nat-hazelnut-t-oil/>)
+
+**台帳447　ヘキサ(ヒドロキシステアリン酸/ステアリン酸/ロジン酸)ジペンタエリスリチル**　初回判定「問題なし」。
+
+- 変更履歴（`f1980fef` → `eb0027a5` → `4c50069f`）　つやを特許の処方例に限った修正は妥当。168Mや168EVとは組成・商品名が異なる。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　日清オイリオの製品欄と一覧は168ARVを光沢のあるペースト油剤と記載。韓国化粧品協会5252の定義は3種の酸に由来するヘキサエステル。特許の成分（B）と実施例42の口紅オーバーコート第2成分で役割と配合を照合。雪肌精の乳液にも同名表示があるが、その配合目的は推定しない。
+- 処置と再照合　情報補完。エステルであることと口紅の上に重ねる使用例を具体化。生成カードと根拠を再照合し、処置完了。最終確認 `abe2545c53ecbe29b1189fc2022024195dd14c97`。
+- [日清オイリオ：コスモール168ARV](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/427/>) ／ [日清オイリオ：168ARVの原料名と油剤用途](<https://finechemical-cosmetics.nisshin-oillio.com/news/2520/>) ／ [韓国化粧品協会：同一原料の構造と構成成分](<https://kcia.or.kr/cid/search/ingd_view.php?no=5252>) ／ [特許JP2017075119A：つやを出す半固形の油剤（成分B、実施例42）](<https://patents.google.com/patent/JP2017075119A/en>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計460/643、未処置183。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は443・445・446・447のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
