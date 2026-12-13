@@ -5707,3 +5707,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了589/643、判断保留1、未処置53。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は580・581・582・583・584のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳585〜589（585・586・587・588・589）
+
+確認日 2026-12-14。区間開始版 `e7706aac82afd5b426bc6346146de738c120f01e`。
+
+**台帳585　レイシエキス**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の皮膚保護を菌種の記載がある原料例に限定し、通称の資料を追加。
+- 開始時の指摘　初稿｜同じ選択名に含むレイシ子実体エキスの用途が区別されず、後の限定でも説明がない。 ／ 到達性｜資生堂の旧成分表示F975-full-ingredients.htmlは商品が見つからない旨を表示。
+- 根拠・該当箇所　NCIの通称と分類、COSMILEのGanoderma Lucidum Extractの皮膚保護とFruiting Body Extractの製品中の水分保持を区別。資生堂のセラムに子実体表示、クリーム本体はJAN 4514254120590とレイシエキスが一致。
+- 処置と再照合　2原料を分けて説明し、経口用途は転用しない。商品原本は保持し、本カードの成分表示のみ[同社の現行ページ](<https://www.shiseido.co.jp/sw/onlinestore/products/F97501.html>)に差し替え。生成カードと根拠を再照合し、処置完了。最終確認 `bdcb6de53537ad479c43aceb0b77e451167afa65`。
+- [COSMILE Europe：GANODERMA LUCIDUM EXTRACT](<https://cosmileeurope.eu/inci/detail/5772/ganoderma-lucidum-extract/>) ／ [米国国立がん研究所：レイシの通称と学名の扱い](<https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq>) ／ [COSMILE Europe：レイシの子実体の抽出物と製品の水分保持](<https://cosmileeurope.eu/inci/detail/5773/ganoderma-lucidum-fruiting-body-extract/>) ／ [資生堂：アルティミューン パワライジング セラムのレイシ子実体エキスの表示](<https://www.shiseido.co.jp/sw/onlinestore/products/H73601.html>)
+
+**台帳586　レシチン**　初回判定「問題なし」。
+
+- 変更履歴（`e38525e9` → `4c50069f`）　初稿の乳化・エモリエントとリン脂質の組成差を維持し、組成の実測資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの乳化・エモリエントと背景説明、EFSA表2の大豆とヒマワリの液状品・脱油品、技術者会のリポソームの構造を照合。
+- 処置と再照合　由来と加工の具体例、リポソームへの利用を補足。食品資料は組成差に限り、配合だけで製品の構造を推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `bdcb6de53537ad479c43aceb0b77e451167afa65`。
+- [COSMILE Europe：LECITHIN](<https://cosmileeurope.eu/inci/detail/8209/lecithin/>) ／ [欧州食品安全機関：原料・精製によるレシチンのリン脂質組成の違い（表2）](<https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2017.4742>) ／ [日本化粧品技術者会：リポソームの構造とレシチン](<https://www.sccj-ifscc.com/library/glossary_detail/1873>)
+
+**台帳587　レモングラス葉/茎エキス**　初回判定「問題なし」。
+
+- 変更履歴（`3102f0c3` → `4c50069f`）　初稿の保湿例に併用する葉油を明示。資料内の学名の不一致を踏まえ種は限定せず。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　富士薬品のLIHAW注10に葉油と葉／茎エキス。一丸ファルコスの説明はC. citratus、INCIはC. schoenanthus。後者に対応するCOSMILEの葉・茎の溶媒抽出と整肌、別原料の葉油を照合。
+- 処置と再照合　整肌をINCIが一致する原料例に限定し、保湿例の商品名を明記。雪肌精での配合目的や種は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `bdcb6de53537ad479c43aceb0b77e451167afa65`。
+- [富士薬品：保湿成分としての配合例（LIHAW）](<https://www.seims.co.jp/shop/g/g4582692463272/>) ／ [一丸ファルコス：レモングラス葉・茎の抽出原料](<https://www.ichimaru.co.jp/dev/cosmetics/222>) ／ [COSMILE Europe：一丸ファルコスの国際表示名に対応する葉・茎の抽出物と整肌用途](<https://cosmileeurope.eu/inci/detail/4070/cymbopogon-schoenanthus-leaf-stem-extract/>) ／ [COSMILE Europe：比較用のレモングラス類の葉油](<https://cosmileeurope.eu/inci/detail/4060/cymbopogon-citratus-leaf-oil>)
+
+**台帳588　レンゲソウエキス**　初回判定「問題なし」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿にマメ科の分類と蜜源の根拠を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのAstragalus sinicusの抽出物と整肌、国立環境研究所の和名・科名・蜜源利用を確認。[一丸ファルコス](<https://www.ichimaru.co.jp/cosmetics/109>)の表示名・蜜源説明とも一致。
+- 処置と再照合　ハチミツとの違いも明確で無修正。生成カードと根拠を再照合し、処置完了。最終確認 `bdcb6de53537ad479c43aceb0b77e451167afa65`。
+- [COSMILE Europe：ASTRAGALUS SINICUS EXTRACT](<https://cosmileeurope.eu/inci/detail/1326/astragalus-sinicus-extract/>) ／ [国立環境研究所：レンゲソウの学名・分類と蜜源植物としての利用](<https://www.nies.go.jp/biodiversity/invasive/DB/detail/80930.html>)
+
+**台帳589　ロイシン**　初回判定「問題なし」。
+
+- 変更履歴（`e38525e9` → `4c50069f`）　初稿の整肌と毛髪用途を維持し、分岐の根拠を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　ChEBIのL体の4-methylpentanoic acid骨格、COSMILEの整肌・毛髪・帯電防止、第一三共ヘルスケアの注4で9種の内訳を照合。
+- 処置と再照合　帯電防止と保潤アミノ酸の配合例を補足。9種の組み合わせに関する説明を単独の効果にはしない。生成カードと根拠を再照合し、処置完了。最終確認 `bdcb6de53537ad479c43aceb0b77e451167afa65`。
+- [COSMILE Europe：LEUCINE](<https://cosmileeurope.eu/inci/detail/8252/leucine/>) ／ [ChEBI：ロイシンの分岐した炭素鎖の構造](<https://www.ebi.ac.uk/chebi/CHEBI:15603>) ／ [第一三共ヘルスケア：保潤アミノ酸の内訳（注4、PDF2ページ）](<https://www.daiichisankyo-hc.co.jp/content/000088518.pdf#page=2>)
+
+今回の5件は問題なし4・軽微1・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了594/643、判断保留1、未処置48。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は585・586・587・589のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
