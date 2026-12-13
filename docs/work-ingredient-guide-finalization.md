@@ -5069,3 +5069,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完3、無修正2、保留0。累計処置完了529/643、判断保留1、未処置113。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は517・520・521のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳523〜527（523・524・525・526・527）
+
+確認日 2026-12-13。区間開始版 `1680b9e5e48407bebd3d08fb8eb2f94c0668f8f9`。
+
+**台帳523　ミリスチン酸ミリスチル**　初回判定「軽微」。
+
+- 変更履歴（`8cfe16b3` → `eb0027a5` → `4c50069f`）　初稿の表番号をeb0027a5で訂正。4c50069fでCIRと用途定義へのリンクを追加し、表面を覆う説明を削除。
+- 開始時の指摘　二次｜肌の表面を油分で覆って水分を保つ仕組みが脱落。
+- 根拠・該当箇所　CIR表5のMyristyl Myristate行で両構成成分とocclusive、カナダ保健省の定義と総説で表面の層と蒸発抑制を確認。COSMILEの同名項目は整肌・エモリエント・不透明化も収載。
+- 処置と再照合　表面を覆う説明を戻し、肌の感触と製品の見た目に関する用途を区別して補完。CIRは該当頁に集約。生成カードと根拠を再照合し、処置完了。最終確認 `2be9af026c4061e5007a2bff2c51ce6f1f1a8cd0`。
+- [CIR：ミリスチン酸ミリスチルの成分行（表5・PDF 49ページ）](<https://cir-safety.org/sites/default/files/alkyle032013rep.pdf#page=49>) ／ [カナダ保健省：皮膚の水分蒸発を抑える配合用途の定義](<https://webprod.hc-sc.gc.ca/nhpid-bdipsn/pfsReq?id=68&ind=5&method=slct>) ／ [総説：肌表面を覆って水分の蒸発を抑える仕組み（Occlusivesの節）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3168246/>) ／ [COSMILE Europe：整肌・エモリエント・不透明化の用途](<https://cosmileeurope.eu/inci/detail/9328/myristyl-myristate/>)
+
+**台帳524　ミリストイルメチルタウリンナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿の原料例に4c50069fでナトリウム塩の説明と構造資料を追加し、起泡の帰属を限定。
+- 開始時の指摘　二次｜洗浄用の界面活性剤で油汚れを水で落としやすくするという説明が脱落。 ／ 二次｜CIRのリンク先は物性の頁で表1の成分行とずれる。
+- 根拠・該当箇所　日光ケミカルズのMMTのJCLN・INCI・起泡と洗浄、CIR表1のPDF10〜11頁で両ナトリウム塩の脂肪酸部分と洗浄用途を照合。花王の親油基・親水基と洗浄の説明で一般機序を確認。
+- 処置と再照合　界面活性剤の働きを復元し、起泡は原料例に限定。CIRリンクをミリストイル品の行に合わせ、次頁のステアロイル品との比較も残した。生成カードと根拠を再照合し、処置完了。最終確認 `2be9af026c4061e5007a2bff2c51ce6f1f1a8cd0`。
+- [日光ケミカルズ（上海）：NIKKOL MMT](<https://www.nikkol.cn/index.asp?categoryid=73&id=420&page=details>) ／ [CIR：ミリストイル品とステアロイル品の構造・洗浄用途（表1、PDF10〜11ページ）](<https://www.cir-safety.org/sites/default/files/taurat122015FR.pdf#page=10>) ／ [花王：界面活性剤が水と油をなじませて汚れを落とす仕組み](<https://www.kao.com/jp/qa/detail/16751/>)
+
+**台帳525　無水亜硫酸ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿の還元と酸化防止の直結を4c50069fで解消し、製品中の作用と無水物の根拠を明示。
+- 開始時の指摘　二次｜同じ資料に独立して載る還元剤の用途まで脱落。
+- 根拠・該当箇所　USPのNa₂SO₃・式量126.04を厚生労働省掲載規格の無水物と7水和物の区別に照合。COSMILEのAntioxidantとReducingは別項目。
+- 処置と再照合　無水の意味と製品中の酸化防止を維持し、還元剤の役割を別に復元。肌への抗酸化作用は示していない。生成カードと根拠を再照合し、処置完了。最終確認 `2be9af026c4061e5007a2bff2c51ce6f1f1a8cd0`。
+- [COSMILE Europe：SODIUM SULFITE](<https://cosmileeurope.eu/inci/detail/15126/sodium-sulfite/>) ／ [米国薬局方：亜硫酸ナトリウム無水物の式と定義](<https://doi.usp.org/USPNF/USPNF_M443_05_01.html>) ／ [厚生労働省掲載資料：亜硫酸ナトリウムの結晶と無水物の区別（PDF89ページ）](<https://www.mhlw.go.jp/content/11130500/001208483.pdf#page=89>)
+
+**台帳526　ムラサキ根エキス**　初回判定「問題なし」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の植物・根・整肌用途を維持し、4c50069fで植物園資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　熊本大学でムラサキ科・Lithospermum erythrorhizon・紫根、COSMILEで同植物の根の抽出物と整肌用途を確認。紫賜根クリームの注1はムラサキ根エキスを保湿成分と明記。
+- 処置と再照合　情報補完。保湿は配合目的が明示されたクリームの例に限定し、生薬の薬効は転用していない。生成カードと根拠を再照合し、処置完了。最終確認 `2be9af026c4061e5007a2bff2c51ce6f1f1a8cd0`。
+- [COSMILE Europe：LITHOSPERMUM ERYTHRORHIZON ROOT EXTRACT](<https://cosmileeurope.eu/inci/detail/8378/lithospermum-erythrorhizon-root-extract/>) ／ [熊本大学薬学部薬用植物園：ムラサキの科名、学名と根](<https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/003436.php>) ／ [紫賜根クリーム：ムラサキ根エキスの配合目的（注1）](<https://www.siosekken.com/sikon>)
+
+**台帳527　メタリン酸ナトリウム**　初回判定「問題なし」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿のキレートとpHの安定化を4c50069fで平易に言い換え、製品の見た目と安定性を明記しFDA資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　FDAのUNII 532IUT7IRVの同義名・式とCOSMILEのChelating・Bufferingを照合。日本化粧品技術者会の加水分解の項でも緩衝液による製剤のpH変化抑制を確認。
+- 処置と再照合　無修正。作用対象を製品に限り、金属イオンの捕捉とpHの安定化を分けて記載できている。生成カードと根拠を再照合し、処置完了。最終確認 `2be9af026c4061e5007a2bff2c51ce6f1f1a8cd0`。
+- [COSMILE Europe：SODIUM METAPHOSPHATE](<https://cosmileeurope.eu/inci/detail/14926/sodium-metaphosphate/>) ／ [米国FDA：メタリン酸ナトリウムの同義名と化学式](<https://precision.fda.gov/uniisearch/srs/unii/532IUT7IRV>)
+
+今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了534/643、判断保留1、未処置108。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は523・524・525・526のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
