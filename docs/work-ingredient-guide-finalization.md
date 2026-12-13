@@ -5882,3 +5882,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし0・軽微5・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了604/643、判断保留1、未処置38。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は595・596・597・598・600のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳604〜609（604・605・607・608・609）
+
+確認日 2026-12-14。区間開始版 `59285eff854a7cb5608b644eebf468c63034b94e`。
+
+**台帳604　(エイコサン二酸/テトラデカン二酸)ポリグリセリル-10**　初回判定「軽微」。
+
+- 変更履歴（`6a5b7aba` → `eb0027a5` → `4c50069f`）　初稿の10個を平均と訂正後、肌表面を覆う説明を削除。
+- 開始時の指摘　二次｜閉塞の仕組みが脱落。 ／ 二次｜「水分が逃げにくくする」と助詞が不整合。
+- 根拠・該当箇所　CIR製法節と表3の両酸、毛髪・閉塞用途、保健省の定義と総説表4を照合。
+- 処置と再照合　膜の説明を復元しCIRの参照先を製法と用途に分けた。生成カードと根拠を再照合し、処置完了。最終確認 `eb943c90f5286b7b52753f58d4e1c6bd502af152`。
+- [CIR：ポリグリセリンの平均の長さ（製法節）](<https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf#page=4>) ／ [CIR：同一INCIの定義・整肌用途と毛髪用途（表3・PDF 37ページ）](<https://cir-safety.org/sites/default/files/PGlyFE092016FR.pdf#page=37>) ／ [カナダ保健省：閉塞による水分蒸発の抑制](<https://webprod.hc-sc.gc.ca/nhpid-bdipsn/pfsReq?id=68&ind=12&method=slct>) ／ [保湿剤の総説：疎水性の膜の働き（表4）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6209602/>)
+
+**台帳605　(カプリル酸/カプリン酸)ヤシアルキル**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `4c50069f`）　初稿に混合エステルの資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの柔軟用途とCIRのCoco-Caprylate/Caprateのヤシ由来アルコール・両酸を照合。
+- 処置と再照合　混合物であることを本文にも明示。生成カードと根拠を再照合し、処置完了。最終確認 `eb943c90f5286b7b52753f58d4e1c6bd502af152`。
+- [COSMILE Europe：COCO CAPRYLATE CAPRATE](<https://cosmileeurope.eu/inci/detail/3639/coco-caprylate-caprate/>) ／ [CIR：ヤシ油由来アルコールとカプリル酸・カプリン酸の混合エステル](<https://journals.sagepub.com/doi/10.1177/1091581815594027>) ／ [CIR：混合エステルの定義（PDF66ページ）](<https://www.cir-safety.org/sites/default/files/alkyle_build.pdf#page=66>)
+
+**台帳607　(ジメチルアクリルアミド/アクリロイルジメチルタウリンナトリウム)クロスポリマー**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `6065b193` → `4c50069f`）　特許の原料名と比較資料を追加し増粘に限定。
+- 開始時の指摘　二次｜液の流れ方と塗り広げる感触の関係が脱落。
+- 根拠・該当箇所　JP2015120682Aの8頁の増粘剤と14頁の配合例を確認。乳化物の流動特性と感触の関係は化粧品技術者会誌を参照。
+- 処置と再照合　のびの変化を処方全体の性質として復元し、別のクロスポリマーとの区別を維持。生成カードと根拠を再照合し、処置完了。最終確認 `eb943c90f5286b7b52753f58d4e1c6bd502af152`。
+- [日本公開特許JP2015120682A：増粘剤の該当箇所（PDF 8ページ・段落0036–0037）](<https://patentimages.storage.googleapis.com/d6/88/f2/0b9d3c40a9b294/JP2015120682A.pdf#page=8>) ／ [日本特許：同名のクロスポリマー（SU-GEL）を増粘剤として挙げた箇所](<https://patents.google.com/patent/JP7076373B2/ja>) ／ [CIR：比較する別原料のアクリル酸ナトリウム含有クロスポリマー（表1）](<https://www.cir-safety.org/sites/default/files/ACTAPY042017FR.pdf#page=11>) ／ [日本化粧品技術者会誌：乳化物の流動特性とのび](<https://www.jstage.jst.go.jp/article/sccj1979/24/2/24_2_91/_pdf#page=7>)
+
+**台帳608　(スチレン/ビニルピロリドン)コポリマー**　初回判定「軽微」。
+
+- 変更履歴（`6ee78d80` → `4c50069f`）　不透明化の対象を製品と明記する際に白濁の例を削除。
+- 開始時の指摘　二次｜白濁した外観の例が脱落。
+- 根拠・該当箇所　COSMILEの皮膜形成と不透明化、外原規のエマルション、AshlandのAntara 430欄の乳白色と用途を照合。
+- 処置と再照合　白濁を原料例として復元。生成カードと根拠を再照合し、処置完了。最終確認 `eb943c90f5286b7b52753f58d4e1c6bd502af152`。
+- [COSMILE Europe：STYRENE VP COPOLYMER](<https://cosmileeurope.eu/inci/detail/15652/styrene-vp-copolymer/>) ／ [厚生労働省：ビニルピロリドン・スチレン共重合体エマルション（外原規2021、PDF2236ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=2236>) ／ [Ashland：Antara 430の外観と用途（PDF24ページ）](<https://www.ashland.com/file_source/Ashland/Industries/Personal%20and%20Home%20Care/Articles/PC-11502.6_Hair_Care_digital.pdf#page=24>)
+
+**台帳609　(チタン/酸化チタン)焼結物**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `eb0027a5` → `4c50069f`）　原料規格を追加後、同じ特許の英語表示を追加。
+- 開始時の指摘　二次｜JP7365193B2の同一内容のリンクが日英で重複。
+- 根拠・該当箇所　PMDA掲載規格で黒色粉末、公開特許と登録特許の黒色顔料の例を照合。
+- 処置と再照合　日本語版に整理し、口唇化粧料の例を明記。生成カードと根拠を再照合し、処置完了。最終確認 `eb943c90f5286b7b52753f58d4e1c6bd502af152`。
+- [口唇化粧料の黒色顔料としての使用例（JP2021063051A）](<https://patents.google.com/patent/JP2021063051A/ja>) ／ [PMDA：チタン・酸化チタン焼結物の原料規格と黒色粉末の性状](<https://www.pmda.go.jp/files/000240227.pdf#page=1771>) ／ [日本特許：黒色顔料としての配合例（成分A）](<https://patents.google.com/patent/JP7365193B2/ja>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了609/643、判断保留1、未処置33。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は604・605・607・608・609のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
