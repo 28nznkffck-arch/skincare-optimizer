@@ -5563,3 +5563,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 変更は辞書・生成HTML・本台帳のみ。各区間と最終検証で `guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` がすべて合格。Workの自己検証であり、独立再検証は未実施。
 
 累計処置完了574/643、判断保留1（469）、未処置68成分。次回は台帳570番「ラノリンアルコール」から未処置を選定する。
+
+### 未監査成分の初回監査　台帳570〜574（570・571・572・573・574）
+
+確認日 2026-12-14。区間開始版 `639c123968b96c9d9de38de8a5b360c0e517b31a`。調査台帳の643行と開始時の処置済み574件・判断保留1件を番号・成分名で照合し、未処置の570〜594を選定。全25件とも未監査393件の開始版 `53edb506` から今回の開始版まで個別解説の変更なし。初回判定は是正前の状態に対し、既に解消した問題は指摘に含めない。
+
+**台帳570　ラノリンアルコール**　初回判定「問題なし」。
+
+- 変更履歴（`d56ebf6a` → `4c50069f`）　初稿の用途と由来を維持し、加水分解の定義を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの羊毛由来の解説とエモリエント・乳化・粘度調整欄、CIR表1のLanolin Alcohol行と製法欄を確認。乳化と乳化安定は資料別に区別。
+- 処置と再照合　原料の取り出し方と、混ざった状態を保つ役割を補完。生成カードと根拠を再照合し、処置完了。最終確認 `9510d009c4b3eacb5e79253f51e29514f08bdd4b`。
+- [Cosmetics Europe：ラノリンアルコールの配合目的](<https://cosmileeurope.eu/inci/detail/7962/lanolin-alcohol/>) ／ [CIR：ラノリンの加水分解で得られるアルコール類の混合物（表1・PDF 15ページ）](<https://www.cir-safety.org/sites/default/files/FAR_Lanolin_092024.pdf#page=15>)
+
+**台帳571　ラフィノース水和物**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `eb0027a5` → `4c50069f`）　初稿の整肌に水和物の規格を追記し、化粧品の用途と国内規格を分離。
+- 開始時の指摘　初稿｜三つの単糖という構造の根拠が用途欄になく、追加された分子式だけでも確認できない。
+- 根拠・該当箇所　日本甜菜製糖の三糖の構造、外原規の分子式の結晶水5分子、COSMILEのRAFFINOSEの整肌欄を照合。
+- 処置と再照合　単糖の内訳と結晶水の数を明記。掲載薬用製品での個別の配合目的は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `9510d009c4b3eacb5e79253f51e29514f08bdd4b`。
+- [COSMILE Europe：RAFFINOSE](<https://cosmileeurope.eu/inci/detail/13599/raffinose/>) ／ [厚生労働省・医薬部外品原料規格：ラフィノース水和物の定義](<https://www.mhlw.go.jp/content/000839905.pdf#page=3213>) ／ [日本甜菜製糖：ラフィノースを構成する三つの糖](<https://www.nitten.co.jp/product/business/oligo-1/about_raffiFP/>)
+
+**台帳572　ラベンダー花エキス**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の花の抽出物と精油の区別に比較用の精油資料を追加。
+- 開始時の指摘　初稿｜商品表示の「ラベンダーエキス（１）」も花の抽出物に該当することを出典から追えない。
+- 根拠・該当箇所　一丸ファルコスの化粧品・部外品表示と生協の同名原料の学名・部位・抽出液を照合。COSMILEのFlowers、溶媒抽出、着香・清涼感・洗浄と別項の精油を確認。
+- 処置と再照合　国内表示の対応と抽出例、洗浄用途を補い、精油と区別。生成カードと根拠を再照合し、処置完了。最終確認 `9510d009c4b3eacb5e79253f51e29514f08bdd4b`。
+- [COSMILE Europe：LAVANDULA ANGUSTIFOLIA FLOWER EXTRACT](<https://cosmileeurope.eu/inci/detail/8184/lavandula-angustifolia-flower-extract/>) ／ [COSMILE Europe：比較する別原料のラベンダー精油](<https://cosmileeurope.eu/inci/detail/8190/lavandula-angustifolia-oil/>) ／ [一丸ファルコス：ファルコレックス ラベンダーの化粧品・医薬部外品の表示名](<https://www.ichimaru.co.jp/dev/cosmetics/113>) ／ [生協：ラベンダーエキス（１）の学名・部位と抽出に使う溶媒](<https://www.co-op.ne.jp/cosmetics/element/detail.html?CD=9007301>)
+
+**台帳573　ラベンダー油**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の植物や規格による組成の違いを、同種のロット差に置き換え。
+- 開始時の指摘　二次｜植物の品種による組成の違いと、規格で含量に幅を設ける例が脱落。
+- 根拠・該当箇所　COSMILEで着香、EFSAの製法欄と表1で開花部の水蒸気蒸留、規格範囲と4ロットの実測値を区別。Moleculesの同種の栽培品種・年別組成表でも差を確認。
+- 処置と再照合　品種と規格の情報を補い、ロット差を維持。飼料用の分析を化粧品の規格値や効能に転用しない。生成カードと根拠を再照合し、処置完了。最終確認 `9510d009c4b3eacb5e79253f51e29514f08bdd4b`。
+- [COSMILE Europe：LAVANDULA ANGUSTIFOLIA OIL](<https://cosmileeurope.eu/inci/detail/8190/lavandula-angustifolia-oil/>) ／ [EFSA：ラベンダー油の香気成分のロット間差（表1・2）](<https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.9017>) ／ [Molecules：ラベンダーの栽培品種・年別の精油組成（PDF9ページ）](<https://www.mdpi.com/1420-3049/26/18/5681/pdf?version=1631973491#page=9>)
+
+**台帳574　リシノレイン酸セチル**　初回判定「軽微」。
+
+- 変更履歴（`8cfe16b3` → `eb0027a5` → `4c50069f`）　初稿の参照先を表3から表5へ訂正。後の変更で構造と閉塞用途の定義を追加し、皮膜の説明を削除。
+- 開始時の指摘　二次｜水分が逃げにくくなる仕組みが脱落。 ／ 二次｜同じCIR表5の同じ行へのリンクがページ指定の有無だけで重複。
+- 根拠・該当箇所　CIR表5のCetyl Ricinoleate（10401-55-5）はエステルで閉塞用途。ChEBIの12位の水酸基、カナダ保健省のSKNCA-OCL、保湿剤総説表4の疎水性の膜を確認。
+- 処置と再照合　表5への直接リンクに統一。閉塞の仕組みを復元し、膜厚・蒸発抑制量は断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `9510d009c4b3eacb5e79253f51e29514f08bdd4b`。
+- [CIR：リシノレイン酸セチルの定義と用途（表5・PDF 44ページ）](<https://cir-safety.org/sites/default/files/alkyle032013rep.pdf#page=44>) ／ [ChEBI：リシノレイン酸の水酸基を持つ構造](<https://www.ebi.ac.uk/chebi/CHEBI:28592>) ／ [カナダ保健省：肌表面の水分蒸発を抑える配合用途の定義](<https://webprod.hc-sc.gc.ca/nhpid-bdipsn/pfsReq?id=68&ind=4&method=slct>) ／ [保湿剤の総説：水になじみにくい膜と水分の蒸発（表4）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6209602/>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了579/643、判断保留1、未処置63。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は570・571・572・573・574のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
