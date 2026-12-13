@@ -5213,3 +5213,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了544/643、判断保留1、未処置98。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は533・535・537・538・539のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳540〜544（540・541・542・543・544）
+
+確認日 2026-12-13。区間開始版 `6f82d6a641e006531c3782f3609b64f310a89148`。
+
+**台帳540　モノパルミチン酸ソルビタン**　初回判定「軽微」。
+
+- 変更履歴（`1698300f` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿のCIR参照をeb0027a5と6065b193で補強し、4c50069fでモノエステル主体の表現に変更。
+- 開始時の指摘　二次｜「モノ」がパルミチン酸一つの結合を指すことが分からなくなった。 ／ 二次｜乳化に役立つ親水部と親油部の説明が脱落。
+- 根拠・該当箇所　日本化粧品工業会の106816でパルミチン酸とソルビタンのモノエステルが主体、CIR表1のSorbitan Palmitate行で定義と乳化を確認。COSMILE同項の乳化剤の説明に親水部と親油部。
+- 処置と再照合　主体という限定を保って結合数と乳化の仕組みを復元。原料全体が単一分子とはせず、水や油への溶解度も断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `1b02ccf3e55e6938d04c0b2aa4ebbca638572672`。
+- [日本化粧品工業会：モノパルミチン酸ソルビタンの定義（PDF94ページ、106816）](<https://www.jcia.org/user/common/download/business/ingredients/drugexplain/qdlnl.pdf#page=94>) ／ [CIR：同一成分の定義と乳化用途（表1・PDF 10ページ）](<https://cir-safety.org/sites/default/files/sorbes122014FAR.pdf#page=10>) ／ [COSMILE Europe：乳化の用途と水・油になじむ部分の役割](<https://cosmileeurope.eu/inci/detail/15314/sorbitan-palmitate/>)
+
+**台帳541　モモ葉エキス**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿では保湿・整肌。4c50069fで美容液の例を加え、保湿をメーカーの配合例に限定。
+- 開始時の指摘　二次｜同じ葉の抽出物の機能欄にある保湿を一つの配合例に狭めた。
+- 根拠・該当箇所　COSMILEのPrunus persicaの葉とMoisturising・Skin Conditioning・Emollientを照合。潤姫桃子S1美容液は成分欄とモモ葉エキスの注記で保湿と明示。
+- 処置と再照合　保湿を一般用途に戻し、肌をやわらかくする説明を補完。美容液の例、果汁との部位の違いを維持。生成カードと根拠を再照合し、処置完了。最終確認 `1b02ccf3e55e6938d04c0b2aa4ebbca638572672`。
+- [COSMILE Europe：PRUNUS PERSICA LEAF EXTRACT](<https://cosmileeurope.eu/inci/detail/13339/prunus-persica-leaf-extract/>) ／ [潤姫桃子公式：同名のモモ葉エキスを保湿成分として配合した例](<https://uruhimemomoko-jp.com/s1serum/>)
+
+**台帳542　ヤシ脂肪酸アルギニン**　初回判定「軽微」。
+
+- 変更履歴（`5274d479` → `eb0027a5` → `fa73cddd` → `4c50069f`）　初稿の単独の洗浄用途をeb0027a5・fa73cdddで混合原料の用途に修正。4c50069fで洗い流す説明を削除。
+- 開始時の指摘　二次｜この原料を使った洗浄料で油汚れをすすぎ落とすという具体的な説明が脱落。
+- 根拠・該当箇所　味の素ヘルシーサプライのAR-12の3成分と用途、味の素資料の製品表のArginine Cocoate、Coconut AcidとL-Arginine、大韓化粧品協会1886の塩・整肌用途を照合。JP7199202B2でAR-12と皮脂汚れの洗い流し評価を確認。
+- 処置と再照合　塩の構造と整肌を補完。皮脂を落とす説明はAR-12を用いた洗浄料の例に戻し、単独の洗浄力や植物の産地は断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `1b02ccf3e55e6938d04c0b2aa4ebbca638572672`。
+- [味の素ヘルシーサプライ：ヤシ脂肪酸アルギニン（AR-12）](<https://www.ahs.ajinomoto.com/products/cosme/cosme_list.html>) ／ [味の素：アミノソープAR-12の組成と英語名（製品表）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMINOSOAP-AR-12-E-200729.pdf#page=2>) ／ [大韓化粧品協会：ヤシ脂肪酸アルギニンの塩の定義と整肌用途](<https://kcia.or.kr/cid/search/ingd_view.php?no=1886>) ／ [特許第7199202号：アミノソープAR-12と洗顔時の皮脂汚れの評価](<https://patents.google.com/patent/JP7199202B2/ja>)
+
+**台帳543　ヤシ脂肪酸スクロース**　初回判定「問題なし」。
+
+- 変更履歴（`5274d479` → `4c50069f`）　初稿の本文を維持し、4c50069fでエステルの組成に関する資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのSucrose Cocoateは糖・ヤシ油由来の脂肪酸と乳化・整肌・帯電防止、大韓化粧品協会6758はモノエステルを主とする混合物とエモリエント・乳化を明記。
+- 処置と再照合　情報補完。組合せをエステルの混合物と具体化し、肌をやわらかく整える働きと帯電防止も補った。生成カードと根拠を再照合し、処置完了。最終確認 `1b02ccf3e55e6938d04c0b2aa4ebbca638572672`。
+- [COSMILE Europe：SUCROSE COCOATE](<https://cosmileeurope.eu/inci/detail/15671/sucrose-cocoate/>) ／ [韓国化粧品協会：スクロースとヤシ油脂肪酸のエステル混合物](<https://kcia.or.kr/cid/search/ingd_view.php?no=6758>)
+
+**台帳544　ヤシ油アルキルグルコシド**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　初稿の洗浄と起泡に対し、4c50069fで起泡を原料例に限定し、洗浄の対象と製品例を省略。
+- 開始時の指摘　二次｜成分自体の起泡用途をメーカー例に狭めた。 ／ 二次｜油汚れを水で落としやすくする働きと洗顔料・シャンプーの具体例が脱落。
+- 根拠・該当箇所　COSMILEの組成、Cleansing・Foaming・Surfactantと解説中の油汚れ・シャンプーを照合。BASFのPlantacare 818 UP行で和名・非イオン性・起泡・洗顔料とシャンプー、Colonial Chemicalの同一INCIの製品説明でも起泡を確認。
+- 処置と再照合　起泡と具体例を復元し、非イオン性と混合物であることを補完。技術資料は検索経由で確認し、同じ製品の説明ページに変更。掲載の養潤液の配合目的は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `1b02ccf3e55e6938d04c0b2aa4ebbca638572672`。
+- [COSMILE Europe：COCO GLUCOSIDE](<https://cosmileeurope.eu/inci/detail/3641/coco-glucoside/>) ／ [BASF：プランタケア818 UPの表示名称と洗顔料・シャンプーでの用途（PDF10ページ）](<https://www.basf.com/dam/jcr%3A6afce776-cf0a-3a6c-b7f0-78c0eb2d6420/Printable_Product_Catalog_by_MG.pdf#page=10>) ／ [Colonial Chemical：SugaDet CG MBのINCI名と起泡性](<https://colonialchem.com/products/sugadet-cg-mb/>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了549/643、判断保留1、未処置93。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は540・541・542・543・544のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
