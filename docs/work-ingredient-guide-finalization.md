@@ -5978,3 +5978,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完3、無修正2、保留0。累計処置完了614/643、判断保留1、未処置28。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は610・611・613のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳615〜619（615・616・617・618・619）
+
+確認日 2026-12-14。区間開始版 `2f053318362ac2d6d9cea500b7e59461480de7e5`。
+
+**台帳615　1,2-ヘキサンジオール**　初回判定「問題なし」。
+
+- 変更履歴（`e38525e9` → `4c50069f`）　NISTの構造資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　NISTの構造式とCOSMILEの溶剤・整肌を確認。
+- 処置と再照合　名称の数字が示す水酸基の位置を補完。生成カードと根拠を再照合し、処置完了。最終確認 `4fe3f6910fb44362867683683dd4852d5ac8a96d`。
+- [COSMILE Europe：1 2 HEXANEDIOL](<https://cosmileeurope.eu/inci/detail/5/1-2-hexanediol/>) ／ [米国NIST：炭素6個と水酸基2つの構造](<https://webbook.nist.gov/cgi/cbook.cgi?ID=C6920225>)
+
+**台帳616　亜硫酸水素ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　酸化防止の対象を製品に限定。
+- 開始時の指摘　二次｜還元剤としての用途が脱落。
+- 根拠・該当箇所　OSHAのNaHSO3と別名、COSMILEのANTIOXIDANTとREDUCINGを照合。
+- 処置と再照合　特定の反応経路を断定せず還元用途を復元。生成カードと根拠を再照合し、処置完了。最終確認 `4fe3f6910fb44362867683683dd4852d5ac8a96d`。
+- [COSMILE Europe：SODIUM BISULFITE](<https://cosmileeurope.eu/inci/detail/14570/sodium-bisulfite/>) ／ [米国OSHA：亜硫酸水素Naの別名と化学物質の同定](<https://www.osha.gov/chemicaldata/614>)
+
+**台帳617　異性化糖**　初回判定「問題なし」。
+
+- 変更履歴（`e38525e9` → `fa73cddd`）　製品の保水と肌の保湿を区分しメーカー資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのHUMECTANT、PENTAVITINのINCI・肌の保湿、大韓化粧品協会774の糖混合物の再配列を確認。
+- 処置と再照合　製法資料を追加し肌の保湿に使う原料を例示。生成カードと根拠を再照合し、処置完了。最終確認 `4fe3f6910fb44362867683683dd4852d5ac8a96d`。
+- [COSMILE Europe：SACCHARIDE ISOMERATE](<https://cosmileeurope.eu/inci/detail/13941/saccharide-isomerate/>) ／ [dsm-firmenich：同一INCIの異性化糖の肌の保湿向け原料例](<https://www.dsm-firmenich.com/en/businesses/perfumery-beauty/beauty-care/products/pentavitin.html>) ／ [大韓化粧品協会：異性化糖の原料と製法](<https://kcia.or.kr/cid/search/ingd_view.php?no=774>)
+
+**台帳618　雲母チタン**　初回判定「問題なし」。
+
+- 変更履歴（`6ee78d80` → `4c50069f`）　技術者会誌を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　用語集の真珠光沢と干渉色、技術者会誌の還元処理の検討と通常の被覆雲母を区別。色材協会誌表1で通常の被覆膜厚と色の関係を確認。
+- 処置と再照合　干渉の説明と膜厚による色の例を補完。生成カードと根拠を再照合し、処置完了。最終確認 `4fe3f6910fb44362867683683dd4852d5ac8a96d`。
+- [日本化粧品技術者会：雲母チタンの定義と用途](<https://www.sccj-ifscc.com/library/glossary_detail/1197>) ／ [日本化粧品技術者会誌：薄片状の雲母と二酸化チタン層の干渉色](<https://www.jstage.jst.go.jp/article/sccj1979/21/3/21_3_238/_pdf#page=1>) ／ [色材協会誌：酸化チタンの膜厚と干渉色（表1）](<https://www.jstage.jst.go.jp/article/shikizai/88/5/88_132/_pdf#page=3>)
+
+**台帳619　液化石油ガス**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　噴射剤の対象を明記しNOAAを追加。
+- 開始時の指摘　初稿｜肌に残す目的を一律に否定する記述は噴射剤の例からは導けない。
+- 根拠・該当箇所　NOAAの混合組成と加圧液化、EP4331685A1段落0051の任意の噴射剤、協会の放出原理、ツルハのエビータ成分欄でLPGを確認。
+- 処置と再照合　組成例と圧力で押し出す仕組みに絞った。生成カードと根拠を再照合し、処置完了。最終確認 `4fe3f6910fb44362867683683dd4852d5ac8a96d`。
+- [欧州特許庁 EP4331685A1：エアゾール化粧料での用途例](<https://patentimages.storage.googleapis.com/e9/dd/54/0b8de2299ab620/EP4331685A1.pdf#page=6>) ／ [米国NOAA：液化石油ガスの混合組成と噴射剤用途](<https://cameochemicals.noaa.gov/chemical/987>) ／ [日本エアゾール協会：ガスの圧力と霧・泡の放出](<https://www.aiaj.or.jp/product/learn/>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了619/643、判断保留1、未処置23。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は615・616・617・618・619のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
