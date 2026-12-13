@@ -4846,3 +4846,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし0・軽微5・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了509/643、判断保留1、未処置133。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は497・498・499・500・501のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳502〜506（502・503・504・505・506）
+
+確認日 2026-12-13。区間開始版 `c0682e0d0ac161fe4279411734bd74d789a3f923`。
+
+**台帳502　ポリオキシプロピレンメチルグルコシド**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `eb0027a5` → `6065b193` → `4c50069f`）　eb0027a5で保湿出典を追加、6065b193でリンクを調整。4c50069fで規格を限定し旧PDFを追加。
+- 開始時の指摘　到達性｜496と同じ旧PDFが404へ転送。現行P-10製品ページの保湿剤という表示だけで肌の保湿まで断定しない。
+- 根拠・該当箇所　日油MG-10P・20Pと韓国協会4466・4469の平均数、COSMILEの肌・毛髪の調整、Lubrizolの保湿剤表示を確認。JP6359302B2の成分Bは10・20の対応、JP6517006B2の成分aは肌の保湿持続を考えた処方候補。
+- 処置と再照合　旧PDFを外し、特許の保湿の対象と処方上の位置付けを明記。生成カードと根拠を再照合し、処置完了。最終確認 `f91456f061a40d65351a017678b82835392a9e6d`。
+- [日油：メチルグルコシド誘導体の規格情報](<https://www.nof.co.jp/contents/cosmeticlounge/material/macbiobridemg.html>) ／ [COSMILE Europe：PPG-10 Methyl Glucose Ether](<https://cosmileeurope.eu/inci/detail/12852/ppg-10-methyl-glucose-ether/>) ／ [Lubrizol：PPG-10 Methyl Glucose Ether（Glucam P-10）の保湿用途](<https://www.lubrizol.com/solutions/products/beauty/detail-pages/glucam-p-10-humectant>) ／ [大韓化粧品協会：PPG-10メチルグルコースの平均数](<https://kcia.or.kr/cid/search/ingd_view.php?no=4466>) ／ [大韓化粧品協会：PPG-20メチルグルコースの平均数](<https://kcia.or.kr/cid/search/ingd_view.php?no=4469>) ／ [特許JP6359302B2：成分Bの規格名と表示名称](<https://patents.google.com/patent/JP6359302B2/ja>) ／ [特許JP6517006B2：保湿の持続を考慮した成分aの候補](<https://patents.google.com/patent/JP6517006B2/ja>)
+
+**台帳503　ポリクオタニウム-6**　初回判定「軽微」。
+
+- 変更履歴（`1698300f` → `4c50069f`）　初稿は皮膜と整髪を因果で結んだ。4c50069fでその説明を削除。
+- 開始時の指摘　二次｜因果の解消とともに、独立に裏付けられる整髪用途も消えた。
+- 根拠・該当箇所　CIR最終報告2頁は塩化ジメチルジアリルアンモニウムの単独重合体、水溶性、帯電防止、皮膜形成、整髪を明記。COSMILEの皮膚・毛髪の皮膜、厚労省2453頁の別名・水溶液と照合。
+- 処置と再照合　用途を分けて復元。水溶液表示を説明し、登録した洗顔料での使い道は断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `f91456f061a40d65351a017678b82835392a9e6d`。
+- [CIR：ポリクオタニウム-6の定義・配合目的](<https://www.cir-safety.org/sites/default/files/polyqu092021.pdf>) ／ [COSMILE Europe：皮膜を作る対象と帯電防止](<https://cosmileeurope.eu/inci/detail/12427/polyquaternium-6/>) ／ [厚生労働省：ポリ塩化ジメチルジメチレンピロリジニウム液の別名と定義（PDF2453ページ）](<https://www.mhlw.go.jp/content/001455270.pdf#page=2453>)
+
+**台帳504　ポリクオタニウム-7**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `4c50069f`）　4c50069fで髪の広がりを抑えるという個別性能の断定を避け、帯電防止に限定。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの機能欄は皮膚・毛髪等の皮膜と帯電防止、背景欄は陽電荷。花王は静電気による髪同士の反発を説明。東邦化学のMEポリマー09WPFで水と共重合体の内訳、マツモト交商のMerquat 550PRで外原規名・洗顔分野を確認。
+- 処置と再照合　情報補完。広がりは静電気一般の説明に分け、6と異なる共重合体であることと顔用の例を追加。生成カードと根拠を再照合し、処置完了。最終確認 `f91456f061a40d65351a017678b82835392a9e6d`。
+- [COSMILE Europe：POLYQUATERNIUM 7](<https://cosmileeurope.eu/inci/detail/12438/polyquaternium-7/>) ／ [東邦化学工業：MEポリマー09WPFの化学名と組成](<https://www.toho-chem.co.jp/products/industry/6/detail/101>) ／ [マツモト交商：Merquat 550PRの表示名称と用途分野](<https://matsumoto-trd.com/material/materialdetail.php?materialid=841>) ／ [花王：静電気と髪の広がり](<https://www.kao.com/jp/haircare/scalp-care/9-6/>)
+
+**台帳505　ポリクオタニウム-10**　初回判定「軽微」。
+
+- 変更履歴（`1698300f` → `4c50069f`）　初稿のJR-400の資料では乾湿別の評価は不明。4c50069fで英語版を追加し指通りの一般例に限定。
+- 開始時の指摘　二次｜セルロースと植物繊維の関係が抜けた。 ／ 二次｜同一表示の別原料で確認できる乾湿別の用途まで消えた。
+- 根拠・該当箇所　環境省1頁で植物繊維との関係を確認。DowのJR-400は水溶性・カチオン性・指通りと洗顔料用途、JR-30Mは同じINCIで濡れた髪と乾いた髪の両方のくし通りを明記。
+- 処置と再照合　由来と乾湿別の例を復元。二つの原料規格を明示し、登録3品が使う規格は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `f91456f061a40d65351a017678b82835392a9e6d`。
+- [Dow：ポリクオタニウム-10の原料資料](<https://www.dow.com/ja-jp/pdp.ucare-polymer-jr-400.084959z.html>) ／ [Dow：同じポリクオタニウム-10のJR-30Mと乾湿両方のくし通り](<https://www.dow.com/ja-jp/pdp.ucare-polymer-jr-30m.084958z.html>) ／ [環境省：植物の繊維とセルロース（PDF1ページ）](<https://www.env.go.jp/content/900441262.pdf#page=1>)
+
+**台帳506　ポリグリセリル-4ラウリルエーテル**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `4c50069f`）　4c50069fで乳化と構成部分の記載は維持し、なじみ方を削除。
+- 開始時の指摘　二次｜乳化の理解に役立つ親水部・親油部の対比を失った。
+- 根拠・該当箇所　COSMILEでグリセリンの平均数、ラウリル、乳化を確認。J-GLOBAL掲載抄録のML04の親水部と疎水基、ダイセルの表示名称・起泡と洗浄の試験を照合。
+- 処置と再照合　二つの部分を復元し、平均数と洗浄・泡立ちの原料例を補足。試験値を製品には当てはめない。生成カードと根拠を再照合し、処置完了。最終確認 `f91456f061a40d65351a017678b82835392a9e6d`。
+- [COSMILE Europe：POLYGLYCERYL 4 LAURYL ETHER](<https://cosmileeurope.eu/inci/detail/12219/polyglyceryl-4-lauryl-ether/>) ／ [J-GLOBAL掲載抄録：PGLAL ML04の親水部と疎水基](<https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201702229476957341>) ／ [ダイセル：PGLAL ML04の表示名称と洗浄力・起泡力](<https://www.daicel.com/material/product/cosme/pglal_ml04.html>) ／ [日本化粧品技術者会：疎水基と油へのなじみ方](<https://www.sccj-ifscc.com/library/glossary_detail/832>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了514/643、判断保留1、未処置128。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は502・503・504・505・506のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
