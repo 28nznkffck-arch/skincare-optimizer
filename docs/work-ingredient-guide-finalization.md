@@ -5436,3 +5436,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了564/643、判断保留1、未処置78。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は555・556・557・559のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳560〜564（560・561・562・563・564）
+
+確認日 2026-12-14。区間開始版 `fee6b44bd789310feeb04ede1aeb1086b47d3111`。
+
+**台帳560　ラウリン酸プロピレングリコール**　初回判定「問題なし」。
+
+- 変更履歴（`1698300f` → `4c50069f`）　初稿の本文を維持し表へのページ指定を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　CIR表1のPropylene Glycol Laurate行でラウリン酸とPGのエステル、エモリエント・乳化用途が一致。Dilaurateとは別行。
+- 処置と再照合　無修正。生成カードと根拠を再照合し、処置完了。最終確認 `1299bf068333598811223d543872384c817732f5`。
+- [CIR：プロピレングリコール脂肪酸エステルの定義と用途（表1）](<https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf>) ／ [CIR：ラウリン酸プロピレングリコールの定義と用途（表1・PDF 11ページ）](<https://www.cir-safety.org/sites/default/files/PGEste_122014_FR.pdf#page=11>)
+
+**台帳561　ラウリン酸ポリエチレングリコール-80ソルビタン**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　初稿のすすぎ時の説明を一般的な洗浄用途に縮小。
+- 開始時の指摘　二次｜ポリオキシエチレン鎖の親水性が脱落。 ／ 二次｜油汚れをすすぎやすくする説明が脱落。
+- 根拠・該当箇所　COSMILEの名称・洗浄欄、CIRのPEG-80 Sorbitan Laurate行で平均付加数を確認。親水基は技術者会、洗浄の仕組みは花王とCOSMILEの一般解説。
+- 処置と再照合　構造と油汚れの洗浄を復元し、80の意味を補足。除去率は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `1299bf068333598811223d543872384c817732f5`。
+- [COSMILE Europe：PEG 80 SORBITAN LAURATE](<https://cosmileeurope.eu/inci/detail/11128/peg-80-sorbitan-laurate/>) ／ [CIR：ラウリン酸PEG-80ソルビタンの構造と平均付加数（PDF14ページ）](<https://cir-safety.org/sites/default/files/PSorba_062015_FR_0.pdf#page=14>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>) ／ [花王：界面活性剤の親水基・親油基と油汚れを落とす仕組み](<https://www.kao.com/jp/qa/detail/16751/>)
+
+**台帳562　ラウリン酸ミリスチン酸ジエタノールアミド**　初回判定「問題なし」。
+
+- 変更履歴（`15c21f7c` → `4c50069f`）　初稿の反応原料の説明を2種のアミドの混合物と明確化しCIRを追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　外原規の同名各条は脂肪酸の混合比と当量のジエタノールアミンを指定。CIR表2でC12・C14のアミドと泡立ちの補助・増粘、COSMILEで洗浄等を確認。
+- 処置と再照合　混合物の説明を保ち、反応原料と規格上の比率を補足。生成カードと根拠を再照合し、処置完了。最終確認 `1299bf068333598811223d543872384c817732f5`。
+- [COSMILE Europe：LAURAMIDE MYRISTAMIDE DEA](<https://cosmileeurope.eu/inci/detail/8001/lauramide-myristamide-dea/>) ／ [CIR：ラウリン酸とミリスチン酸由来アミドの混合物（表2・PDF 20ページ）](<https://cir-safety.org/sites/default/files/amides092011FAR.pdf#page=20>) ／ [厚生労働省：ラウリン酸ミリスチン酸ジエタノールアミドの原料脂肪酸の比率と反応（外原規2021、PDF3154ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=3154>)
+
+**台帳563　ラウレス硫酸ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿の鎖の性質・ボディ洗浄料と皮脂の例を削り洗浄と起泡に集約。
+- 開始時の指摘　二次｜鎖の親水性が脱落。 ／ 二次｜ボディ洗浄料などで油汚れをすすぐ働きが脱落。
+- 根拠・該当箇所　COSMILEの化学名、洗浄・起泡・乳化欄とシャンプーやシャワージェルの説明。PCCのSLSとの比較でエトキシ化の違い、技術者会と花王で親水部と洗浄原理を確認。
+- 処置と再照合　鎖の性質と洗浄の例を復元し類似名との違いを明記。性能の強弱は比較しない。生成カードと根拠を再照合し、処置完了。最終確認 `1299bf068333598811223d543872384c817732f5`。
+- [COSMILE Europe：SODIUM LAURETH SULFATE](<https://cosmileeurope.eu/inci/detail/14857/sodium-laureth-sulfate/>) ／ [PCC Group：ラウリル硫酸Naとラウレス硫酸Naの構造の違い](<https://www.products.pcc.eu/en/inci-names/sodium-lauryl-sulfate/>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>) ／ [花王：界面活性剤の親水基・親油基と油汚れを落とす仕組み](<https://www.kao.com/jp/qa/detail/16751/>)
+
+**台帳564　ラウロイルグルタミン酸ジ(オクチルドデシル/フィトステリル/ベヘニル)**　初回判定「軽微」。
+
+- 変更履歴（`ebd4693f` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿から比較表の対象品種を明示し、二つの酸の部分と三種のアルコールの関係を明確化。混合物への改稿時に説明を短縮。
+- 開始時の指摘　二次｜ジエステルの結合箇所の説明が脱落。 ／ 二次｜唇に使う例が脱落。
+- 根拠・該当箇所　味の素のPS-306R構造・製品表、PS-304と306の比率注、LG1の表示名、CIR最終報告表1のベヘニルを含む三種の行を照合。花王のトワニー口紅はセラムリッチヴェールCPの一成分。
+- 処置と再照合　二か所の意味と口紅の配合例を復元。閉塞用途を補い、保湿は複合成分の例に限定。定義ページの本文を再取得できず構造資料で代替、暫定報告を最終版に更新。生成カードと根拠を再照合し、処置完了。最終確認 `1299bf068333598811223d543872384c817732f5`。
+- [味の素：製品比較表のPS-304（PS-306も同一INCI、組成比は別）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf#page=1>) ／ [味の素：ELDEW PS-203RとPS-306Rの構造・性状・用途（製品比較と製品表）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-PS-203R_306R-E-200729.pdf#page=2>) ／ [CIR最終報告：植物ステロールを含む混合エステルの組成と閉塞性の用途（表1、PDF10ページ）](<https://www.cir-safety.org/sites/default/files/FR_PhytosterylGlutamates_062023.pdf#page=10>) ／ [カナダ保健省：肌表面からの水分の蒸発を抑える用途の定義](<https://webprod.hc-sc.gc.ca/nhpid-bdipsn/pfsReq?id=68&ind=10&method=slct>) ／ [マツモト交商：Plandool-LG1の化粧品・医薬部外品名と固形状の例](<https://matsumoto-trd.com/material/materialdetail.php?materialid=2092>) ／ [花王：トワニーの口紅の複合保湿成分](<https://www.kao-kirei.com/ja/item/kbb/twany/4973167041499/>)
+
+今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了569/643、判断保留1、未処置73。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は561・562・563・564のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
