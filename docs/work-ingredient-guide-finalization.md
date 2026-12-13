@@ -5611,3 +5611,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了579/643、判断保留1、未処置63。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は570・571・572・573・574のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳575〜579（575・576・577・578・579）
+
+確認日 2026-12-14。区間開始版 `e4e9e5d0581d033f7dceac49e614ee71fb639e8a`。
+
+**台帳575　硫酸アルミニウムカリウム**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `4c50069f`）　初稿のカリミョウバンとの対応を結晶水を含む規格例に限定しUSPを追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　USPのPotassium Alumと外原規の同名各条で十二水和物を確認。COSMILEの制汗・収れんと、コーセーの配合例で皮脂分泌抑制を担う有効成分を区別。
+- 処置と再照合　国内の結晶水の数を補足。汗と皮脂の混同を防ぐため掲載品の有効成分を注記。生成カードと根拠を再照合し、処置完了。最終確認 `fcbb00e5fecc312d58a3b0dddaf64b78e02f6e93`。
+- [COSMILE Europe：POTASSIUM ALUM](<https://cosmileeurope.eu/inci/detail/12604/potassium-alum/>) ／ [米国薬局方：カリミョウバンの硫酸アルミニウムカリウム水和物の規格](<https://doi.usp.org/USPNF/USPNF_M1685_03_01.html>) ／ [厚生労働省：硫酸アルミニウムカリウムの組成と結晶水（外原規2021、PDF3265ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=3265>)
+
+**台帳576　硫酸ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿の粉末などの基剤という説明をかさ調整に変更し、水性処方の増粘資料を追加。
+- 開始時の指摘　二次｜基剤と断定しない形で残せる粉末製品の例が脱落。
+- 根拠・該当箇所　COSMILEの粘度・かさの調整、CIRの水系増粘・水溶性と表1の粉末の報告を照合。バスパウダーの剤型と硫酸Na表示も確認。
+- 処置と再照合　粉末の配合例と水系の増粘を明示。個々の粉末製品での基剤用途は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `fcbb00e5fecc312d58a3b0dddaf64b78e02f6e93`。
+- [COSMILE Europe：SODIUM SULFATE](<https://cosmileeurope.eu/inci/detail/15123/sodium-sulfate/>) ／ [CIR：硫酸ナトリウムの定義・水性処方の増粘用途](<https://journals.sagepub.com/doi/full/10.1177/10915818211015921>) ／ [ヨドバシカメラ：バスパウダーの剤型と全成分表示](<https://www.yodobashi.com/product/100000001010186511/>)
+
+**台帳577　硫酸バリウム**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `4c50069f`）　初稿に水への溶けにくさと組成の根拠を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの白色顔料名・着色・不透明化、CIRの組成と水に不溶の記載を確認。堺化学の板状硫酸バリウムの説明で用途例を確認。
+- 処置と再照合　透明感の対象を製品自体と明確にし、光の拡散は板状品の使用例に限定。生成カードと根拠を再照合し、処置完了。最終確認 `fcbb00e5fecc312d58a3b0dddaf64b78e02f6e93`。
+- [COSMILE Europe：BARIUM SULFATE](<https://cosmileeurope.eu/inci/detail/1465/barium-sulfate/>) ／ [CIR：硫酸バリウムの組成と水への溶けにくさ（PDF 2ページ）](<https://www.cir-safety.org/sites/default/files/barium062014final.pdf#page=2>) ／ [堺化学工業：板状硫酸バリウムの特徴と化粧品への応用（PDF5ページ）](<https://www.sakai-chem.co.jp/wp/wp-content/themes/sccojp/pdf/sakai-chem-company_profile.pdf#page=5>)
+
+**台帳578　硫酸マグネシウム**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `4c50069f`）　初稿の基剤・量という表現を粘度とかさに修正。成分の配合量と製品のかさの混同は解消済み。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの粘度・かさの調整、CIRの水溶性と七水和物の説明、Hallstarの油中水型クリームのMagnesium Sulfate行のStabilizerを確認。
+- 処置と再照合　エプソムソルトは七水和物の呼称、安定化は処方例に限定。生成カードと根拠を再照合し、処置完了。最終確認 `fcbb00e5fecc312d58a3b0dddaf64b78e02f6e93`。
+- [COSMILE Europe：MAGNESIUM SULFATE](<https://cosmileeurope.eu/inci/detail/8562/magnesium-sulfate/>) ／ [CIR：硫酸マグネシウムの性質とエプソムソルト（PDF2ページ）](<https://www.cir-safety.org/sites/default/files/magnes062014final.pdf#page=2>) ／ [Hallstar：油中水型クリームの処方例と安定化剤の欄](<https://www.hallstarbeauty.com/formula/daily-dose-of-natural-sunscreen-spf-15/>)
+
+**台帳579　硫酸亜鉛**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `4c50069f`）　初稿の収れんと酸化亜鉛との違いを維持し比較資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのZinc Sulfateの収れん・微生物の増殖を抑える用途とZinc OxideのUV Filterを区別。資生堂のオードカルマンNの全成分に両方の記載。
+- 処置と再照合　併記例と用途を補完。収れん化粧水自体の紫外線防御効果や肌への殺菌効果は示していない。生成カードと根拠を再照合し、処置完了。最終確認 `fcbb00e5fecc312d58a3b0dddaf64b78e02f6e93`。
+- [COSMILE Europe：ZINC SULFATE](<https://cosmileeurope.eu/inci/detail/17146/zinc-sulfate/>) ／ [COSMILE Europe：比較する紫外線防御成分の酸化亜鉛](<https://cosmileeurope.eu/inci/detail/17131/zinc-oxide/>)
+
+今回の5件は問題なし4・軽微1・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了584/643、判断保留1、未処置58。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は575・576・577・578・579のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
