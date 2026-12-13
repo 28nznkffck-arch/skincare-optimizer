@@ -5165,3 +5165,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了539/643、判断保留1、未処置103。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は528・529・530・531・532のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳533〜539（533・535・537・538・539）
+
+確認日 2026-12-13。区間開始版 `034dcd5b446221e5d27128220f54336fed3833a8`。
+
+**台帳533　メチルハイドロジェンポリシロキサン**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `4c50069f`）　初稿からHYDROGEN DIMETHICONEのみで説明し、4c50069fで作用対象と構造資料を追加。
+- 開始時の指摘　初稿｜医薬部外品の収載名が一つの化粧品表示名だけに対応するように読め、皮膜形成をどの原料に適用できるかが不明。
+- 根拠・該当箇所　信越化学のKF-9901とKF-99-Pは同一の外原規収載名で、化粧品表示名称は順にハイドロゲンジメチコンとメチコン。両方に粉体の疎水化を明記。前者について大韓化粧品協会の構造とCOSMILEの皮膜形成対象を照合。
+- 処置と再照合　ケイ素と水素の結合を残し、皮膜形成は対応する種類に限定。粉体処理の例と2通りの表示名を補完し、掲載商品の規格は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `ca1cb1a8b8c32d64bb3d7cf0550c7983cad37893`。
+- [信越化学工業：KF-99-Pの医薬部外品原料名と化粧品表示名、粉体処理](<https://www.silicone.jp/guide/cosme/products/kf-99-p/>) ／ [信越化学工業：KF-9901の医薬部外品原料名と化粧品表示名、粉体処理](<https://www.silicone.jp/guide/cosme/products/kf-9901/>) ／ [COSMILE Europe：HYDROGEN DIMETHICONE](<https://cosmileeurope.eu/inci/detail/6570/hydrogen-dimethicone/>) ／ [韓国化粧品協会：ハイドロゲンジメチコンの構造式・定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=4534>)
+
+**台帳535　メチルフェニルポリシロキサン**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `eb0027a5` → `4c50069f`）　初稿にeb0027a5で信越化学の用途資料を追加。4c50069fで系列と低粘度品の例に限定。
+- 開始時の指摘　二次｜他の油性成分との相溶性をシリコーン油だけに狭め、同じ収載名の原料で確認できる他の油剤の例が脱落。 ／ 二次｜規格ごとの粘度の違いが脱落。
+- 根拠・該当箇所　WO2020209169A1のシリコーンオイル列挙と信越化学のカタログ8頁で表示名を照合。同社の系列説明で構造・高屈折率・光沢、KF-56Aの相溶性表でシリコーン油とスクワラン等への可溶、製品一覧で粘度差を確認。
+- 処置と再照合　粘度差とシリコーン油以外との相溶性を具体的な規格と試験に限定して復元。成分名の根拠を国内メーカーの該当頁に集約した。生成カードと根拠を再照合し、処置完了。最終確認 `ca1cb1a8b8c32d64bb3d7cf0550c7983cad37893`。
+- [信越化学工業：メチルフェニル系の各原料と医薬部外品の収載名（PDF8ページ）](<https://www.silicone.jp/catalog/pdf/pc_j.pdf#page=8>) ／ [信越化学：メチルフェニル系シリコーンの光沢・相溶性用途](<https://www.shinetsusilicone-global.com/guide/cosme/product/category/phenyl-silicone/>) ／ [信越化学工業：KF-56Aの各種油剤との相溶性と製品別の粘度](<https://www.silicone.jp/guide/cosme/products/kf-56a/>)
+
+**台帳537　メトキシケイヒ酸エチルヘキシル**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1`）　初稿から解説・出典に変更なし。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEの別名・UV-Bの吸収域・UV Filterで初稿を確認。UV AbsorberとLight Stabilizerは製品の保護。欧州委員会SCCS意見書3.1.1で2-ethylhexyl-p-methoxycinnamateとOctyl methoxycinnamateの表記を照合。
+- 処置と再照合　情報補完。日焼け止めで肌を守る用途と製品の光劣化を抑える用途を区別。配合例のクレンジング製品に日焼け止めの機能を帰属させない。生成カードと根拠を再照合し、処置完了。最終確認 `ca1cb1a8b8c32d64bb3d7cf0550c7983cad37893`。
+- [COSMILE Europe：ETHYLHEXYL METHOXYCINNAMATE](<https://cosmileeurope.eu/inci/detail/5484/ethylhexyl-methoxycinnamate/>) ／ [欧州委員会SCCS：エチルヘキシルとオクチルの名称対応（3.1.1、PDF8ページ）](<https://health.ec.europa.eu/document/download/3166a978-06de-4526-b25e-8d5a66943a2e_en?filename=sccs_o_294.pdf#page=8>)
+
+**台帳538　メマツヨイグサ種子エキス**　初回判定「問題なし」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の種子由来・整肌・月見草油との違いを維持し、4c50069fで別原料の油の資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのOenothera biennisの種子エキス・整肌と油の由来を照合。一丸ファルコスのルナホワイト Bで科名・抽出部位・化粧品と医薬部外品の名称を確認。ロート製薬の頭皮用美容液は注1で抽出液を保湿成分と明記。
+- 処置と再照合　情報補完。表示の違い、搾った油との区別、頭皮用美容液での保湿例を明示。油の成分や働きは移していない。生成カードと根拠を再照合し、処置完了。最終確認 `ca1cb1a8b8c32d64bb3d7cf0550c7983cad37893`。
+- [COSMILE Europe：OENOTHERA BIENNIS SEED EXTRACT](<https://cosmileeurope.eu/inci/detail/9673/oenothera-biennis-seed-extract/>) ／ [COSMILE Europe：同じ種子から採る月見草油（別原料）](<https://cosmileeurope.eu/inci/detail/9670/oenothera-biennis-oil/>) ／ [一丸ファルコス：ルナホワイト Bの抽出部位、月見草油との違いと表示名称](<https://www.ichimaru.co.jp/cosmetics/90>) ／ [ロート製薬：頭皮用美容液の保湿成分（注1）](<https://jp.rohto.com/episteme/stem-scalp-essence>)
+
+**台帳539　メリロートエキス**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の着香・収れんから、4c50069fで植物と整肌の根拠を追加し、収れんは根拠未確認として削除。
+- 開始時の指摘　二次｜同じ化粧品原料の機能欄に明記された収れんが脱落。
+- 根拠・該当箇所　熊本大学でマメ科と学名、香栄興業のメリロート抽出液で和名とINCIを照合。COSMILEのMelilotus Officinalis ExtractのADSTRINGENTは肌の引き締め、FRAGRANCEは着香。大韓化粧品協会の整肌と着香、資生堂注4のグリセリンとの保湿例を確認。
+- 処置と再照合　収れんを化粧品の機能欄から復元し、整肌も維持。保湿は組合せに限定。全草と花・葉など規格ごとに異なる抽出部位や生薬用途を一律に適用しない。生成カードと根拠を再照合し、処置完了。最終確認 `ca1cb1a8b8c32d64bb3d7cf0550c7983cad37893`。
+- [香栄興業：メリロート抽出液の化粧品表示名称とINCI名](<https://www.koei-pcf.co.jp/products/cosme/cosme02.html>) ／ [COSMILE Europe：MELILOTUS OFFICINALIS EXTRACT](<https://cosmileeurope.eu/inci/detail/8779/melilotus-officinalis-extract/>) ／ [韓国化粧品協会：同一植物エキスの着香・整肌用途](<https://kcia.or.kr/cid/search/ingd_view.php?no=2506>) ／ [熊本大学薬学部薬用植物園：セイヨウエビラハギの同一学名とマメ科](<https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/004584.php>) ／ [資生堂：メリロートエキスとグリセリンを組み合わせた保湿成分（注4）](<https://corp.shiseido.com/jp/news/detail.html?n=00000000003509>)
+
+今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了544/643、判断保留1、未処置98。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は533・535・537・538・539のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
