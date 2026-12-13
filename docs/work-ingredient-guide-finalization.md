@@ -5484,3 +5484,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了569/643、判断保留1、未処置73。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は561・562・563・564のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳565〜569（565・566・567・568・569）
+
+確認日 2026-12-14。区間開始版 `ab3fb6cbdc3b1d28cf2e46418d78567b559ac09b`。
+
+**台帳565　ラウロイルグルタミン酸ジ(コレステリル・オクチルドデシル)**　初回判定「問題なし」。
+
+- 変更履歴（`ebd4693f` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿から比較表のCL-202を特定し、結合箇所と液状の規格例を明記。用途欄にも例示の限定を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　工業会2600の混合アルコールと簡略名、味の素のCLシリーズの用途、比較表CL-202のINCI、一覧のCAS 245443-07-6とLiquidが対応。ベヘニルを含む2601は除外。
+- 処置と再照合　原料例を具体化し、混合アルコールの根拠を補完。生成カードと根拠を再照合し、処置完了。最終確認 `14d22e18dd65132c8e195e4f2cd64c6a43eb092a`。
+- [味の素：製品比較表のCL-202（同一INCIのグレード）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf#page=1>) ／ [味の素：CL-202のジエステルの名称・INCI・液状規格（製品一覧・PDF 12ページ）](<https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-99da9055-2472-422a-ae41-159c4e339d77/5304556f-8198-4116-8c1e-3a1feddf8769.pdf#page=12>) ／ [日本化粧品工業会：医薬部外品の原料名・簡略名と組成（連番2600）](<https://www.jcia.org/user/common/download/business/ingredients/drugexplain/qdlnl.pdf#page=102>)
+
+**台帳566　ラウロイルグルタミン酸ジ(フィトステリル/オクチルドデシル)**　初回判定「問題なし」。
+
+- 変更履歴（`ebd4693f` → `eb0027a5` → `6065b193` → `4c50069f`）　比較表のPS-203に絞り、混合物の定義と液状規格を明示。用途を例示に限定。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　工業会2602とLG2の表示名、CIR最終報告表1でベヘニルを含まない行と閉塞用途、味の素のPS-203Rで液状・エモリエント用途を照合。LG2の特徴欄は洗浄系の泡質改善を記載。
+- 処置と再照合　硬さの異なる類似品と区別し、肌の水分蒸発を抑える用途と洗浄料での原料例を補足。暫定報告を最終版に更新。生成カードと根拠を再照合し、処置完了。最終確認 `14d22e18dd65132c8e195e4f2cd64c6a43eb092a`。
+- [味の素：製品比較表のPS-203（同一INCIのグレード）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-APS-307-E-200729.pdf#page=1>) ／ [日本化粧品工業会：医薬部外品の原料名・簡略名と組成（連番2602）](<https://www.jcia.org/user/common/download/business/ingredients/drugexplain/qdlnl.pdf#page=103>) ／ [CIR最終報告：植物ステロールを含む混合エステルの組成と閉塞性の用途（表1、PDF10ページ）](<https://www.cir-safety.org/sites/default/files/FR_PhytosterylGlutamates_062023.pdf#page=10>) ／ [カナダ保健省：肌表面からの水分の蒸発を抑える用途の定義](<https://webprod.hc-sc.gc.ca/nhpid-bdipsn/pfsReq?id=68&ind=10&method=slct>) ／ [味の素：ELDEW PS-203RとPS-306Rの構造・性状・用途（製品比較と製品表）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-ELDEW-PS-203R_306R-E-200729.pdf#page=2>) ／ [マツモト交商：Plandool-LG2の表示名・液状規格と洗浄料での用途](<https://matsumoto-trd.com/material/materialdetail.php?materialid=2093>)
+
+**台帳567　ラウロイルグルタミン酸ジオクチルドデセス-2**　初回判定「軽微」。
+
+- 変更履歴（`15c21f7c` → `4c50069f`）　初稿の由来と親油性の説明を名称に置換。溶剤用途はクリームの例に限定。
+- 開始時の指摘　二次｜ラウリン酸とグルタミン酸に由来する構造が脱落。 ／ 二次｜油になじむ部分の説明が脱落。
+- 根拠・該当箇所　AMITER LGOD-2(H)の表示名・51-503166と大韓化粧品協会のジエステル定義を照合。CIRでラウロイル基の由来、技術者会で高級アルコール由来の疎水部を確認。セララボの成分別溶剤欄を参照。
+- 処置と再照合　親油性は炭化水素部分に限定して由来とともに復元。整肌と毛髪用途を補い、クリーム例を洗顔料に転用しない。生成カードと根拠を再照合し、処置完了。最終確認 `14d22e18dd65132c8e195e4f2cd64c6a43eb092a`。
+- [日本エマルジョン：AMITER LGOD-2(H)の規格](<https://ahs-amisoft.jp/html/user_data/assets/pdf/others/inci/LGOD-2%28H%29_INCI_JP.pdf>) ／ [セララボ：製品での配合目的](<https://cores-ec.site/ceralabo/products/detail/1163>) ／ [大韓化粧品協会：ジエステルの構造と肌・髪への用途](<https://kcia.or.kr/cid/search/ingd_view.php?no=5189>) ／ [CIR：ラウロイルグルタミン酸の構造と反応原料（PDF9ページ）](<https://www.cir-safety.org/sites/default/files/aaaamd022013slr.pdf#page=9>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>)
+
+**台帳568　ラウロイルリシン**　初回判定「問題なし」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　初稿の整肌・粘度調整を維持し、構造の出典を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　大韓化粧品協会5363のリシン誘導体、COSMILEの整肌・粘度調整・毛髪用途を確認。味の素のAMIHOPE LLは同一INCIで扁平な六角形の結晶。複数成分を含むSBシリーズとは区別。
+- 処置と再照合　毛髪用途と、粉末の形状が感触に関係する原料例を補足。生成カードと根拠を再照合し、処置完了。最終確認 `14d22e18dd65132c8e195e4f2cd64c6a43eb092a`。
+- [COSMILE Europe：LAUROYL LYSINE](<https://cosmileeurope.eu/inci/detail/8096/lauroyl-lysine/>) ／ [韓国化粧品協会：リシンのラウロイル誘導体の構造](<https://kcia.or.kr/cid/search/ingd_view.php?no=5363>) ／ [味の素：AMIHOPE LLの成分名・結晶の形と感触（PDF1ページ）](<https://ajiaminoscience.eu/personalcare/wp-content/uploads/2021/04/Ajinomoto-Brochure-AMIHOPE-LL-E-200729.pdf#page=1>)
+
+**台帳569　ラノリン**　初回判定「軽微」。
+
+- 変更履歴（`d56ebf6a` → `eb0027a5` → `4c50069f`）　羊毛由来の説明に用途出典を追加し、抱水性を無水品の例に限定した際に剤形例を削除。
+- 開始時の指摘　二次｜肌をなめらかに保つクリームでの使用例が脱落。
+- 根拠・該当箇所　山桂産業のウールグリース精製、COSMILEの使用製品と背景欄のハンドクリーム基剤、FCCのLanolin, AnhydrousのDescriptionで水に不溶でも約2倍量の水と混ざることを確認。
+- 処置と再照合　ハンドクリーム例を復元。無水品の規格と配合製品を分け、水への溶解と抱水の違いを補足。生成カードと根拠を再照合し、処置完了。最終確認 `14d22e18dd65132c8e195e4f2cd64c6a43eb092a`。
+- [山桂産業：ラノリンと精製品の原料資料](<https://www.yamakei.jp/product/lanolin/>) ／ [COSMILE Europe：ラノリンの油性基剤・エモリエント用途](<https://cosmileeurope.eu/inci/detail/7960/lanolin/>) ／ [米国食品化学品規格集：羊毛由来の無水ラノリンが水を取り込む性質](<https://doi.usp.org/USPFCC/FCC_F100401_03_01.html>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了574/643、判断保留1、未処置68。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は565・566・567・568・569のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
