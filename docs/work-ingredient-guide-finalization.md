@@ -6249,3 +6249,35 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了639/643、判断保留1、未処置3。
 
 区間開始版と18件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は636・637・638・639・640のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳641〜643（641・642・643）
+
+確認日 2026-12-14。区間開始版 `9d9a0b8609b85757d4d8173b4bdaaea7b0c04827`。
+
+**台帳641　白金**　初回判定「問題なし」。
+
+- 変更履歴（`f1980fef` → `4c50069f`）　初稿の整肌用途と粒径等の限定を維持し、元素の資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　英国王立化学会の原子番号78・金属の記述、田中貴金属の和名、COSMILEのPLATINUMの整肌と酸化防止の機能欄を照合。オバジXの2品は成分欄に白金と表示。
+- 処置と再照合　酸化防止の対象を製品に含まれる成分と明記。コロイドや粒径は表示から推定せず、個別製品の用途にも広げなかった。生成カードと根拠を再照合し、処置完了。最終確認 `b1b5fe2f8bb55c81747b53d54990e3fa67d7a199`。
+- [COSMILE Europe：白金の整肌用途と配合成分の酸化防止](<https://cosmileeurope.eu/inci/detail/17262/platinum/>) ／ [英国王立化学会：白金（Pt）の元素情報](<https://periodic-table.rsc.org/element/78/platinum>) ／ [田中貴金属：白金とプラチナの呼び名](<https://www.tanaka.co.jp/knowledge/fun-facts/gold-purity/>)
+
+**台帳642　飽和脂肪酸グリセリル**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `4c50069f`）　乳化の説明をエモリエント・油分の増粘に替え、飽和の意味を削除。次に増粘の対象を製品全般に変更。
+- 開始時の指摘　初稿｜脂肪酸の種類やエステルの割合が規格で異なるという比較を、引用資料からは確認できない。 ／ 二次｜炭素間に二重結合がないという特徴が脱落。 ／ 二次｜油性の処方での増粘用途が不明瞭になった。
+- 根拠・該当箇所　厚労省の外原規2386頁で主な脂肪酸4種とモノ・ジ・トリの混合物を確認。農水省の構造説明、IOIの機能欄、和文資料5頁の部外品名と綿半のSOFTISAN 100の油性製品・乳濁液用途を照合。旧特許WO2018194179A1のB成分はHLBが7以下の界面活性剤で、単一のモノエステルやポリグリセリルも含む。
+- 処置と再照合　飽和の意味と油性製品での用途を復元し、原料規格の定義と品番の用途を区別。旧特許から混合物の乳化作用は推定しない。旧規格URLは直接取得できず、同名項目の本文を確認できた厚労省掲載版へ更新。生成カードと根拠を再照合し、処置完了。最終確認 `b1b5fe2f8bb55c81747b53d54990e3fa67d7a199`。
+- [厚生労働省：飽和脂肪酸グリセリルの定義（医薬部外品原料規格、PDF2386ページ）](<https://www.mhlw.go.jp/content/001455270.pdf#page=2386>) ／ [農林水産省：飽和脂肪酸と炭素間の二重結合](<https://www.maff.go.jp/j/syouan/seisaku/trans_fat/t_kihon/fatty_acid.html>) ／ [農林水産省：モノ・ジ・トリグリセリドの構造](<https://www.maff.go.jp/j/syouan/seisaku/trans_fat/t_kihon/fat_oil.html>) ／ [IOI Oleo：SOFTISAN 100のエモリエント・増粘用途](<https://www.ioioleo.de/en/personal-care/product/softisan-100/>) ／ [綿半トレーディング：SOFTISAN 100の部外品名と油性製品・乳濁液での用途](<https://tr.organic-materials.com/cosmetics/294/>) ／ [IOI Oleo・国内取扱元：品番と医薬部外品表示名の対応（PDF5ページ）](<https://tr.organic-materials.com/cms/wp-content/uploads/2020/09/1_TDSC_SOFTISAN_100_142_154_final%E5%92%8C%E6%96%87.pdf#page=5>)
+
+**台帳643　β-カロチン**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `eb0027a5` → `4c50069f`）　初稿の本文を保ち、FDAの着色料表、続いてChEBIと米国規則を追加。
+- 開始時の指摘　初稿｜ニンジンの例と黄〜橙色の範囲を支える資料が不足。 ／ 二次｜追加したChEBIの出典ラベルは黄橙色を含むが、定義は赤橙色。
+- 根拠・該当箇所　農研機構のニンジンの橙色、ChEBI 17579の分類と色、Sun Chemicalの藻類由来N70-2317の黄〜橙色を照合。粧工連の全成分表示自主基準3頁、FDAの化粧品欄と米国規則73.2095(b)は着色。COSMILEの機能欄は整肌等で、着色を挙げていない。
+- 処置と再照合　植物での色と化粧品原料の発色例を分けて保持。整肌用途を補完し、食品の栄養作用や掲載2品の色の由来は推定していない。生成カードと根拠を再照合し、処置完了。最終確認 `b1b5fe2f8bb55c81747b53d54990e3fa67d7a199`。
+- [農研機構：ニンジンのβ-カロテンとカロテノイドの色](<https://www.naro.go.jp/laboratory/nivfs/kiso/color_shikiso/contents/carotenoid.html>) ／ [ChEBI：β-カロテンの分類と赤橙色の色素としての性質](<https://www.ebi.ac.uk/chebi/CHEBI:17579>) ／ [日本化粧品工業連合会：着色剤の例に挙げられたβ-カロチン（PDF3ページ）](<https://www.jcia.org/user/common/download/business/guideline/201807basis.pdf#page=3>) ／ [Sun Chemical：藻類由来のβ-カロテンを使った化粧品用色素の発色（N70-2317）](<https://www.sunchemical.com/release-two-new-sunpuro-natural-colors/>) ／ [COSMILE Europe：β-カロテンの整肌用途](<https://cosmileeurope.eu/inci/detail/1640/beta-carotene/>) ／ [米国FDA：β-Caroteneの化粧品の着色用途（21 CFR 73.2095）](<https://www.fda.gov/industry/color-additives/summary-color-additives-use-united-states-foods-drugs-cosmetics-and-medical-devices>) ／ [米国連邦規則：化粧品の着色用途の該当条文（21 CFR 73.2095）](<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol1/xhtml/CFR-2024-title21-vol1-sec73-2095.html>)
+
+今回の3件は問題なし1・軽微2・重大0・根拠確認不能0。是正・補完3、無修正0、保留0。累計処置完了642/643、判断保留1、未処置0。
+
+区間開始版と18件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は641・642・643のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
