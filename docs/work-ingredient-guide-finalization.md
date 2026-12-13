@@ -5755,3 +5755,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし4・軽微1・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了594/643、判断保留1、未処置48。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は585・586・587・589のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳590〜594（590・591・592・593・594）
+
+確認日 2026-12-14。区間開始版 `4496bc44e74c63c986e18a809c53700a495a6e15`。
+
+**台帳590　ローズヒップ油**　初回判定「問題なし」。
+
+- 変更履歴（`04532efe` → `6065b193` → `4c50069f`）　初稿の果実油の例に外原規を追加し、種子油を用途の根拠に変更。果肉油との区別を注記し、花油との比較も追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　外原規はRosa caninaとRosa rubiginosaの種子の圧搾。COSMILEで両種の種子油にエモリエント、別項のカニナバラ果肉油とダマスクバラ花油は部位が異なることを確認。
+- 処置と再照合　規格のもう一種を補足し、掲載品でどちらを使用したかは断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `a09b44b80fba6f847ebba50853808656b3f4e8d0`。
+- [COSMILE Europe：ROSA CANINA FRUIT OIL](<https://cosmileeurope.eu/inci/detail/13789/rosa-canina-fruit-oil/>) ／ [厚生労働省：医薬部外品「ローズヒップ油」の原料部位（PDF 3354ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=3354>) ／ [COSMILE Europe：カニナバラ種子油の部位とエモリエント用途](<https://cosmileeurope.eu/inci/detail/28672/rosa-canina-seed-oil/>) ／ [COSMILE Europe：比較する別原料のダマスクバラ花油](<https://cosmileeurope.eu/inci/detail/13808/rosa-damascena-flower-oil/>) ／ [COSMILE Europe：ローザ・ルビギノーサの種子油とエモリエント用途](<https://cosmileeurope.eu/inci/detail/13838/rosa-rubiginosa-seed-oil/>)
+
+**台帳591　ローズ水**　初回判定「軽微」。
+
+- 変更履歴（`5274d479` → `eb0027a5` → `4c50069f`）　初稿の規格差をダマスクバラの蒸留例に置き換え、精油の比較資料を追加。
+- 開始時の指摘　二次｜使うバラの種類や製法を規格ごとに見るという説明が脱落。
+- 根拠・該当箇所　掲載3品は医薬部外品。厚労省のローズ水各条で2種の花の水蒸気蒸留による水層を確認。COSMILEで各花水の整肌・皮膚保護とダマスクバラ花水の着香を照合。東京企画の例は花弁の蒸留で種の指定なし。
+- 処置と再照合　国内規格の植物と製法を復元し、精油と区別。海外の別規格や個別商品に国内規格以外の製法を当てはめない。生成カードと根拠を再照合し、処置完了。最終確認 `a09b44b80fba6f847ebba50853808656b3f4e8d0`。
+- [東京企画販売：ローズ水の用途例](<https://www.to-plan.co.jp/product/beauty/lotion.html>) ／ [COSMILE Europe：ダマスクバラ花水の水蒸気蒸留と着香用途](<https://cosmileeurope.eu/inci/detail/13810/rosa-damascena-flower-water/>) ／ [COSMILE Europe：花水と異なるダマスクバラ花油](<https://cosmileeurope.eu/inci/detail/13808/rosa-damascena-flower-oil/>) ／ [厚生労働省：医薬部外品のローズ水に使うバラと蒸留後の水層（PDF3334ページ）](<https://www.mhlw.go.jp/content/001455270.pdf#page=3334>) ／ [COSMILE Europe：セイヨウバラ花水の製法と整肌・皮膚保護用途](<https://cosmileeurope.eu/inci/detail/13801/rosa-centifolia-flower-water/>)
+
+**台帳592　ローマカミツレ花油**　初回判定「問題なし」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿のローマンカモミールの用途とジャーマン種との区別に比較資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのAnthemis nobilisの部位と着香・整肌、Chamomilla recutitaの別項、山本香料の和名・INCI・採油部位と方法、マツキヨの2品の成分欄を確認。
+- 処置と再照合　精油を得る方法を具体化し、植物の違いを学名で示した。生成カードと根拠を再照合し、処置完了。最終確認 `a09b44b80fba6f847ebba50853808656b3f4e8d0`。
+- [COSMILE Europe：ANTHEMIS NOBILIS FLOWER OIL](<https://cosmileeurope.eu/inci/detail/1068/anthemis-nobilis-flower-oil/>) ／ [COSMILE Europe：別の植物のジャーマンカモミール油](<https://cosmileeurope.eu/inci/detail/3050/chamomilla-recutita-oil/>) ／ [山本香料：ローマカミツレ花油の表示名・学名・採油方法](<https://www.ypcyy.co.jp/product/natural/herbal/chamomile-roman-oil/>) ／ [山本香料：ジャーマンカモミールとローマンカモミールの比較](<https://www.ypcyy.co.jp/product/natural/herbal/chamomile-blue-oil/>)
+
+**台帳593　(C9-12)アルカン**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `4c50069f`）　初稿に炭素数の定義を追加した際、溶かす相手と製品ののびを削除。
+- 開始時の指摘　二次｜油性成分を溶かして均一に混ぜる具体例が脱落。 ／ 二次｜製品を伸ばしやすくする用途が脱落。
+- 根拠・該当箇所　大韓化粧品協会17157とCOSMILEで炭素数と飽和炭化水素の混合物、溶剤・エモリエント用途を確認。MomentiveのHarmonie Soft fluidのINCI、のびと揮発性、1対1の溶解性表のJojoba oil行を照合。
+- 処置と再照合　同一INCIの原料例として復元。分散のみの原料と溶解する油を区別し、掲載品での割合は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `a09b44b80fba6f847ebba50853808656b3f4e8d0`。
+- [COSMILE Europe：C9 12 ALKANE](<https://cosmileeurope.eu/inci/detail/2333/c9-12-alkane/>) ／ [韓国化粧品協会：同一INCIの炭素数とアルカン混合物の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=17157>) ／ [Momentive：Harmonie Soft fluidの用途と溶解性（PDF1〜2ページ）](<https://www.momentive.com/content/dam/momentive/en-us/products/tds/harmonie/HARMONIE-SOFT-FLUID.pdf#page=2>)
+
+**台帳594　(C12-20)アルキルグルコシド**　初回判定「問題なし」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　初稿にCIRの構造定義を追加。用途の脱落なし。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　CIR表1の炭素数と糖の縮合、COSMILEの洗浄・乳化、技術者会の親水基と疎水基を確認。SEPPICのMONTANOV L欄はC14-22 Alcoholsと組み合わせる水中油型の乳化剤。
+- 処置と再照合　親水部と親油部を説明し、水中油型は混合原料の使用例に限定。生成カードと根拠を再照合し、処置完了。最終確認 `a09b44b80fba6f847ebba50853808656b3f4e8d0`。
+- [COSMILE Europe：C12 20 ALKYL GLUCOSIDE](<https://cosmileeurope.eu/inci/detail/2189/c12-20-alkyl-glucoside/>) ／ [CIR：炭素数12～20のアルコールとグルコースの縮合物の定義（表1）](<https://www.cir-safety.org/sites/default/files/decylg122011FRx.pdf#page=13>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>) ／ [SEPPIC：MONTANOV Lの構成成分と水中油型の乳化用途（PDF27ページ）](<https://www.seppic.com/sites/seppic/files/2023/07/11/2023%20Index%20-%20Seiwa%20_compressed.pdf#page=27>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了599/643、判断保留1、未処置43。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は590・591・592・593・594のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
