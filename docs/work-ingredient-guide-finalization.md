@@ -4894,3 +4894,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了514/643、判断保留1、未処置128。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は502・503・504・505・506のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳507〜511（507・508・509・510・511）
+
+確認日 2026-12-13。区間開始版 `70d2278460a0e4aa6663b272c1b477b47276c271`。
+
+**台帳507　ポリソルベート65**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　4c50069fで食品規格を補い、ステアリン酸を特定。化粧品の用途とは区別済み。
+- 開始時の指摘　二次｜ソルビタンと糖アルコールの関係が消えた。 ／ 二次｜鎖の親水性が抜けた。
+- 根拠・該当箇所　JECFAのDefinition・構造式はソルビトールと脱水物、ステアリン酸、酸化エチレン約20。FDAの65の対応名も20。COSMILEの名称欄の数字に関する一般化は採用せず、洗浄・乳化機能を使用。農畜産業振興機構と技術者会で糖アルコール、脱水、親水性を確認。
+- 処置と再照合　由来と水へのなじみ方を復元し、化粧品の洗浄用途を追加。食品の規格値を登録品の分析値としない。生成カードと根拠を再照合し、処置完了。最終確認 `7f87915f92f985dc5332c6fb480f38fd5ee5ce3e`。
+- [COSMILE Europe：ポリソルベート65の機能欄（洗浄・乳化）](<https://cosmileeurope.eu/inci/detail/12496/polysorbate-65/>) ／ [FAO／WHO JECFA：ポリソルベート65の組成と構造（PDF 1ページ）](<https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-324.pdf#page=1>) ／ [米国FDA：ポリソルベート65に対応する化学名](<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-555800-polysorbates-20-40-60-65-80-85-common-or-usual-names>) ／ [農畜産業振興機構：ソルビトールの特性](<https://sugar.alic.go.jp/japan/fromalic/fa_0707c.htm>) ／ [日本化粧品技術者会：ソルビタンができる仕組み](<https://www.sccj-ifscc.com/library/glossary_detail/980>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>)
+
+**台帳508　ポリビニルアルコール**　初回判定「問題なし」。
+
+- 変更履歴（`1698300f` → `eb0027a5`）　eb0027a5でクラレを追加し初稿のパック用途を補強。原料の粘度差を説明する注記も維持。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　三菱ケミカルEG-05Cと40Cは4%水溶液・20℃で粘度が異なる。同資料の結合・皮膜形成・増粘・乳化、クラレの剥がすパック、技術者会の塗布乾燥後の皮膜を照合。
+- 処置と再照合　情報補完。乾いてから剥がすタイプに特定し、結合・乳化は原料例に分離。生成カードと根拠を再照合し、処置完了。最終確認 `7f87915f92f985dc5332c6fb480f38fd5ee5ce3e`。
+- [三菱ケミカル：ゴーセノールEGの用途と4%水溶液の粘度](<https://www.m-chemical.co.jp/products/departments/mcc/food/product/1205825_9356.html>) ／ [クラレ：化粧品用ポリビニルアルコールの水溶性、皮膜形成と粘度調整](<https://poval.kuraray.com/en/applications/cosmetics/>) ／ [日本化粧品技術者会：ピールオフタイプのパックと皮膜形成](<https://www.sccj-ifscc.com/library/glossary_detail/1461>)
+
+**台帳509　ポリプロピレングリコール**　初回判定「軽微」。
+
+- 変更履歴（`90af6b44` → `4c50069f`）　4c50069fで溶剤・整肌を7の例に限定し、物性差を溶け方と粘りで具体化。
+- 開始時の指摘　二次｜初稿の鎖の長さと物性の関係が、原料間で違うという説明に縮小。
+- 根拠・該当箇所　厚労省2730頁は酸化プロピレンの重合体。韓国協会4444は平均7。COSMILEの機能欄と系列の粘度・溶解性を確認。名称欄の直鎖状の略式は転記せず、消防庁の水溶性欄で分子量との関係を確認。
+- 処置と再照合　鎖の長さと水への溶けやすさの関係を復元。番号なしと7を分け、香料の補助用途を補足。生成カードと根拠を再照合し、処置完了。最終確認 `7f87915f92f985dc5332c6fb480f38fd5ee5ce3e`。
+- [厚生労働省：ポリプロピレングリコールの定義（PDF2730ページ）](<https://www.mhlw.go.jp/content/001455270.pdf#page=2730>) ／ [大韓化粧品協会：PPG-7の平均数](<https://kcia.or.kr/cid/search/ingd_view.php?no=4444>) ／ [COSMILE Europe：PPG-7の機能とPPG系列の物性](<https://cosmileeurope.eu/inci/detail/13125/ppg-7/>) ／ [消防庁：ポリプロピレングリコールの分子量と水溶性](<https://internal.fdma.go.jp/kiken-info/material/m_02427.html>)
+
+**台帳510　ポリメタクリル酸メチル**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `4c50069f`）　4c50069fでCIRの定義を追加し、仕上がりの断定を削除。
+- 開始時の指摘　二次｜皮膜形成からの外挿を避ける際に、別の原料例で確認可能な仕上がりの調整用途が失われた。
+- 根拠・該当箇所　CIR18頁の単独重合体と直後の架橋体を区別。COSMILEの皮膜形成、積水化成品工業のMB-Cの組成と化粧品用途欄の滑り・感触を確認。登録品の表示から粒子形状は分からない。
+- 処置と再照合　皮膜と球状微粒子の働きを分け、さらさらした感触を原料例に限定して復元。生成カードと根拠を再照合し、処置完了。最終確認 `7f87915f92f985dc5332c6fb480f38fd5ee5ce3e`。
+- [COSMILE Europe：POLYMETHYL METHACRYLATE](<https://cosmileeurope.eu/inci/detail/12336/polymethyl-methacrylate/>) ／ [CIR：ポリメタクリル酸メチルの定義と構造（Chemical Description）](<https://www.cir-safety.org/sites/default/files/115_final_pmma.pdf#page=18>) ／ [積水化成品工業：MB-Cシリーズの組成と形状](<https://www.tech-p.com/products/products-cosmetics/mbc/>) ／ [積水化成品工業：MB-Cシリーズの滑りと感触](<https://www.tech-p.com/application/cosmetics/>)
+
+**台帳511　ポリメタクリロイルオキシエチルホスホリルコリン液**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `4c50069f`）　eb0027a5で基そのものが連結するように読めた表現を修正し、日油を追加。4c50069fで原料と製品の用途を限定。
+- 開始時の指摘　二次｜4c50069fでホスホリルコリン基の水へのなじみやすさが消えた。
+- 根拠・該当箇所　日油総合カタログ9頁のHMの構造と保湿、同社化粧品原料資料4頁のリン脂質の親水部とHMの対応を確認。シーボンの保湿成分欄と注記は同名の液。登録した雪肌精の原料グレードは推定しない。
+- 処置と再照合　繰り返す単位とその一部を区別して親水性を復元。原料の組成の違いを具体化。生成カードと根拠を再照合し、処置完了。最終確認 `7f87915f92f985dc5332c6fb480f38fd5ee5ce3e`。
+- [シーボン：ポリメタクリロイルオキシエチルホスホリルコリン液（リピジュア）の配合目的](<https://www.cbon.co.jp/net/g/gA0001958/>) ／ [日油：リピジュアHMの同一ポリマーの原料組成と保湿用途](<https://www.nof.co.jp/files/product/catalog/sogo/20190501.pdf#page=9>) ／ [日油：ホスホリルコリン基の親水性とリピジュアHMの構造（PDF4ページ）](<https://www.nof.co.jp/contents/cosmeticlounge/pdf/cosmetic_Ingredients.pdf#page=4>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了519/643、判断保留1、未処置123。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は507・508・509・510・511のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
