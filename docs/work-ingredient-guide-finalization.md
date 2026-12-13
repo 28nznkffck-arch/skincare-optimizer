@@ -5388,3 +5388,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了559/643、判断保留1、未処置83。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は550・551・552・553・554のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳555〜559（555・556・557・558・559）
+
+確認日 2026-12-14。区間開始版 `f2e3be1a30825c7ee661c1a95444c31cb5dc4143`。
+
+**台帳555　ラウリルグルコースカルボン酸ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　4c50069fで初稿にラウリルグルコシド誘導体であることを追加し、洗浄の説明を短縮。
+- 開始時の指摘　二次｜糖を含む親水部とラウリル基の親油性が脱落。 ／ 二次｜皮脂を水で洗い流しやすくする働きが脱落。
+- 根拠・該当箇所　大韓化粧品協会1078でカルボキシメチルエーテルのナトリウム塩、COSMILEで洗浄と油汚れの説明、花王で元のアルキルグルコシドの親水部と親油部を照合。BASFのEye Balm SouffléのPlantapon LGC Sorb NA行はラウリルグルコシドとの混合原料を水中油型の乳化に使用。
+- 処置と再照合　構造の補足を保って親水部・親油部と洗浄の仕組みを復元。乳化は混合原料の例とし、掲載クリームやミルクの目的は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `c4897a0fd24cf6a26e3749f48f3c7facb1c2b3aa`。
+- [COSMILE Europe：SODIUM LAURYL GLUCOSE CARBOXYLATE](<https://cosmileeurope.eu/inci/detail/14902/sodium-lauryl-glucose-carboxylate/>) ／ [韓国化粧品協会：同一INCIの構造（ラウリルグルコシドのカルボン酸塩誘導体）](<https://kcia.or.kr/cid/search/ingd_view.php?no=1078>) ／ [花王：マイドール12の表示名、糖とアルキル基の役割、洗浄・起泡用途](<https://chemical.kao.com/ja/products/A0003005_ja/>) ／ [BASF：目もと用バームでの2成分を含む乳化剤の例（Eye Balm Soufflé、PDF8ページ）](<https://carecreations.basf.us/files/pdf/Textures_web.pdf#page=8>)
+
+**台帳556　ラウリルグルコシド**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　4c50069fで初稿の洗浄の仕組みを用途名だけに短縮。
+- 開始時の指摘　二次｜肌や髪の油汚れを水になじませてすすぐ説明が脱落。
+- 根拠・該当箇所　大韓化粧品協会5374でグルコースとラウリルアルコール、COSMILEの洗浄と油汚れ、花王マイドール12の非イオン性・起泡と親水部・親油部を確認。BASFは555と同じ混合原料での乳化例。
+- 処置と再照合　油汚れを落とす仕組みを復元。起泡は原料例、乳化は組合せに限定し、555の誘導体とは区別。生成カードと根拠を再照合し、処置完了。最終確認 `c4897a0fd24cf6a26e3749f48f3c7facb1c2b3aa`。
+- [COSMILE Europe：LAURYL GLUCOSIDE](<https://cosmileeurope.eu/inci/detail/8133/lauryl-glucoside/>) ／ [大韓化粧品協会：ラウリルグルコシドの定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=5374>) ／ [花王：マイドール12の表示名、糖とアルキル基の役割、洗浄・起泡用途](<https://chemical.kao.com/ja/products/A0003005_ja/>) ／ [BASF：目もと用バームでの2成分を含む乳化剤の例（Eye Balm Soufflé、PDF8ページ）](<https://carecreations.basf.us/files/pdf/Textures_web.pdf#page=8>)
+
+**台帳557　ラウリル硫酸ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`58c1c64c` → `4c50069f`）　初稿の比較説明に4c50069fでPCCの出典を追加。本文は同じ。
+- 開始時の指摘　初稿｜「水になじむ鎖の有無」だけでは、どちらに何の鎖があるのか判別できない。
+- 根拠・該当箇所　COSMILEのSLSの陰イオン性・洗浄・起泡と、PCCのSLSとSLESの製法比較を照合。SLESに酸化エチレンを付加し、日本化粧品技術者会でポリオキシエチレン鎖の親水性を確認。
+- 処置と再照合　鎖の名前と有無を両成分名に対応させて明示。刺激の強さや製品の洗浄力の優劣は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `c4897a0fd24cf6a26e3749f48f3c7facb1c2b3aa`。
+- [COSMILE Europe：SODIUM LAURYL SULFATE](<https://cosmileeurope.eu/inci/detail/14906/sodium-lauryl-sulfate/>) ／ [PCC Group：ラウリル硫酸Naとラウレス硫酸Naの構造の違い](<https://www.products.pcc.eu/en/inci-names/sodium-lauryl-sulfate/>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>)
+
+**台帳558　ラウリン酸グリセリル**　初回判定「問題なし」。
+
+- 変更履歴（`6a5b7aba` → `4c50069f`）　初稿に4c50069fでCIRの該当頁と炭素数の資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　CIR表2のGlyceryl Laurate行でグリセリンとラウリン酸のモノエステル、乳化・エモリエントを照合。ChEBI 30805は炭素数12。COSMILEの同一名の機能欄にも柔軟・平滑と乳化あり。
+- 処置と再照合　無修正。構造と二つの用途が一致し、SE品や他の脂肪酸との混合物の行は適用していない。生成カードと根拠を再照合し、処置完了。最終確認 `c4897a0fd24cf6a26e3749f48f3c7facb1c2b3aa`。
+- [CIR：グリセリン脂肪酸モノエステルの定義・用途（表2）](<https://cir-safety.org/sites/default/files/glyest122015FAR.pdf>) ／ [CIR：ラウリン酸グリセリルの構造と用途（表2・PDF 17ページ）](<https://cir-safety.org/sites/default/files/glyest122015FAR.pdf#page=17>) ／ [ChEBI：炭素数12のラウリン酸の構造](<https://www.ebi.ac.uk/chebi/CHEBI:30805>)
+
+**台帳559　ラウリン酸ソルビタン**　初回判定「問題なし」。
+
+- 変更履歴（`1698300f` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿の表1をeb0027a5・6065b193で掲載論文とCIR該当頁に整理し、4c50069fで炭素鎖の比較資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　CIR表1のSorbitan Laurateと隣のPalmitate、掲載論文の同じ行、ChEBI 30805・15756の炭素数12・16を照合。COSMILEの乳化剤の説明で親水部・親油部と分離の抑制を確認。
+- 処置と再照合　情報補完。炭素数の比較を具体化し、乳化の仕組みを加えた。脂肪酸部分の長さを乳化力の優劣には結び付けていない。生成カードと根拠を再照合し、処置完了。最終確認 `c4897a0fd24cf6a26e3749f48f3c7facb1c2b3aa`。
+- [CIR：同一成分の定義と乳化用途（表1・PDF 10ページ）](<https://cir-safety.org/sites/default/files/sorbes122014FAR.pdf#page=10>) ／ [CIR論文（表1）：Sorbitan Laurateの定義と機能](<https://journals.sagepub.com/doi/full/10.1177/1091581819871877>) ／ [ChEBI：ラウリン酸の炭素鎖（炭素12個）](<https://www.ebi.ac.uk/chebi/CHEBI:30805>) ／ [ChEBI：比較するパルミチン酸の炭素鎖（炭素16個）](<https://www.ebi.ac.uk/chebi/CHEBI:15756>) ／ [COSMILE Europe：乳化と水・油になじむ部分の役割](<https://cosmileeurope.eu/inci/detail/15310/sorbitan-laurate/>)
+
+今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計処置完了564/643、判断保留1、未処置78。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は555・556・557・559のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
