@@ -4942,3 +4942,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了519/643、判断保留1、未処置123。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は507・508・509・510・511のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳512〜516（512・513・514・515・516）
+
+確認日 2026-12-13。区間開始版 `f0743190e84b9ab361fb1b75c7fc51936edb4548`。
+
+**台帳512　ポリリシノレイン酸ポリグリセリル-6**　初回判定「問題なし」。
+
+- 変更履歴（`f1980fef` → `4c50069f`）　4c50069fで化学構造とヒマシ油の根拠を追加。初稿の本文に全製品の製造原料を限定する記載はない。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　韓国協会3822はポリリシノレイン酸とポリグリセリン-6のエステルで、乳化と皮膚柔軟の用途。米国薬局方はヒマシ油の構成、COSMILEは平均数と乳化。厚労省掲載の処方例10は3成分からなる油中水型乳化剤。
+- 処置と再照合　情報補完。油の由来を構成脂肪酸の説明に分け、乳化の向きは混合物の例に限定。生成カードと根拠を再照合し、処置完了。最終確認 `ddb94cef6e07b4e15eebe3a04f78d399a1db4f4d`。
+- [COSMILE Europe：POLYGLYCERYL 6 POLYRICINOLEATE](<https://cosmileeurope.eu/inci/detail/12272/polyglyceryl-6-polyricinoleate/>) ／ [大韓化粧品協会：構造と乳化・皮膚柔軟の用途](<https://kcia.or.kr/cid/search/ingd_view.php?no=3822>) ／ [米国薬局方：ヒマシ油に含まれるリシノレイン酸の由来情報](<https://doi.usp.org/USPNF/USPNF_M13790_04_01.html>) ／ [厚生労働省掲載の業界資料：処方例10の複合W/O乳化剤（PDF28ページ）](<https://www.mhlw.go.jp/content/11201000/sochi29_3_siryou1-3.pdf#page=28>) ／ [日本化粧品技術者会：乳液と水中油型・油中水型の違い](<https://www.sccj-ifscc.com/library/glossary_detail/200>)
+
+**台帳513　マイクロクリスタリンワックス**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `fa73cddd` → `4c50069f`）　fa73cdddで粉体の結合に置換し、4c50069fで由来と結晶の根拠を追加。
+- 開始時の指摘　二次｜fa73cdddでスティックやバームの例と硬さの調整という用途が脱落。
+- 根拠・該当箇所　米国薬局方は石油由来の飽和炭化水素、分析論文の序論は結晶の大きさの比較。COSMILEは粉体結合、粘度調整、乳化安定。MakingCosmeticsの成分規格書は油の保持と口紅・リップバーム。JP5322381B2は特定のポリエチレンワックスとの併用比較。
+- 処置と再照合　口紅・バームを復元し硬さは特許の組み合わせに限定。粉体結合と粘度調整も維持。生成カードと根拠を再照合し、処置完了。最終確認 `ddb94cef6e07b4e15eebe3a04f78d399a1db4f4d`。
+- [COSMILE Europe：MICROCRYSTALLINE WAX](<https://cosmileeurope.eu/inci/detail/22305/microcrystalline-wax/>) ／ [米国薬局方：石油由来の飽和炭化水素混合物としての定義](<https://doi.usp.org/USPNF/USPNF_M88990_03_01.html>) ／ [石油ワックスの分析研究：微結晶ワックスの結晶についての比較](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10528079/>) ／ [MakingCosmetics：油分の保持と口紅・リップバームの用途例](<https://www.makingcosmetics.com/on/demandware.static/-/Sites-makingcosmetics-master/default/dw9229adea/fact-sheets/fact-sheet-microcrystalline-wax.pdf#page=1>) ／ [特許JP5322381B2：スティック状化粧料のワックスの併用と硬度比較](<https://patents.google.com/patent/JP5322381B2/ja>)
+
+**台帳514　マルトデキストリン**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `fa73cddd` → `4c50069f`）　fa73cdddで粉体の結合を明示し、4c50069fで食品規格と製品内の吸収に限定。
+- 開始時の指摘　初稿｜COSMILEの吸収対象は細かく分散した物質。液体を取り込む用途の個別根拠がなかった。 ／ 二次｜4c50069fで加水分解による混合物という説明が落ちた。
+- 根拠・該当箇所　COSMILEの背景欄はデンプンの加水分解物で糖質の混合物。米国連邦規則は食品原料の部分加水分解。AvenaLab掲載の技術資料1頁は液状エキスや精油を取り込み粉末にする用途。COSMILEの結合・乳化安定・皮膜形成も確認。
+- 処置と再照合　混合物の説明を復元し、吸収は原料の粉末化で具体化。化粧品と食品の説明を分けた。生成カードと根拠を再照合し、処置完了。最終確認 `ddb94cef6e07b4e15eebe3a04f78d399a1db4f4d`。
+- [COSMILE Europe：MALTODEXTRIN](<https://cosmileeurope.eu/inci/detail/8624/maltodextrin/>) ／ [米国連邦規則：マルトデキストリンの食品原料としての定義・製法](<https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol3/xhtml/CFR-2025-title21-vol3-sec184-1444.html>) ／ [AvenaLab掲載技術資料：液状エキスや精油を粉末にする用途（PDF1ページ）](<https://avenalab.com/images/0001DOKUMENTACIJA/TDS/Maltodextrin_TDS_ENG.pdf#page=1>)
+
+**台帳515　マンゴスチン樹皮エキス**　初回判定「軽微」。
+
+- 変更履歴（`08a55b53` → `fa73cddd` → `4c50069f`）　fa73cdddで用途見出しを組み合わせに限定し、4c50069fで使用部位と配合例を整理。
+- 開始時の指摘　初稿｜イプサの内訳だけでは樹皮の定義と果皮・果肉の別項目まで直接照合できない。
+- 根拠・該当箇所　韓国協会17324はGarcinia mangostanaの樹皮と保湿用途。COSMILEのPEELとFRUITの使用部位は果皮と果肉。イプサの発表1頁と製品案内でME 5〜8のCP-S-MEの内訳を照合。登録2品への処方の転用なし。
+- 処置と再照合　樹皮自体の成分分類と、5成分を組み合わせた製品例を明示的に分離。生成カードと根拠を再照合し、処置完了。最終確認 `ddb94cef6e07b4e15eebe3a04f78d399a1db4f4d`。
+- [大韓化粧品協会：マンゴスチン樹皮エキスの抽出部位と保湿用途](<https://kcia.or.kr/cid/search/ingd_view.php?no=17324>) ／ [COSMILE Europe：別の原料に使う果皮](<https://cosmileeurope.eu/inci/detail/5788/garcinia-mangostana-peel-extract/>) ／ [COSMILE Europe：別の原料に使う果肉](<https://cosmileeurope.eu/inci/detail/5786/garcinia-mangostana-fruit-extract/>) ／ [イプサ：CP-S-ME成分（保湿成分）の内訳](<https://www.ipsa.co.jp/on/demandware.static/-/Sites-IPSA-Library/ja_JP/dwf1104c54/mig/release/pdf/20250528_2.pdf>) ／ [イプサ：ME nの5〜8とCP-S-ME成分の対応](<https://www.ipsa.co.jp/products/skincare/ME2508RE.html?cgid=skincare&color=5&lang=ja-JP>)
+
+**台帳516　マンニトール**　初回判定「問題なし」。
+
+- 変更履歴（`e38525e9` → `fa73cddd` → `4c50069f`）　fa73cdddで製品と肌の水分を区別し、4c50069fでChEBIの構造根拠を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEは製品保水と肌の保湿に加え、皮膚の調整と粉体結合を記載。ChEBIの構造と分子式、消費者庁のD-マンニトールと別名、厚労省の添加物リスト2209でD-マンニットの英名を確認。
+- 処置と再照合　情報補完。登録別名・糖アルコールの炭素数を示し、肌と製品の区別を維持。生成カードと根拠を再照合し、処置完了。最終確認 `ddb94cef6e07b4e15eebe3a04f78d399a1db4f4d`。
+- [COSMILE Europe：MANNITOL](<https://cosmileeurope.eu/inci/detail/8681/mannitol/>) ／ [ChEBI：D-マンニトールの構造（炭素6個の糖アルコール）](<https://www.ebi.ac.uk/chebi/CHEBI:16899>) ／ [消費者庁：D-マンニトールと別名D-マンニット（PDF3ページ）](<https://www.caa.go.jp/policies/policy/standards_evaluation/food_additives/assets/cms_standards102_241224_01.pdf#page=3>) ／ [厚生労働省：医薬部外品添加物リストのD-マンニット（連番2209）](<https://www.mhlw.go.jp/content/11120000/tp0407-2a_0002.pdf#page=43>)
+
+今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了524/643、判断保留1、未処置118。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は512・513・514・515・516のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
