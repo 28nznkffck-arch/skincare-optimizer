@@ -4304,3 +4304,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計460/643、未処置183。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は443・445・446・447のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳448〜452（448・449・450・451・452）
+
+確認日 2026-12-13。区間開始版 `0fb288ad05947a9131e9dadbe94e57e5c0d39bc4`。
+
+**台帳448　ヘキサヒドロキシステアリン酸ジペンタエリスリチル**　初回判定「軽微」。
+
+- 変更履歴（`f1980fef` → `eb0027a5` → `4c50069f`）　初稿の性状と感触は原料例で確認できる。初稿の説明と特許の処方評価を別々に検証。
+- 開始時の指摘　二次｜4c50069fでペースト状の原料を油剤と混ぜて厚みのある感触にする説明が、特許で評価した項目だけに置き換わった。
+- 根拠・該当箇所　日清オイリオの製品情報で168Mの名称とINCI、原料一覧でペースト状と混合時の感触を確認。JP5833812B2のエステル油の列挙、注8・注4と使用感の評価を確認。SHISEIDO メンの表示にも同名がある。
+- 処置と再照合　原料例の役割を復元。べたつきは処方全体の評価項目と分かるようにした。生成カードと根拠を再照合し、処置完了。最終確認 `351a38edee2a5bc4f757c178437f1a17444edd95`。
+- [日清オイリオ：コスモール168M](<https://finechemical-cosmetics.nisshin-oillio.com/product/detail/429/>) ／ [日清オイリオ：168Mの原料名と感触調整用途](<https://finechemical-cosmetics.nisshin-oillio.com/news/2520/>) ／ [特許JP5833812B2：コスモール168Mの同一成分名と油性化粧料の処方例](<https://patents.google.com/patent/JP5833812B2/ja>)
+
+**台帳449　ヘチマエキス**　初回判定「軽微」。
+
+- 変更履歴（`04532efe` → `eb0027a5` → `4c50069f`）　果実エキスの限定とヘチマ水との区別は適切。製品の表示からその原料部位を特定できるかも再確認。
+- 開始時の指摘　初稿｜登録された洗顔料のヘチマエキスに明記された保湿用途がなく、果実抽出物の一般例しか説明していない。二次不具合なし。
+- 根拠・該当箇所　熊本大学の科名・使用部位にウリ科と茎の汁。COSMILEの使用部位は果肉、機能は整肌。石澤研究所の「男の子用 重曹泡洗顔」の全成分欄ではヘチマエキスが保湿剤。隣のスクラブ製品とは区別。
+- 処置と再照合　保湿を登録例に限定。果肉の抽出物と茎の汁の違いを明示し、製品の部位は断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `351a38edee2a5bc4f757c178437f1a17444edd95`。
+- [COSMILE Europe：LUFFA CYLINDRICA FRUIT EXTRACT](<https://cosmileeurope.eu/inci/detail/8413/luffa-cylindrica-fruit-extract/>) ／ [熊本大学薬学部薬用植物園：ウリ科ヘチマの栽培植物と茎から採るヘチマ水の区別](<https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/005767.php>)
+
+**台帳450　ベヘン酸**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `4c50069f`）　ベヘニルアルコール側は追加済み。ベヘン酸側も構造を直接示す資料と照合した。
+- 開始時の指摘　初稿｜ベヘン酸側の炭素数と末端構造を読者が確かめるにはCOSMILEの系統名を解釈する必要がある。比較相手の構造資料だけが後から補われていた。二次不具合なし。
+- 根拠・該当箇所　COSMILEで別名Docosanoic Acid、乳化・洗浄・不透明化。PubChem CID 8215の直鎖、炭素22個、飽和脂肪酸と構造図をChEBI 31000の第一級アルコールと比較。ケアセラの2品にもベヘン酸表示。
+- 処置と再照合　2つの末端構造と違いを具体化し、製品の透明度を下げる用途も補った。生成カードと根拠を再照合し、処置完了。最終確認 `351a38edee2a5bc4f757c178437f1a17444edd95`。
+- [COSMILE Europe：BEHENIC ACID](<https://cosmileeurope.eu/inci/detail/1525/behenic-acid/>) ／ [米国国立医学図書館 PubChem：ベヘン酸の炭素数と構造（CID 8215）](<https://pubchem.ncbi.nlm.nih.gov/compound/Docosanoic-acid>) ／ [ChEBI：区別する炭素22個のベヘニルアルコール](<https://www.ebi.ac.uk/chebi/CHEBI:31000>)
+
+**台帳451　ベヘン酸グリセリル**　初回判定「問題なし」。
+
+- 変更履歴（`6a5b7aba` → `eb0027a5` → `6065b193` → `4c50069f`）　注記を薬局方に限定し、見出しもモノエステル型に限定した経緯を確認。化粧品原料と医薬品添加剤の根拠は混同されていない。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　CIR資料15頁表2のGlyceryl Behenateでモノエステルの構造・乳化・エモリエントを確認。Evicare GBは乳化補助と増粘。Gattefossé 5頁左欄とUSPのDEFINITIONはジエステルを主とする混合物。ソフィーナ・ビオレの表示だけでは型は確定しない。
+- 処置と再照合　情報補完。モノの意味と増粘の例、混合規格の主成分を明記し、表2の該当頁に誘導。生成カードと根拠を再照合し、処置完了。最終確認 `351a38edee2a5bc4f757c178437f1a17444edd95`。
+- [CIR：ベヘン酸グリセリルの構造と用途（PDF15ページ、表2のGlyceryl Behenate）](<https://cir-safety.org/sites/default/files/glyest122015FAR.pdf#page=15>) ／ [Evident Ingredients：同一INCIの化粧品原料の乳化補助・増粘用途](<https://evident-ingredients.com/products/emulsifiers-co-emulsifiers/evicare-gb>) ／ [Gattefossé：薬局方で同じ英語名を用いる混合原料の組成例](<https://www.gattefosse.com/files/1088/gattefosse_brochure_lubricants_for_challenging_tablets_and_capsules_2025_3k_0.pdf#page=5>) ／ [米国薬局方：グリセリンに結合するベヘン酸の数が異なる混合原料の規格](<https://doi.usp.org/USPNF/USPNF_M35488_03999_01.html>)
+
+**台帳452　ペポカボチャ種子油**　初回判定「問題なし」。
+
+- 変更履歴（`a3db597e` → `eb0027a5`）　初稿から説明は一貫。別のカボチャや果実の用途を転用していない。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのCUCURBITA PEPO SEED OILは種子、植物由来、整肌と肌を柔らかくなめらかにする機能を明記。アベンヌのジェルとローションの双方でペポカボチャ種子油を確認。
+- 処置と再照合　無修正。商品の皮脂対策などを種子油単独の効果としていない。生成カードと根拠を再照合し、処置完了。最終確認 `351a38edee2a5bc4f757c178437f1a17444edd95`。
+- [COSMILE Europe：CUCURBITA PEPO SEED OIL](<https://cosmileeurope.eu/inci/detail/3950/cucurbita-pepo-seed-oil/>)
+
+今回の5件は問題なし2・軽微3・重大0・根拠確認不能0。是正・補完4、無修正1、保留0。累計465/643、未処置178。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は448・449・450・451のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
