@@ -5659,3 +5659,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし4・軽微1・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了584/643、判断保留1、未処置58。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は575・576・577・578・579のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳580〜584（580・581・582・583・584）
+
+確認日 2026-12-14。区間開始版 `5e45e7718705df27cf691b98370674599f95efc5`。
+
+**台帳580　硫酸銅**　初回判定「問題なし」。
+
+- 変更履歴（`5596cdb1` → `6065b193` → `4c50069f`）　初稿の銅を銅イオンと明確化し、組成と銅ペプチドの比較資料を順次追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのCopper(II) Sulphateと整肌欄、PubChemの化合物名による収載情報と外原規試薬欄のCuSO4を照合。大韓化粧品協会2908でトリペプチドとの錯体を確認。
+- 処置と再照合　銅の価数と比較成分名を明記。PubChemのCID直リンクは確認画面となったため同じ物質の名称リンクと国内資料を併記。生成カードと根拠を再照合し、処置完了。最終確認 `ef1ceb961646005ee47a3c6990a067f8963bd93f`。
+- [COSMILE Europe：COPPER SULFATE](<https://cosmileeurope.eu/inci/detail/3802/copper-sulfate/>) ／ [PubChem：硫酸銅（Ⅱ）の組成と銅イオン](<https://pubchem.ncbi.nlm.nih.gov/compound/Copper-Sulfate>) ／ [厚生労働省：硫酸銅（Ⅱ）の化学式（試薬の項）（外原規2021、PDF301ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=301>) ／ [COSMILE Europe：別の銅成分の例・銅トリペプチド-1](<https://cosmileeurope.eu/inci/detail/3803/copper-tripeptide-1/>) ／ [大韓化粧品協会：銅トリペプチド-1の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=2908>)
+
+**台帳581　リンゴ果実培養細胞エキス**　初回判定「問題なし」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の培養細胞と果汁の違いを保ち、表現を整理。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　COSMILEのFruit pulp、Cell cultures、溶媒抽出、整肌を確認。バルクオムの2020年ボディケア資料の共通美容成分欄で保湿の記載を確認。
+- 処置と再照合　果肉由来とメーカーの保湿例を追記。現行の掲載品の効果は推定しない。生成カードと根拠を再照合し、処置完了。最終確認 `ef1ceb961646005ee47a3c6990a067f8963bd93f`。
+- [COSMILE Europe：MALUS DOMESTICA FRUIT CELL CULTURE EXTRACT](<https://cosmileeurope.eu/inci/detail/8630/malus-domestica-fruit-cell-culture-extract/>) ／ [バルクオム：ボディケア製品の共通美容成分と配合目的](<https://company.bulk.co.jp/information_200312>)
+
+**台帳582　リンゴ酸**　初回判定「軽微」。
+
+- 変更履歴（`e38525e9` → `4c50069f`）　初稿のpH調整と保持のうち後者を削除。
+- 開始時の指摘　二次｜製品のpHを保つ緩衝の説明が脱落。
+- 根拠・該当箇所　厚労省のDL体の別名はヒドロキシこはく酸。COSMILEの機能欄BUFFERINGと欧州委員会の同機能の定義を照合。化学名は厚労省に依拠し、掲載品の立体配置は特定しない。
+- 処置と再照合　製品のpHの変化を抑える用途を復元。肌への作用や製品全体の安定性には広げない。生成カードと根拠を再照合し、処置完了。最終確認 `ef1ceb961646005ee47a3c6990a067f8963bd93f`。
+- [COSMILE Europe：MALIC ACID](<https://cosmileeurope.eu/inci/detail/8603/malic-acid/>) ／ [厚生労働省：DL-リンゴ酸の名称・化学情報](<https://anzeninfo.mhlw.go.jp/anzen/gmsds/6915-15-7.html>) ／ [欧州委員会：化粧品のpHを安定させる緩衝の定義（機能一覧、PDF6ページ）](<https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A01996D0335-20060209#page=6>)
+
+**台帳583　リンゴ酸ジイソステアリル**　初回判定「軽微」。
+
+- 変更履歴（`8cfe16b3` → `4c50069f`）　初稿に分岐と液状油の根拠を追加し、肌の感触を残して油分の説明を削除。
+- 開始時の指摘　二次｜肌に油分を補う役割が脱落。
+- 根拠・該当箇所　CIR表1の両端に分岐鎖を持つジエステルとエモリエント用途、特許の液状油の合成例、外原規の性状、技術者会のエモリエント剤の説明を照合。日清オイリオのコスモール222で顔料分散を確認。
+- 処置と再照合　油分の役割を復元し、メイクでの用途を原料例に限定して補足。生成カードと根拠を再照合し、処置完了。最終確認 `ef1ceb961646005ee47a3c6990a067f8963bd93f`。
+- [CIR：リンゴ酸ジエステルの定義・配合目的（表1）](<https://www.cir-safety.org/sites/default/files/Malate092012rep.pdf#page=9>) ／ [特許JP2019156726A：同一のジエステル、分岐と液状油の例](<https://patents.google.com/patent/JP2019156726A/ja>) ／ [厚生労働省：リンゴ酸ジイソステアリルの定義と性状（外原規2021、PDF3310ページ）](<https://www.mhlw.go.jp/content/000839905.pdf#page=3310>) ／ [日本化粧品技術者会：エモリエント剤と油性成分](<https://www.sccj-ifscc.com/library/glossary_detail/208>) ／ [日清オイリオ：コスモール222の顔料分散性と用途](<https://finechemical-cosmetics.nisshin-oillio.com/column/1217/>)
+
+**台帳584　ルイボスエキス**　初回判定「問題なし」。
+
+- 変更履歴（`08a55b53` → `4c50069f`）　初稿の整肌と原産地を維持し植物資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　キュー王立植物園のAspalathus linearisの原産域、COSMILEの溶媒抽出と整肌、一丸ファルコスの葉の原料例を確認。配合例の花王商品説明はうるおい成分の組み合わせを明示。
+- 処置と再照合　葉の利用と掲載品の複合保湿成分を補足。葉の原料例を掲載品の使用部位とは断定しない。生成カードと根拠を再照合し、処置完了。最終確認 `ef1ceb961646005ee47a3c6990a067f8963bd93f`。
+- [COSMILE Europe：ASPALATHUS LINEARIS EXTRACT](<https://cosmileeurope.eu/inci/detail/1254/aspalathus-linearis-extract/>) ／ [キュー王立植物園：ルイボスの学名と南アフリカの原産域](<https://powo.science.kew.org/taxon/475647-1>) ／ [一丸ファルコス：ファルコレックス ルイボス B（N）の部位と表示名](<https://www.ichimaru.co.jp/cosmetics/219>)
+
+今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了589/643、判断保留1、未処置53。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は580・581・582・583・584のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
