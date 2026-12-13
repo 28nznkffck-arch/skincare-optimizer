@@ -6026,3 +6026,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし3・軽微2・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了619/643、判断保留1、未処置23。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は615・616・617・618・619のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳620〜624（620・621・622・623・624）
+
+確認日 2026-12-14。区間開始版 `29bdd9aec9a34d3cbb1ad9d39cc999c16bf1a43d`。
+
+**台帳620　架橋ポリスチレン**　初回判定「問題なし」。
+
+- 変更履歴（`5274d479` → `eb0027a5` → `4c50069f`）　多層粒子との混同を避け比較例に限定し厚労省資料を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　厚労省資料32頁、JP3587759B2比較例3の8.8μmと従来技術を確認。伸び・感触の向上は粉体一般の目的で、単独の効果としない。
+- 処置と再照合　架橋ポリスチレンについて直接言及した光学的な特徴と限界を補完。生成カードと根拠を再照合し、処置完了。最終確認 `eaab7092b98af0d83dca60c95bbd3bd2443b9af5`。
+- [特許JP3587759B2：従来の粒子の光学特性と比較例3](<https://patents.google.com/patent/JP3587759B2/ja>) ／ [厚生労働省資料：ポリスチレンの架橋共重合体と化粧品用粒子の例（PDF 32ページ）](<https://www.mhlw.go.jp/content/11120000/001471340.pdf#page=32>)
+
+**台帳621　架橋型アルキルポリエーテル変性シリコーン**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `4c50069f`）　製品例と混合油を明示する過程で性質と乳化の例を縮小。
+- 開始時の指摘　二次｜親油部と親水部の説明が脱落。 ／ 二次｜シリコーン油中への乳化例が脱落。
+- 根拠・該当箇所　JP2024033067Aの市販品欄と信越のKSG-310組成・用途・特長のW/Si、W/O、油相の増粘を照合。技術者会のアルキル基とPEG鎖の性質を参照。
+- 処置と再照合　混合油はミネラルオイル、乳化する系は別に記述。生成カードと根拠を再照合し、処置完了。最終確認 `eaab7092b98af0d83dca60c95bbd3bd2443b9af5`。
+- [信越化学工業：KSG-310の原料特性と用途](<https://www.silicone.jp/guide/cosme/products/ksg-310/>) ／ [原料規格の対応例（JP2024033067A）](<https://patents.google.com/patent/JP2024033067A/ja>) ／ [信越化学：アルキル基を含むポリエーテル変性架橋シリコーンの乳化と増粘](<https://www.shinetsusilicone-global.com/products/personalcare/products/silicone_gels.shtml>) ／ [信越化学工業：KSG-310の混合組成・油中水型乳化の例](<https://www.shinetsusilicone-global.com/guide/cosme/products/ksg-310/>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>) ／ [日本化粧品技術者会：親油基としてのアルキル基](<https://www.sccj-ifscc.com/library/glossary_detail/128>)
+
+**台帳622　架橋型シリコーン・網状型シリコーンブロック共重合体**　初回判定「軽微」。
+
+- 変更履歴（`21506c17` → `eb0027a5` → `4c50069f`）　構造の違いを一般化せず球状複合粉体で説明。
+- 開始時の指摘　二次｜同名の原料でも粒子の性質が異なることが脱落。
+- 根拠・該当箇所　信越の別紙規格名・INCI・平均粒径欄でKSP-100と101を比較。COSMILEの粘度調整を確認。
+- 処置と再照合　裏付けのある粒径差を復元。生成カードと根拠を再照合し、処置完了。最終確認 `eaab7092b98af0d83dca60c95bbd3bd2443b9af5`。
+- [信越化学工業：網状型シリコーンの粉体原料](<https://www.silicone.jp/catalog/pdf/pc_j.pdf>) ／ [COSMILE Europe：ビニルジメチコン／メチコンシルセスキオキサンクロスポリマーの用途](<https://cosmileeurope.eu/inci/detail/16873/vinyl-dimethicone-methicone-silsesquioxane-crosspolymer/>) ／ [信越化学工業：複合パウダーの構造とKSP-100・101の平均粒径一覧](<https://www.silicone.jp/guide/cosme/products/ksp-100/>) ／ [信越化学工業：KSP-100の同一INCI・粉体形状と使用感](<https://www.shinetsusilicone-global.com/guide/cosme/products/ksp-100/>)
+
+**台帳623　架橋型ポリエーテル変性シリコーン混合物**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `4c50069f`）　別ゲルの用途として増粘を削除し、構造の表現を変更。
+- 開始時の指摘　二次｜ポリエーテル鎖の水へのなじみが脱落。 ／ 二次｜KSG-210自体の油相増粘の用途を削除。
+- 根拠・該当箇所　KSG-210の日英両ページの用途欄に油相の増粘、特長にW/Si・W/O。組成表のジメチコンとPEG架橋成分、特許の市販品欄、技術者会の親水基を照合。
+- 処置と再照合　同一混合原料に限定して増粘と親水性を復元。生成カードと根拠を再照合し、処置完了。最終確認 `eaab7092b98af0d83dca60c95bbd3bd2443b9af5`。
+- [信越化学工業：KSG-210の乳化と油相の増粘・混合組成](<https://www.silicone.jp/guide/cosme/products/ksg-210/>) ／ [信越化学：KSG-210の架橋成分、混合油、乳化用途](<https://www.shinetsusilicone-global.com/guide/cosme/products/ksg-210/>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>) ／ [特許JP2024033067A：架橋型ポリエーテル変性シリコーンと混合油の例](<https://patents.google.com/patent/JP2024033067A/ja>)
+
+**台帳624　海塩**　初回判定「軽微」。
+
+- 変更履歴（`6ee78d80` → `fa73cddd` → `4c50069f`）　整肌と溶解時の区別を追記後に食品規格を追加。
+- 開始時の指摘　到達性｜Codex規格は検索結果で本文を確認できるが直接開くとトップへ転送。
+- 根拠・該当箇所　Codex第2節は食用塩。外原規の海水乾燥物（2）で海由来の原料例を確認。COSMILEの研磨・整肌・製品の保水を照合。
+- 処置と再照合　食品規格を原料例に差し替え、製品の保水を補完。生成カードと根拠を再照合し、処置完了。最終確認 `eaab7092b98af0d83dca60c95bbd3bd2443b9af5`。
+- [COSMILE Europe：Sea Salt](<https://cosmileeurope.eu/inci/detail/22800/sea-salt/>) ／ [PMDA掲載の医薬部外品原料規格：海水を濃縮した海水乾燥物（2）の組成例（PDF843ページ）](<https://www.pmda.go.jp/files/000240227.pdf#page=843>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了624/643、判断保留1、未処置18。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は620・621・622・623・624のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
