@@ -5340,3 +5340,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了554/643、判断保留1、未処置88。
 
 区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は545・546・547・548・549のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
+
+### 未監査成分の初回監査　台帳550〜554（550・551・552・553・554）
+
+確認日 2026-12-14。区間開始版 `c67b605e114fbacf52a56556ccdb6ec770905922`。
+
+**台帳550　ヨーグルト液(牛乳)**　初回判定「問題なし」。
+
+- 変更履歴（`5274d479` → `4c50069f`）　初稿のヨーグルト由来を4c50069fで乳清由来の原料例に具体化。用途をろ過物に限定し、国内の配合例を追加。
+- 開始時の指摘　0件。二次不具合なし。
+- 根拠・該当箇所　一丸ファルコスのヨーグルトエキス Bで牛乳・発酵物のホエイ・ヨーグルト液（牛乳）とYogurt Filtrateの対応を確認。COSMILEは毛髪の感触と肌の保護、expurはヨーグルト液の保湿と柔軟性を明記。
+- 処置と再照合　情報補完。表示名とろ過物の対応を直接示し、保湿をメーカー例に限定。混合品全体の角質ケア等は移していない。生成カードと根拠を再照合し、処置完了。最終確認 `1eb822c302d6b4a2d4ae3829929ba3b18696e90a`。
+- [一丸ファルコス：ヨーグルトエキス Bの由来、表示名称とINCI名](<https://www.ichimaru.co.jp/dev/cosmetics/29>) ／ [COSMILE Europe：YOGURT FILTRATE](<https://cosmileeurope.eu/inci/detail/17029/yogurt-filtrate/>) ／ [expur：ヨーグルト液（牛乳）の由来と原料例](<https://expur.com/products/4997640088320>)
+
+**台帳551　ライチー種子エキス**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `6065b193` → `fa73cddd`）　初稿の整肌をeb0027a5で保湿に置換。6065b193で表示と根拠箇所を補い、fa73cdddで保湿を組合せに限定。
+- 開始時の指摘　二次｜ライチーの種子の抽出物に確認できる整肌の用途が脱落。
+- 根拠・該当箇所　大韓化粧品協会26のLitchi chinensisの種子と整肌、オリザ油化の抽出部位を確認。ウェーブコーポレーションはライチー種子エキスを含む各エキスに注1で保湿と明記。
+- 処置と再照合　整肌を復元し、既存の保湿例と果皮・果肉との区別を維持。食用の研究結果や個別の美容効果は外挿していない。生成カードと根拠を再照合し、処置完了。最終確認 `1eb822c302d6b4a2d4ae3829929ba3b18696e90a`。
+- [大韓化粧品協会：ライチー種子エキスの由来と整肌用途](<https://kcia.or.kr/cid/search/ingd_view.php?no=26>) ／ [ウェーブコーポレーション：ライチー種子エキスの保湿配合例（注1）](<https://wave-b2b.com/product.php?id=239>) ／ [オリザ油化：ライチの種子を原料とする抽出物](<https://oryza.co.jp/product/litchi-seed/>)
+
+**台帳552　ラウラミドプロピルベタイン**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　初稿に4c50069fでChEBIの構造資料を加え、構造と洗浄の説明を短縮。
+- 開始時の指摘　二次｜ベタイン型の部分が水になじむ説明が脱落。 ／ 二次｜油汚れをすすぎやすくする仕組みが脱落。
+- 根拠・該当箇所　ChEBI 63555のドデカノイル基・アンモニウムベタイン、COSMILEの正負の電荷と用途、日本化粧品技術者会の親水基による分類、花王の洗浄機序を照合。
+- 処置と再照合　水と油へのなじみ方とすすぎを復元。整肌・毛髪の感触・帯電防止・粘度調整を補い、コカミドプロピルベタイン全体とは同一視しない。生成カードと根拠を再照合し、処置完了。最終確認 `1eb822c302d6b4a2d4ae3829929ba3b18696e90a`。
+- [COSMILE Europe：LAURAMIDOPROPYL BETAINE](<https://cosmileeurope.eu/inci/detail/8005/lauramidopropyl-betaine/>) ／ [ChEBI：ラウラミドプロピルベタインの定義と構造](<https://www.ebi.ac.uk/chebi/CHEBI:63555>) ／ [日本化粧品技術者会：界面活性剤の親油性と親水基による分類](<https://www.sccj-ifscc.com/library/glossary_detail/283>) ／ [花王：界面活性剤の親水基・親油基と油汚れを落とす仕組み](<https://www.kao.com/jp/qa/detail/16751/>)
+
+**台帳553　ラウラミンオキシド**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　4c50069fで初稿にFDAの同義名を追加し、見出しに粘度を補った一方、各部分の性質と併用例を削除。
+- 開始時の指摘　二次｜ラウリル基の親油性とアミンオキシド部分の親水性が脱落。 ／ 二次｜油汚れを落とす説明と他の洗浄成分との併用例が脱落。
+- 根拠・該当箇所　FDAのDodecyldimethylamine oxideとZhmudのDDAO構造図で両部分を照合。COSMILEは洗浄、起泡補助、粘度、可溶化補助等を記載。StepanのAMMONYX LO Specialは起泡・泡安定・増粘と他の界面活性剤との併用が可能。
+- 処置と再照合　油汚れを落とす仕組みと親水部・親油部を復元し、併用は可能な例として記載。粘度調整の見出しは維持。生成カードと根拠を再照合し、処置完了。最終確認 `1eb822c302d6b4a2d4ae3829929ba3b18696e90a`。
+- [COSMILE Europe：LAURAMINE OXIDE](<https://cosmileeurope.eu/inci/detail/8012/lauramine-oxide/>) ／ [米国FDA：ラウラミンオキシドの構造と同義名](<https://precision.fda.gov/uniisearch/srs/unii/4f6fc4mi8w>) ／ [B. Zhmud：ラウラミンオキシドの親水部と親油部（冒頭のDDAO構造図）](<https://www.sveacon.se/lectures/surfactants.pdf#page=1>) ／ [Stepan：AMMONYX LO Specialの泡立ち・粘度・併用（1ページ）](<https://stage.stepan.com/content/dam/stepan-dot-com/webdam/website-product-documents/product-bulletins/surfactants/AMMONYXLOSPECIAL.pdf#page=1>)
+
+**台帳554　ラウリルグリコール酢酸ナトリウム**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿の特許例にeb0027a5でメーカー資料を追加、6065b193で名称の注記を訂正。4c50069fで洗浄用途を原料例に限定。
+- 開始時の指摘　初稿｜単純なラウリル基と説明し、炭素鎖上の水酸基が分からない。 ／ 二次｜油となじむ部分と油汚れをすすぎやすくする働きが脱落。
+- 根拠・該当箇所　JP2008231346Aの式(I)・成分(a)・実施例18、岩瀬コスファのSHAA表示名とINCI、PubChem 23666141の2-hydroxydodecyloxyacetic acid monosodium saltを照合。三洋化成の現行名・洗顔料・泡質と花王の洗浄機序を確認。
+- 処置と再照合　水酸基を含む鎖とエーテル結合を明示。一般的な洗浄の仕組みと、この原料の泡の特徴を分け、両表記を併記。生成カードと根拠を再照合し、処置完了。最終確認 `1eb822c302d6b4a2d4ae3829929ba3b18696e90a`。
+- [洗浄料での界面活性剤の使用例（JP2008231346A）](<https://patents.google.com/patent/JP2008231346A/ja>) ／ [三洋化成：ビューライトSHAAの洗浄用途（現行のカルボン酸Na表記）](<https://solutions.sanyo-chemical.co.jp/products/beaulightshaa/>) ／ [岩瀬コスファ：ビューライトSHAAの表示名称とINCI名](<https://www.cosfa.co.jp/business/cosmetics/products/beaulightshaa/>) ／ [PubChem：ラウリルグリコールカルボン酸Naの水酸基と構造](<https://pubchem.ncbi.nlm.nih.gov/compound/23666141>) ／ [花王：界面活性剤の親水基・親油基と油汚れを落とす仕組み](<https://www.kao.com/jp/qa/detail/16751/>)
+
+今回の5件は問題なし1・軽微4・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了559/643、判断保留1、未処置83。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は550・551・552・553・554のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
