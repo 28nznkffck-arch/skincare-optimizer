@@ -5834,3 +5834,51 @@ COSMILEのCI 77007、米国規則実頁48のウルトラマリンの定義と着
 変更は辞書・生成HTML・本台帳のみ。各区間と最終検証で `guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` がすべて合格。Workの自己検証であり、独立再検証は未実施。
 
 累計処置完了599/643、判断保留1（469）、未処置43成分。次回は台帳595番「(C13,14)イソパラフィン」から未処置を選定する。
+
+### 未監査成分の初回監査　台帳595〜600（595・596・597・598・600）
+
+確認日 2026-12-14。区間開始版 `f3c5a378af7a0b840a26bcdb8d7ebbf2f08ce729`。調査台帳の643行と開始時の処置済み599件・判断保留1件を番号・成分名で照合し、既処置の599・601〜603・606を除く595〜624を選定。全25件とも未監査393件の開始版 `53edb506` から今回の開始版まで個別解説の変更なし。初回判定は是正前の状態に対し、既に解消した問題は指摘に含めない。
+
+**台帳595　(C13,14)イソパラフィン**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `eb0027a5` → `4c50069f`）　初稿の溶剤と展延の説明を一般用途に縮小し、混合物の定義を追加。
+- 開始時の指摘　二次｜油性成分との相性が脱落。 ／ 二次｜のびの説明が脱落。
+- 根拠・該当箇所　大韓化粧品協会2522の分岐鎖、COSMILEの溶剤・柔軟用途、SpecialChem掲載のIsopar Mの同一INCIと非極性成分との相性を照合。
+- 処置と再照合　原料例として復元。ブルーミオの区切りに関する既存資料を維持。生成カードと根拠を再照合し、処置完了。最終確認 `9b35f2a5e9c2ae49734c36824ee6f85db4e7de23`。
+- [COSMILE Europe：C13 14 ISOPARAFFIN](<https://cosmileeurope.eu/inci/detail/2193/c13-14-isoparaffin/>) ／ [ロート製薬・ブルーミオ モイストリペアクリームの全成分](<https://www.shop.rohto.co.jp/category/skincare/bloomio/174560.html>) ／ [楽天24・同クリームの成分表示（サンプル付きセット）](<https://item.rakuten.co.jp/rakuten24/302346/>) ／ [韓国化粧品協会：同一INCIの炭素鎖・異性体混合物の定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=2522>) ／ [SpecialChem：ExxonMobilのIsopar Mの展延性と相溶性](<https://www.specialchem.com/cosmetics/product/exxonmobil-isopar-m-fluid>)
+
+**台帳596　(C14-22)アルコール**　初回判定「軽微」。
+
+- 変更履歴（`d56ebf6a` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿の乳化剤の組成を個別資料で補い、剤形を削除。
+- 開始時の指摘　二次｜糖由来の部分とクリームなどの剤形例が脱落。
+- 根拠・該当箇所　COSMILEの乳化安定、SEPPICのMONTANOV Lの構成と水中油型、スプレーからクリームまでの例。
+- 処置と再照合　単独の機能と混合原料の剤形例を分けて復元。生成カードと根拠を再照合し、処置完了。最終確認 `9b35f2a5e9c2ae49734c36824ee6f85db4e7de23`。
+- [COSMILE Europe：C14-22 Alcoholsの定義](<https://cosmileeurope.eu/inci/detail/2213/c14-22-alcohols/>) ／ [SEPPIC：MONTANOV Lの組成と用途（PDF27ページ）](<https://www.seppic.com/sites/seppic/files/2023/07/11/2023%20Index%20-%20Seiwa%20_compressed.pdf#page=27>) ／ [COSMILE Europe：グルコース由来の組み合わせ成分](<https://cosmileeurope.eu/inci/detail/2189/c12-20-alkyl-glucoside/>)
+
+**台帳597　(C20-22)アルコール**　初回判定「軽微」。
+
+- 変更履歴（`d56ebf6a` → `eb0027a5` → `6065b193` → `4c50069f`）　原料名と用途の資料を補った後、乳化の方向を削除。
+- 開始時の指摘　二次｜油を水中に分散させる説明が脱落。
+- 根拠・該当箇所　カネダの表示名、SEPPICのSENSANOV WR欄のO/W、COSMILEの結合・乳化安定・粘度調整を照合。
+- 処置と再照合　乳化の方向を復元し単独用途を補完。生成カードと根拠を再照合し、処置完了。最終確認 `9b35f2a5e9c2ae49734c36824ee6f85db4e7de23`。
+- [カネダ：SENSANOV WRの表示成分](<https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/1352/~/sensanov-wr>) ／ [COSMILE Europe：C20-22 Alcoholsの定義](<https://cosmileeurope.eu/inci/detail/2242/c20-22-alcohols/>) ／ [SEPPIC：SENSANOV WRの組成と水中油型乳化用途（PDF29ページ）](<https://www.seppic.com/sites/seppic/files/2023/07/11/2023%20Index%20-%20Seiwa%20_compressed.pdf#page=29>)
+
+**台帳598　(C20-40)パレス-10**　初回判定「軽微」。
+
+- 変更履歴（`a3ff2f9b` → `4c50069f`）　構造資料を追加し親水性とすすぎの説明を削除。
+- 開始時の指摘　二次｜鎖の親水性が脱落。 ／ 二次｜油汚れをすすぐ説明が脱落。
+- 根拠・該当箇所　大韓化粧品協会3503の平均10モル、COSMILEの洗浄・乳化、技術者会の親水基と花王の洗浄原理を照合。
+- 処置と再照合　機構を復元し平均付加数を補完。生成カードと根拠を再照合し、処置完了。最終確認 `9b35f2a5e9c2ae49734c36824ee6f85db4e7de23`。
+- [COSMILE Europe：C20 40 PARETH 10](<https://cosmileeurope.eu/inci/detail/2258/c20-40-pareth-10/>) ／ [韓国化粧品協会：炭素数20～40とEO付加の構造定義](<https://kcia.or.kr/cid/search/ingd_view.php?no=3503>) ／ [日本化粧品技術者会：非イオン性界面活性剤の親水基と疎水基](<https://www.sccj-ifscc.com/library/glossary_detail/1333>) ／ [花王：界面活性剤の親水基・親油基と油汚れを落とす仕組み](<https://www.kao.com/jp/qa/detail/16751/>)
+
+**台帳600　(アクリル酸/アクリル酸アルキル(C10-30))コポリマー**　初回判定「軽微」。
+
+- 変更履歴（`3102f0c3` → `eb0027a5` → `6065b193` → `4c50069f`）　初稿の架橋型との区別を撤回し、特許例に限定した際に安定性の説明を削除。
+- 開始時の指摘　二次｜乳化の安定化が脱落。 ／ 到達性｜Lubrizolの旧技術資料は404へ転送。
+- 根拠・該当箇所　特許のペムレンTR-1の例とメーカーの架橋構造、TDS-309の乳化安定化機構を確認。
+- 処置と再照合　原料例に限定して復元。塗り広げやすさを一律に保証しない。生成カードと根拠を再照合し、処置完了。最終確認 `9b35f2a5e9c2ae49734c36824ee6f85db4e7de23`。
+- [化粧料の水溶性増粘剤としての使用例（JP2016023150A）](<https://patents.google.com/patent/JP2016023150A/ja>) ／ [Lubrizol：Pemulen TR-1 の規格と架橋構造の例](<https://www.lubrizol.com/solutions/products/beauty/detail-pages/pemulen-tr-1-polymer>) ／ [Lubrizol：ペムレンTR-1とTR-2の乳化安定化機構（PDF2ページ）](<https://www.lubrizol.com/-/media/Lubrizol/Personal-Care/Documents/Literature/TDS-309_Pemulen-TR1-TR2.pdf#page=2>)
+
+今回の5件は問題なし0・軽微5・重大0・根拠確認不能0。是正・補完5、無修正0、保留0。累計処置完了604/643、判断保留1、未処置38。
+
+区間開始版と25件の開始版の両方について全959件の展開辞書・カードを比較。区間内の差分は595・596・597・598・600のみ。男女別展開、順序、見出し・用途・本文・注記、出典表示とリンクを確認。`guide:build`、`guide:check`、`ingredients:check`（女性457品・男性106品）、`search:verify`（360＋36件）、`npm test`（187件）、`git diff --check` 合格。
