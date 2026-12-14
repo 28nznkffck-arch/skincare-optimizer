@@ -1256,6 +1256,29 @@ for(const [name,info] of Object.entries({
   specific[name]={...specific[name],...info};
 }
 
+
+// 2026-12-14 通常チャットで承認された個別解説・表示文の是正。
+for(const [name,info] of Object.entries({
+  "カプロオイルテトラペプチド-3": {"use":"皮膚保護","summary":"4個のアミノ酸が結合したペプチドに、脂肪酸の一種であるカプロン酸が結合した成分です。化粧品では、外部からの影響から肌を保護する目的で使われます。","refs":[{"label":"COSMILE Europe：CAPROOYL TETRAPEPTIDE-3","url":"https://cosmileeurope.eu/inci/detail/2566/caprooyl-tetrapeptide-3/"}],"replaceGroupRefs":true},
+  "カルノシン": {"use":"整肌","summary":"β-アラニンとヒスチジンという2種類のアミノ酸が結合したペプチドです。化粧品では、肌をすこやかに保つ目的で使われます。","refs":[{"label":"COSMILE Europe：CARNOSINE","url":"https://cosmileeurope.eu/es/inci/ingrediente/2682/carnosine/"}],"replaceGroupRefs":true},
+  "グルタチオン": {"use":"還元剤","summary":"グルタミン酸、システイン、グリシンという3種類のアミノ酸からなるペプチドです。還元作用を持ち、化粧品ではほかの物質の酸化状態を変える還元剤として使われます。","refs":[{"label":"COSMILE Europe：GLUTATHIONE","url":"https://cosmileeurope.eu/inci/detail/5915/glutathione/"},{"label":"PubChem：グルタチオンの構造","url":"https://pubchem.ncbi.nlm.nih.gov/compound/L-glutathione"}],"replaceGroupRefs":true},
+  "パルミトイルジペプチド-18": {"use":"粘度調整","summary":"2個のアミノ酸が結合したペプチドに、脂肪酸の一種であるパルミチン酸が結合した成分です。化粧品のとろみや硬さを調整する目的で使われます。","refs":[{"label":"COSMILE Europe：PALMITOYL DIPEPTIDE-18","url":"https://cosmileeurope.eu/inci/detail/18850/palmitoyl-dipeptide-18/"}],"replaceGroupRefs":true},
+  "塩化カルシウム": {"summary":"カルシウムの塩化物で、水に溶けるとイオンに分かれます。製品の粘度などを調整するために使われます。","refs":[{"label":"COSMILE Europe：CALCIUM CHLORIDE","url":"https://cosmileeurope.eu/inci/detail/2378/calcium-chloride/"}]},
+  "塩化ナトリウム": {"summary":"食塩の主成分です。洗浄料などの粘度を調整するためにも使われます。","refs":[{"label":"COSMILE Europe：SODIUM CHLORIDE","url":"https://cosmileeurope.eu/inci/detail/14677/sodium-chloride/"}]},
+  "塩化マグネシウム": {"summary":"マグネシウムの塩化物で、水に溶けるとイオンに分かれます。製品の粘度などを調整するために使われます。","refs":[{"label":"COSMILE Europe：MAGNESIUM CHLORIDE","url":"https://cosmileeurope.eu/inci/detail/8518/magnesium-chloride/"}]},
+  "ガンマ-アミノ-ベータ-ヒドロキシ酪酸": {"summary":"GABOBとも呼ばれる成分です。肌荒れを防ぐ薬用有効成分として配合される製品があります。"},
+  "ジステアリン酸グリコール": {"summary":"エチレングリコールにステアリン酸が2つ結び付いたエステルです。水と油を混ぜ合わせる乳化や、製品に乳白色や真珠のような光沢を与える目的で使われます。","refs":[{"label":"COSMILE Europe：GLYCOL DISTEARATE","url":"https://cosmileeurope.eu/inci/detail/6123/glycol-distearate/"},{"label":"Hallstar：ジステアリン酸グリコールの外観調整用途","url":"https://www.hallstarbeauty.com/product/hallstar-egds/"}]},
+  "ジプロピレングリコール": {"summary":"DPGとも呼ばれる成分です。保湿のほか、成分を溶かす、製品ののび・なじみをよくする目的でも使われます。"},
+  "炭酸水素ナトリウム": {"summary":"重曹とも呼ばれる成分です。水に溶かすと弱アルカリ性を示し、製品のpHを調整する目的などに使われます。","refs":[{"label":"COSMILE Europe：SODIUM BICARBONATE","url":"https://cosmileeurope.eu/inci/detail/14564/sodium-bicarbonate/"}],"replaceGroupRefs":true},
+  "パチョリ葉油": {"summary":"シソ科の植物パチョリの葉から得られる精油です。土や木を思わせる香りがあり、香料として使われます。"},
+  "ブチレングリコール": {"summary":"BGとも呼ばれる成分です。肌にうるおいを補うほか、他の成分を溶かす目的にも使われます。"},
+  "ポリビニルピロリドン": {"summary":"PVPとも呼ばれる水溶性の高分子成分です。肌表面の膜形成や製品の処方安定化などに使われます。"}
+})){
+  specific[name]={...specific[name],...info};
+}
+// パチョリ葉油とは別成分の比較説明・出典は削除。
+specific['パチョリ葉油'].refs=specific['パチョリ葉油'].refs.filter(ref=>ref.url!=='https://cosmileeurope.eu/inci/detail/6310/helianthus-annuus-seed-oil/');
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],
