@@ -1132,6 +1132,130 @@ for(const [name,{refs,...details}] of Object.entries(reviewedLabels)){
   specific[name]={...prior,...details,refs:[...(prior.refs||[]),...refs]};
 }
 
+// 最終一次スクリーニング：脂肪酸とその塩の機能を区別し、石けん・米発酵原料を個別資料で解説する。
+for(const [name,info] of Object.entries({
+  "イソステアリン酸": {
+    "use": "乳化・洗浄",
+    "summary": "枝分かれした構造を持つ脂肪酸です。脂肪酸そのものは水と油をなじませる目的などに使われ、ナトリウム塩（Na）やカリウム塩（K）は石けん成分として洗浄に使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：イソステアリン酸の用途",
+        "url": "https://cosmileeurope.eu/inci/detail/7581/isostearic-acid/"
+      },
+      {
+        "label": "COSMILE Europe：イソステアリン酸Naの用途",
+        "url": "https://cosmileeurope.eu/inci/detail/14841/sodium-isostearate/"
+      },
+      {
+        "label": "ちふれ：脂肪酸Na・K塩の石けん成分としての配合目的",
+        "url": "https://www.chifure.co.jp/products/facewash/2560"
+      }
+    ],
+    "replaceGroupRefs": true
+  },
+  "オレイン酸": {
+    "use": "保湿・乳化・洗浄",
+    "summary": "不飽和脂肪酸の一種です。脂肪酸そのものは肌を柔らかく滑らかに保つことや、水と油をなじませる目的で使われます。Na塩・K塩は石けん成分として洗浄や乳化に使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：オレイン酸の用途",
+        "url": "https://cosmileeurope.eu/inci/detail/9721/oleic-acid/"
+      },
+      {
+        "label": "COSMILE Europe：オレイン酸Naの用途",
+        "url": "https://cosmileeurope.eu/inci/detail/14970/sodium-oleate/"
+      },
+      {
+        "label": "COSMILE Europe：オレイン酸Kの用途",
+        "url": "https://cosmileeurope.eu/inci/detail/12741/potassium-oleate/"
+      },
+      {
+        "label": "ちふれ：脂肪酸Na・K塩の石けん成分としての配合目的",
+        "url": "https://www.chifure.co.jp/products/facewash/2560"
+      }
+    ],
+    "replaceGroupRefs": true
+  },
+  "ステアリン酸": {
+    "use": "乳化・洗浄・質感調整",
+    "summary": "飽和脂肪酸の一種です。脂肪酸そのものはクリームなどの乳化を安定させたり、油分を補ったりするために使われます。Na塩・K塩は石けん成分として洗浄や乳化に使われ、Na塩には粘度を調整する用途もあります。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：ステアリン酸の用途",
+        "url": "https://cosmileeurope.eu/inci/detail/15514/stearic-acid/"
+      },
+      {
+        "label": "COSMILE Europe：ステアリン酸Naの用途",
+        "url": "https://cosmileeurope.eu/inci/detail/15088/sodium-stearate/"
+      },
+      {
+        "label": "COSMILE Europe：ステアリン酸Kの用途",
+        "url": "https://cosmileeurope.eu/inci/detail/12778/potassium-stearate/"
+      },
+      {
+        "label": "ちふれ：脂肪酸Na・K塩の石けん成分としての配合目的",
+        "url": "https://www.chifure.co.jp/products/facewash/2560"
+      }
+    ],
+    "replaceGroupRefs": true
+  },
+  "パーム核脂肪酸": {
+    "use": "洗浄・乳化",
+    "summary": "アブラヤシの種子の核から得られるパーム核油に由来する脂肪酸の混合物です。脂肪酸そのものは洗浄・乳化などに使われ、Na塩・K塩は皮脂や汚れを落とす石けん成分として使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：パーム核脂肪酸の由来・用途",
+        "url": "https://cosmileeurope.eu/inci/detail/10102/palm-kernel-acid/"
+      },
+      {
+        "label": "パーム核脂肪酸Naの用途例（素肌コスメ：無香料ソープ）",
+        "url": "https://suhada-cosme.com/brand/urtekram/soap_nopurfume/"
+      },
+      {
+        "label": "ミヨシ油脂：脂肪酸カリウム石けんの組成・洗浄用途",
+        "url": "https://mmp.miyoshi-yushi.co.jp/ncl/products/cosmetic_soap/"
+      },
+      {
+        "label": "脂肪酸のNa塩・K塩と溶解性（日本石鹸洗剤工業会）",
+        "url": "https://jsda.org/w/06_clage/4clean_199-4.html"
+      }
+    ],
+    "replaceGroupRefs": true
+  },
+  "カリ石ケン素地": {
+    "use": "洗浄",
+    "summary": "脂肪酸のカリウム塩からなる石けん成分です。泡立ちを助け、皮脂や汚れを洗い落とすために配合されます。液体石けんや洗顔料などに使われます。",
+    "refs": [
+      {
+        "label": "ミヨシ油脂：脂肪酸カリウム石けんの組成・洗浄用途",
+        "url": "https://mmp.miyoshi-yushi.co.jp/ncl/products/cosmetic_soap/"
+      },
+      {
+        "label": "ワミレス：カリ石ケン素地の定義・用途",
+        "url": "https://www.wamiles.co.jp/seibun/%E3%82%AB%E3%83%AA%E7%9F%B3%E3%82%B1%E3%83%B3%E7%B4%A0%E5%9C%B0/"
+      }
+    ],
+    "replaceGroupRefs": true
+  },
+  "コメ発酵液": {
+    "use": "保湿",
+    "summary": "米を発酵させて得られる液状の原料です。肌にうるおいを補う目的などで配合されます。発酵方法によって含まれる成分は異なります。",
+    "refs": [
+      {
+        "label": "福光屋：コメ発酵液の由来と保湿用途",
+        "url": "https://www.fukumitsuya.com/cosme/seibun/"
+      },
+      {
+        "label": "カネボウ化粧品：エビータの保湿成分の説明",
+        "url": "https://www.kanebo-cosmetics.jp/evita/products/deepmoisture/"
+      }
+    ],
+    "replaceGroupRefs": true
+  }
+})){
+  specific[name]={...specific[name],...info};
+}
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],
