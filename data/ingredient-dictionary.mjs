@@ -581,7 +581,6 @@ const specific={
   "バチルアルコール":{"use":"乳化安定・製品の油分の調整（メーカーの原料例）","summary":"グリセリンと、炭素が18個つながったステアリル基がエーテル結合でつながった成分です。医薬部外品の原料規格では白色から淡い黄色の粉末です。化粧品の油性部分の状態を調整し、水と油が混ざった状態を保つために使われる例があります。","refs":[{"label":"日本サーファクタント工業：バチルアルコールの構造・用途","url":"https://jp-surfactant.jp/proddb/product/30000088/"},{"label":"厚生労働省：バチルアルコールの別名・構造と性状（外原規2021、PDF2075ページ）","url":"https://www.mhlw.go.jp/content/000839905.pdf#page=2075"},{"label":"厚生労働省：ステアリルアルコールの分子式（外原規2021、PDF1619ページ）","url":"https://www.mhlw.go.jp/content/000839905.pdf#page=1619"}]},
   "ビスポリエチレングリコール-18メチルエーテルジメチルシラン":{"use":"保湿・製品のべたつきの軽減（原料例）","summary":"ダウの原料「DOWSIL 2501」は、水に分散できるワックス状のシリコーンです。水分を引き寄せて保つ性質を生かして、肌の保湿に使われます。べたつきのある原料を含む製品で、そのべたつきを抑える用途もあります。","refs":[{"label":"Dow：水に分散するシリコーンワックスの保湿・感触用途","url":"https://www.dow.com/en-us/pdp.dowsil-2501-cosmetic-wax.02364352z.html"},{"label":"DermNet：水分を引き寄せて保つ保湿剤の働き（Humectants）","url":"https://dermnetnz.org/topics/emollients-and-moisturisers"}]},
   "ヒマシ油":{"use":"整肌・肌の水分蒸発を抑える","summary":"トウゴマ（ヒマ）の種子を搾って得る植物油です。リシノレイン酸という脂肪酸がグリセリンに結びついた油脂を主成分とします。クリームなどに配合され、肌をすこやかに保つほか、肌の表面を油膜で覆って水分の蒸発を抑えるために使われます。","refs":[{"label":"厚生労働省：ヒマシ油の植物名・部位と圧搾（外原規2021、PDF2247ページ）","url":"https://www.mhlw.go.jp/content/000839905.pdf#page=2247"},{"label":"FAO／WHO合同専門家委員会：ヒマシ油の種子由来と主な脂肪酸の定義","url":"https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-120.pdf#page=1"},{"label":"COSMILE Europe：ヒマシの種子油の整肌用途","url":"https://cosmileeurope.eu/inci/detail/13770/ricinus-communis-seed-oil/"},{"label":"CIR確定報告：ヒマシ油と水添ヒマシ油それぞれの閉塞性（PDF6ページ）","url":"https://journals.sagepub.com/doi/pdf/10.1080/10915810701663150#page=6"},{"label":"DermNet：肌の表面の油膜と水分蒸発の抑制（Occlusives）","url":"https://dermnetnz.org/topics/emollients-and-moisturisers"}]},
-  "ポリエチレングリコール-20グリセリル":{"use":"用途の確認中","summary":"ナレッジ 浸透ローションの単品ページには「イソステアリン酸」と「PEG-20グリセリル」が別々に記載されています。本体とつめかえ用のセットでは、この部分が「イソステアリン酸PEG-20グリセリル」という一つの成分名になっています。","note":"一続きの名称の原料には乳化や可溶化の用途があります。単品に使われた原料を特定できないため、「PEG-20グリセリル」単独の用途は確認中です。","refs":[{"label":"マツキヨココカラ：ナレッジ 浸透ローション本体・つめかえ用パックの成分欄","url":"https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4902806811834"},{"label":"日本エマルジョン：一続きの名称「イソステアリン酸PEG-20グリセリル」の原料例と用途","url":"https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20GWIS-120"}]},
   "ポリエチレングリコール-9ポリジメチルシロキシエチルジメチコン":{"use":"油中水型の乳化（シリコーン油を使う原料例）","summary":"枝分かれしたシリコーンに、水になじみやすいポリエチレングリコール（PEG）の鎖を付けた成分です。信越化学工業の原料「KF-6028」は、シリコーン油の中に細かな水滴を分散させ、分かれにくくする乳化剤です。","refs":[{"label":"信越化学工業：ポリエーテル変性シリコーンの表示名と用途","url":"https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml"},{"label":"信越化学工業：ポリエーテル変性シリコーンの親水部と疎水部、直鎖型と分岐型","url":"https://www.shinetsusilicone-global.com/guide/cosme/product/category/peg-silicone-silicone-surfactant/"},{"label":"油化学：ポリオキシエチレン鎖の親水性と親水・親油のバランス（391頁）","url":"https://www.jstage.jst.go.jp/article/jos1956/6/7/6_7_391/_pdf/-char/en#page=1"}]},
   "ポリエチレングリコール/ポリオキシプロピレン-20/22ブチルエーテルジメチコン":{"use":"乳化・感触調整（メーカーの原料例）","summary":"直鎖状のシリコーンにPEGとPPGを含む鎖を付けた成分です。水になじみやすい部分となじみにくい部分があります。信越化学工業の原料「KF-6012」は、シリコーン油を細かな粒にして水の中に分散させる乳化や、製品の使用感の調整に使われます。","refs":[{"label":"信越化学工業：ポリエーテル変性シリコーンの表示名と用途","url":"https://www.shinetsusilicone-global.com/products/personalcare/products/polyether_modified_silicones.shtml"},{"label":"信越化学工業：同一原料KF-6012の乳化・感触調整用途","url":"https://www.shinetsusilicone-global.com/guide/cosme/products/kf-6012/"},{"label":"信越化学工業：KF-6012の構造と水中油型（Si/W）の乳化例（1頁）","url":"https://www.shinetsusilicone-global.com/products/personalcare/pdf/KF/KF-6012.pdf#page=1"},{"label":"信越化学工業：ポリエーテル変性シリコーンの親水部と疎水部、直鎖型と分岐型","url":"https://www.shinetsusilicone-global.com/guide/cosme/product/category/peg-silicone-silicone-surfactant/"}]},
   "メチコン":{"use":"粉体の表面を水になじみにくくする（メーカーの原料例）","summary":"化粧品の粉末を水になじみにくくするために使われるシリコーンです。例えば信越化学のKF-99-Pは、鎖状のシリコーンオイルで、顔料などの粉の表面を覆って水をはじきやすくします。","refs":[{"label":"信越化学工業：KF-99-Pの表示名称と粉体の疎水化処理","url":"https://www.silicone.jp/guide/cosme/products/kf-99-p/"},{"label":"信越化学工業：KF-99-Pの直鎖構造と顔料処理の用途","url":"https://www.shinetsusilicone-global.com/products/personalcare/pdf/KF/KF-99P.pdf#page=1"}]},
@@ -870,7 +869,20 @@ Object.assign(specific,{
   'PPG-9ジグリセリル':{use:'保湿・質感調整',summary:'ジグリセリンにプロピレンオキシドを平均9個付加した保湿・感触調整原料です。',note:'化粧品名「PPG-9ジグリセリル」は部外品名「ポリオキシプロピレンジグリセリルエーテル」に対応します。「(9)」が付く旧表示も含めます。名称から付加数が省略されている原料は一律に同じ分子量とは限りません。',refs:[{label:'原料メーカー阪本薬品工業・SY-DP9',url:'https://www.sy-kogyo.co.jp/division/cosmetic/product/'},{label:'不二化成・化粧品名と部外品名の対応',url:'https://fuji-kasei-database.com/materials/00467/'}]},
   'トリ(カプリル酸/カプリン酸/ミリスチン酸/ステアリン酸)グリセリル':{use:'エモリエント・感触調整',summary:'カプリル酸・カプリン酸・ミリスチン酸・ステアリン酸を主に含む混合脂肪酸のトリグリセリドです。',note:'括弧内を「カプリル・カプリン・ミリスチン・ステアリン酸」と省略した表示も同じ系列の原料名として扱います。カプリル酸/カプリン酸だけのトリグリセリドとは異なります。'},
   'PCA-Na':{use:'保湿・NMFの補給',summary:'肌の天然保湿因子（NMF）に関連するPCA（ピロリドンカルボン酸）のナトリウム塩です。',note:'医薬部外品の液状原料名「DL-PCA・Na液」「DL-ピロリドンカルボン酸ナトリウム液」を選択上まとめています。DLの立体異性体比や水溶液中の濃度は原料によって異なります。PCA（遊離酸）やPCA亜鉛は別の項目です。'},
-  'イソステアリン酸POEグリセリル':{use:'乳化・感触調整',summary:'イソステアリン酸とポリオキシエチレングリセリルによる乳化成分です。',note:'POEとポリオキシエチレン、PEG-8・20・60などを同じ選択用系列に含めます。平均付加数や親水性が異なるため、化学的同義語としては扱いません。'},
+  'イソステアリン酸POEグリセリル':{
+    use:'乳化・可溶化',
+    summary:'イソステアリン酸とポリオキシエチレングリセリルのエステルです。イソステアリン酸PEG-20グリセリルは、乳液などで水と油を混ぜ合わせたり、化粧水に少量の油分を溶け込ませたりするのに使われます。',
+    note:'PEGの後の数字は、付加した酸化エチレンの平均数です。PEG-8・20・60は同じ選択項目にまとめていますが、水や油へのなじみやすさが異なります。PEG-20の原料の一つ「Mファインオイル ISG-20M」は、クレンジングで洗い流した後のさっぱりした感触が特徴です。',
+    replaceGroupRefs:true,
+    refs:[
+      {label:'日本エマルジョン：GWIS-120の表示名称・外原規成分名と乳化・可溶化の用途',url:'https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20GWIS-120'},
+      {label:'マツモト交商：Mファインオイル ISG-20Mの表示名称と洗い流した後の感触',url:'https://matsumoto-trd.com/material/materialdetail.php?materialid=126'},
+      {label:'日本化粧品工業連合会：表示名称作成ガイドライン（19a、PEGの数字）',url:'https://www.jcia.org/user/common/download/business/guideline/ingredientlabelling/20020227_IngredientLabelling_Guideline-2.pdf#page=18'},
+      {label:'日本エマルジョン：GWIS-108（PEG-8）の表示名称と親水性・親油性の指標（HLB）',url:'https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20GWIS-108'},
+      {label:'日本エマルジョン：GWIS-160（PEG-60）の表示名称とHLB',url:'https://www.nihon-emulsion.co.jp/products/detail/EMALEX%20GWIS-160'},
+      {label:'ちふれ：濃厚美容液でのイソステアリン酸PEG-60グリセリルの配合目的（乳化剤）',url:'https://www.chifure.co.jp/products/essence/2634'},
+    ],
+  },
   'トウキエキス(1)':{use:'保湿・整肌',summary:'トウキ（当帰）の根から得られる抽出原料です。「トウキエキス-1」も成分の選択上まとめています。',note:'原料規格(1)は配合濃度や脚注を示すものではありません。抽出法による成分組成の違いがあるため元の成分表記は保持します。',refs:[{label:'原料メーカー一丸ファルコス・トウキエキス(1)',url:'https://www.ichimaru.co.jp/dev/cosmetics/180'}]},
 });
 specific['ヒアルロン酸']={
@@ -1142,7 +1154,9 @@ export const dictionaryEntries=[...byName.values()].sort((a,b)=>compareIngredien
   const sources=[...item.sources.values()],primary=sources[0],override=specific[item.name]||{};
   const [use,summary]=uses[primary.id];
   const research=sources.filter(source=>source.evidence&&!(item.name==='酢酸レチノール'&&source.id==='retinol'));
-  const refs=[...sources.flatMap(source=>source.refs),...(override.refs||[])].filter(source=>!(item.name==='酢酸レチノール'&&(source.pmid||source.label.includes('原著論文'))));
+  // 目的別の共通出典が別成分を扱う場合は、この項目で確認した出典だけを使う。
+  const groupRefs=override.replaceGroupRefs?[]:sources.flatMap(source=>source.refs);
+  const refs=[...groupRefs,...(override.refs||[])].filter(source=>!(item.name==='酢酸レチノール'&&(source.pmid||source.label.includes('原著論文'))));
   const seen=new Set();
   return {
     name:item.name,title:item.name,id:ingredientId(item.name),

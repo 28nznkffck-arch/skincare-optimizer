@@ -2,8 +2,10 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import {loadCatalog} from '../dist/catalog-csv.js';
-import {mergeCatalogData} from '../dist/catalog-data.js';
-import {optimize} from '../dist/optimizer.js';
+import {mergeCatalogData, reconcileCatalogState} from '../dist/catalog-data.js';
+import {ingredientGuideId} from '../dist/ingredient-guide-index.js';
+import {ingredientChoices} from '../dist/ingredient-options.js';
+import {meetsIngredientRequirement, optimize} from '../dist/optimizer.js';
 
 const read = url => readFile(url, 'utf8');
 
@@ -186,6 +188,29 @@ test('new SHISEIDO MEN and BULK HOMME products preserve medicinal classes, eye u
 });
 
 
+
+test('KNOWLEDGE toner retains the retailer label but matches the intact PEG-20 ester only', async () => {
+  const {products} = await loadCatalog(read, '../catalog-men/');
+  const toner = products.find(p => p.jan === '4902806128338');
+  const ester = 'イソステアリン酸PEG-20グリセリル';
+  const family = 'イソステアリン酸ポリオキシエチレングリセリル';
+  const acid = 'イソステアリン酸';
+  const matches = ingredient => meetsIngredientRequirement([toner], {ingredient, ingredientMode:'required'});
+  assert.match(toner.ingredientLabel, /イソステアリン酸、PEG-20グリセリル/);
+  assert.equal(toner.ingredients.length, 28);
+  assert.deepEqual(toner.ingredients.slice(18, 21), ['オクチルドデカノール', ester, 'PEG-60水添ヒマシ油']);
+  assert.ok(matches(ester) && matches(family) && !matches(acid));
+  assert.ok(ingredientGuideId(ester));
+  assert.equal(ingredientGuideId(ester), ingredientGuideId(family));
+  assert.notEqual(ingredientGuideId(ester), ingredientGuideId(acid));
+  const choices = ingredientChoices(products);
+  assert.ok(choices.includes(acid) && choices.includes(family));
+  for (const ingredient of ['PEG-20グリセリル', 'ポリエチレングリコール-20グリセリル']) {
+    assert.ok(!matches(ingredient) && !choices.includes(ingredient));
+    assert.equal(ingredientGuideId(ingredient), null);
+    assert.equal(reconcileCatalogState({ingredient}, products).ingredient, 'none');
+  }
+});
 
 test('male ingredient audit rejects merged ingredient strings and sales-name contamination',async()=>{
   const {products}=await loadCatalog(read,'../catalog-men/');
