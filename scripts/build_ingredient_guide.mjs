@@ -1,6 +1,7 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {loadCatalog} from '../dist/catalog-csv.js';
 import {ingredientSelection,ingredientSelections,INGREDIENT_ALIASES,ingredientChoices,INGREDIENT_DISPLAY_NAMES} from '../dist/ingredient-options.js';
+import {references} from './ingredient-reference-display.mjs';
 import {checkedOn} from '../data/ingredient-guide.mjs';
 import {dictionaryForCatalog,kanaRows,dictionaryKanaRow} from '../data/ingredient-dictionary.mjs';
 
@@ -27,8 +28,6 @@ for(const entry of dictionaryEntries){
   if(!entry.use||!entry.summary||!entry.refs.length)throw Error(`配合目的・出典が不足: ${entry.name}`);
 }
 for(const name of allNames)if(!index.has(name))throw Error(`成分表示の出典が未登録: ${name}`);
-const link=(label,url)=>`<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)} <span aria-hidden="true">↗</span></a>`;
-const references=refs=>refs.map(source=>`<li><strong>${escape(source.label)}</strong>${source.title?`<cite lang="en">${escape(source.title)}</cite>`:''}<div class="reference-links">${source.url?link('出典を開く',source.url):''}${source.pmid?link(`PMID: ${source.pmid}`,`https://pubmed.ncbi.nlm.nih.gov/${source.pmid}/`):''}${source.doi?link(`DOI: ${source.doi}`,`https://doi.org/${source.doi}`):''}</div></li>`).join('\n');
 function renderCard(entry){
   const products=productIngredients.get(entry.name)||[];
   // 表示名の例もメーカー記録の文字列をそのまま掲載する。
