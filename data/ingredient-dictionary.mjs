@@ -1542,6 +1542,68 @@ for (const [name, info] of Object.entries({
   specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>!(maruzenReviewed.has(name)&&r.url==="https://www.maruzenpcy.co.jp/productguide/list/cosmetics/")&&!info.refs.some(next=>next.url===r.url)),...info.refs]};
 }
 
+// S0001: 復元した第3・4組の残り4成分。スターフルーツは名称対応のみ共通資料を再登録。
+for (const name of ["グリチルレチン酸ステアリル","クレソンエキス","ジンギベルプルプレウム根エキス","スターフルーツ葉エキス"]) maruzenReviewed.add(name);
+for (const [name, info] of Object.entries({
+  "グリチルレチン酸ステアリル": {
+    "use": "肌荒れ防止・整肌",
+    "refs": [
+      {
+        "label": "アルプス薬品工業：グリチルレチン酸ステアリルの表示名称・INCI名",
+        "url": "https://www.alps-pharm.co.jp/product/809/"
+      },
+      {
+        "label": "日本コスメティック協会：グリチルレチン酸ステアリルの整肌・肌荒れ防止用途",
+        "url": "https://www.j-cosme.org/glossary/glycyrrhetinic-acid-stearate.html"
+      },
+      {
+        "label": "COSMILE Europe：STEARYL GLYCYRRHETINATE",
+        "url": "https://cosmileeurope.eu/inci/detail/15558/stearyl-glycyrrhetinate/"
+      }
+    ]
+  },
+  "クレソンエキス": {
+    "use": "整肌",
+    "summary": "クレソン（オランダガラシ）の葉や茎から得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "一丸ファルコス：オランダガラシ（クレソン）の名称・使用部位",
+        "url": "https://www.ichimaru.co.jp/dev/cosmetics/176"
+      },
+      {
+        "label": "COSMILE Europe：NASTURTIUM OFFICINALE LEAF/STEM EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/9392/nasturtium-officinale-leaf-stem-extract/"
+      }
+    ]
+  },
+  "ジンギベルプルプレウム根エキス": {
+    "use": "用途の確認中",
+    "summary": "ショウガ科の植物であるジンギベルプルプレウムの根茎から抽出したエキスです。",
+    "refs": [
+      {
+        "label": "日本化粧品工業連合会：医薬部外品の成分表示名称リスト（PDF46ページ、連番1135）",
+        "url": "https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=46"
+      }
+    ]
+  },
+  "スターフルーツ葉エキス": {
+    "use": "保湿・整肌",
+    "refs": [
+      {
+        "label": "丸善製薬：化粧品・医薬部外品の表示名称の対応",
+        "url": "https://www.maruzenpcy.co.jp/productguide/list/cosmetics/"
+      },
+      {
+        "label": "カナダ保健省：Averrhoa carambola Leaf Extract の基原・保湿用途",
+        "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=15825&wbdisable=true"
+      }
+    ]
+  }
+})) {
+  const prior = specific[name] || {};
+  specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>r.url!=="https://www.maruzenpcy.co.jp/productguide/list/cosmetics/"&&!info.refs.some(next=>next.url===r.url)),...info.refs]};
+}
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],

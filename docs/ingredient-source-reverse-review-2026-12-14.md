@@ -73,3 +73,14 @@ GitHub上の固定版から対象カード14件を限定更新し、カード数
 - ショウガエキス：保湿・整肌・着香・使用感の調整・抗菌。https://cosmileeurope.eu/inci/detail/17161/zingiber-officinale-root-extract/ ／ https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/
 
 固定HTML958カードを比較し対象14カードのみ差分、その他944カードとカード外のHTML、全主IDを維持。原料・商品マスター・選択名・採点処理は未変更。生成スクリプトとnpm testは実行環境なしのため未実施。Workで再生成・検証が必要。
+
+## S0001 第3・4組：残り4成分の反映（2026-12-15）
+
+前コミットで未反映だった⑰・⑱・㉓・㉔の承認内容を復元し反映。第2〜4組18成分は全件反映済み。㉓のみ配合目的の根拠未確認のため、表示は既存の保留表現「用途の確認中」とした。㉔の丸善製薬は名称対応資料としてラベルを修正して残した。
+
+- グリチルレチン酸ステアリル：肌荒れ防止・整肌。https://www.alps-pharm.co.jp/product/809/ ／ https://www.j-cosme.org/glossary/glycyrrhetinic-acid-stearate.html ／ https://cosmileeurope.eu/inci/detail/15558/stearyl-glycyrrhetinate/
+- クレソンエキス：整肌。https://www.ichimaru.co.jp/dev/cosmetics/176 ／ https://cosmileeurope.eu/inci/detail/9392/nasturtium-officinale-leaf-stem-extract/
+- ジンギベルプルプレウム根エキス：用途の確認中。https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=46
+- スターフルーツ葉エキス：保湿・整肌。https://www.maruzenpcy.co.jp/productguide/list/cosmetics/ ／ https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=15825&wbdisable=true
+
+958カードのうち対象4件のみ変更、残り954カード、カード外HTML、全主IDは不変。生成スクリプトとnpm testは未実施。
