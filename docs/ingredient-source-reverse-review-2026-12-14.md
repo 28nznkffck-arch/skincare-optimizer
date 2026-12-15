@@ -39,3 +39,16 @@
 ## 検証状況
 
 GitHub上の固定版から対象カード14件を限定更新し、カード数、対象外カードの同一性、クロノライン出典の消失を確認。生成スクリプトの実行、npm test、guide:check はこの環境から未実施。Workで再生成・検証し、正式な処置完了を確認すること。成分ID、選択名、カタログ、採点処理は変更しない。
+
+## S0001 丸善製薬の名称一覧：第1組（2026-12-15）
+
+ユーザー承認済み6成分。共通URLと研究欄の定型説明を削除し、用途資料を個別に登録。既存の規格・名称対応・配合例は保持。
+
+- アシタバエキス：整肌。https://cosmileeurope.eu/inci/detail/1040/angelica-keiskei-extract/
+- アスナロエキス：整肌。https://cosmileeurope.eu/inci/detail/16150/thujopsis-dolabrata-branch-extract/
+- アセンヤクエキス：収れん。https://cosmileeurope.eu/inci/detail/16690/uncaria-gambir-extract/
+- アルピニアカツマダイ種子エキス：整肌。https://kcia.or.kr/cid/search/ingd_view.php?no=2836
+- アロエエキス：用途維持。https://cosmileeurope.eu/inci/detail/689/aloe-barbadensis-leaf-extract/
+- アンズ果汁：保湿。https://cosmileeurope.eu/inci/detail/13278/prunus-armeniaca-juice/
+
+アロエの追加名称対応資料は本文取得不能のため未登録。既存の規格・名称資料は維持。生成スクリプト・テストは未実行、固定HTMLと辞書の対象6カードの差分確認のみ。

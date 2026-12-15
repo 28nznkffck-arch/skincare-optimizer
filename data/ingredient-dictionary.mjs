@@ -1279,6 +1279,73 @@ for(const [name,info] of Object.entries({
 // パチョリ葉油とは別成分の比較説明・出典は削除。
 specific['パチョリ葉油'].refs=specific['パチョリ葉油'].refs.filter(ref=>ref.url!=='https://cosmileeurope.eu/inci/detail/6310/helianthus-annuus-seed-oil/');
 
+
+// S0001: 丸善製薬の名称一覧は用途資料ではない。承認済み6成分のみ除外。
+const maruzenReviewed = new Set(["アシタバエキス","アスナロエキス","アセンヤクエキス","アルピニアカツマダイ種子エキス","アロエエキス","アンズ果汁"]);
+for (const [name, info] of Object.entries({
+  "アシタバエキス": {
+    "use": "整肌",
+    "summary": "アシタバから得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：ANGELICA KEISKEI EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/1040/angelica-keiskei-extract/"
+      }
+    ]
+  },
+  "アスナロエキス": {
+    "use": "整肌",
+    "summary": "アスナロに由来する植物エキスです。枝から得られるエキスは、肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：THUJOPSIS DOLABRATA BRANCH EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/16150/thujopsis-dolabrata-branch-extract/"
+      }
+    ]
+  },
+  "アセンヤクエキス": {
+    "use": "収れん",
+    "summary": "アカネ科の植物であるガンビールノキに由来するエキスです。肌を引き締める目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：UNCARIA GAMBIR EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/16690/uncaria-gambir-extract/"
+      }
+    ]
+  },
+  "アルピニアカツマダイ種子エキス": {
+    "use": "整肌",
+    "summary": "アルピニアカツマダイという植物の種子から得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "韓国化粧品協会：Alpinia Katsumadai Seed Extract",
+        "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=2836"
+      }
+    ]
+  },
+  "アロエエキス": {
+    "refs": [
+      {
+        "label": "COSMILE Europe：ALOE BARBADENSIS LEAF EXTRACT（アロエベラ葉エキスの用途）",
+        "url": "https://cosmileeurope.eu/inci/detail/689/aloe-barbadensis-leaf-extract/"
+      }
+    ]
+  },
+  "アンズ果汁": {
+    "use": "保湿",
+    "summary": "アンズの果実から得られる果汁です。肌のうるおいを保つ目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：PRUNUS ARMENIACA JUICE",
+        "url": "https://cosmileeurope.eu/inci/detail/13278/prunus-armeniaca-juice/"
+      }
+    ]
+  }
+})) {
+  const prior = specific[name] || {};
+  specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>r.url!=='https://www.maruzenpcy.co.jp/productguide/list/cosmetics/'),...info.refs]};
+}
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],
@@ -1300,9 +1367,9 @@ for(const source of guides){
 export const dictionaryEntries=[...byName.values()].sort((a,b)=>compareIngredients(a.name,b.name)).map(item=>{
   const sources=[...item.sources.values()],primary=sources[0],override=specific[item.name]||{};
   const [use,summary]=uses[primary.id];
-  const research=sources.filter(source=>source.evidence&&!(item.name==='酢酸レチノール'&&source.id==='retinol'));
+  const research=sources.filter(source=>source.evidence&&!(item.name==='酢酸レチノール'&&source.id==='retinol')&&!(maruzenReviewed.has(item.name)&&source.id==='botanical-extracts'));
   // 目的別の共通出典が別成分を扱う場合は、この項目で確認した出典だけを使う。
-  const groupRefs=override.replaceGroupRefs?[]:sources.flatMap(source=>source.refs);
+  const groupRefs=override.replaceGroupRefs?[]:sources.flatMap(source=>source.refs).filter(ref=>!(maruzenReviewed.has(item.name)&&ref.url==='https://www.maruzenpcy.co.jp/productguide/list/cosmetics/'));
   const refs=[...groupRefs,...(override.refs||[])].filter(source=>!(item.name==='酢酸レチノール'&&(source.pmid||source.label.includes('原著論文'))));
   const seen=new Set();
   return {
