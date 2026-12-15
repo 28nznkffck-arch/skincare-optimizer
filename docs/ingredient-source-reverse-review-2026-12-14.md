@@ -52,3 +52,24 @@ GitHub上の固定版から対象カード14件を限定更新し、カード数
 - アンズ果汁：保湿。https://cosmileeurope.eu/inci/detail/13278/prunus-armeniaca-juice/
 
 アロエの追加名称対応資料は本文取得不能のため未登録。既存の規格・名称資料は維持。生成スクリプト・テストは未実行、固定HTMLと辞書の対象6カードの差分確認のみ。
+
+## S0001 第2〜4組：復元できた承認済み14成分（2026-12-15）
+
+作業基点 `a5f9d0f62f4dd4cad77849dbeb05df071e5ae5f9`。⑦〜⑯・⑲〜㉒のみ反映。⑰・⑱・㉓・㉔は前チャットの個別案全文を復元できなかったため未反映。丸善製薬の一覧はキハダ樹皮エキス・クララ根エキスの名称対応資料としてのみ維持し、用途の根拠は個別資料に変更。酵母エキスは製法差を記載し、米発酵液の勇心酒造資料を削除。シャクヤクは根・花の用途を区別し、ショウガは水溶性ショウキョウエキス（K）の保湿を区別、花王URLの二重掲示を避けた。
+
+- イチョウエキス：整肌。https://cosmileeurope.eu/inci/detail/5858/ginkgo-biloba-leaf-extract/
+- ウコンエキス：整肌。https://www.ichimaru.co.jp/cosmetics/149 ／ https://cosmileeurope.eu/inci/detail/3977/curcuma-longa-rhizome-extract/
+- エーデルワイスエキス：整肌。https://cosmileeurope.eu/inci/detail/8222/leontopodium-alpinum-extract/
+- オウゴンエキス：保湿・整肌・収れん。https://cosmileeurope.eu/inci/detail/14265/scutellaria-baicalensis-root-extract/
+- カキタンニン：消臭。https://www.rilis.co.jp/products/about-pancil.php
+- ガゴメエキス：エモリエント。https://cosmileeurope.eu/inci/detail/7713/kjellmaniella-crassifolia-extract/ ／ https://kcia.or.kr/cid/search/ingd_view.php?no=7389
+- カミツレエキス：整肌・着香。https://www.ichimaru.co.jp/dev/cosmetics/material_detail.php?material_id=29 ／ https://cosmileeurope.eu/inci/detail/3041/chamomilla-recutita-flower-extract/
+- カンフル：着香。https://cosmileeurope.eu/inci/detail/2509/camphor/
+- キハダ樹皮エキス：整肌。https://cosmileeurope.eu/inci/detail/11544/phellodendron-amurense-bark-extract/
+- クララ根エキス：整肌。https://cosmileeurope.eu/inci/detail/15251/sophora-angustifolia-root-extract/
+- 酵母エキス：保湿・整肌・皮膚保護。https://cosmileeurope.eu/inci/detail/23047/yeast-extract/ ／ https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=33 ／ https://www.dhc.co.jp/contents/cosmetics/page_lp_2509dryskin_202601.html ／ https://www.ichimaru.co.jp/cosmetics/10 ／ https://www.ichimaru.co.jp/dev/cosmetics/22
+- ザクロ果実エキス：整肌。https://cosmileeurope.eu/inci/detail/13420/punica-granatum-fruit-extract/
+- シャクヤクエキス：保湿・整肌・皮膚保護・酸化防止・使用感の調整。https://cosmileeurope.eu/inci/detail/10079/paeonia-albiflora-root-extract/ ／ https://cosmileeurope.eu/inci/detail/22435/paeonia-lactiflora-flower-extract/ ／ https://cosmileeurope.eu/inci/detail/10078/paeonia-albiflora-flower-extract/ ／ https://www.seaact.com/product/cosmetic/peony/ ／ https://www.shiseido.co.jp/elixir/promotion/intense-moisture-lotion/
+- ショウガエキス：保湿・整肌・着香・使用感の調整・抗菌。https://cosmileeurope.eu/inci/detail/17161/zingiber-officinale-root-extract/ ／ https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/
+
+固定HTML958カードを比較し対象14カードのみ差分、その他944カードとカード外のHTML、全主IDを維持。原料・商品マスター・選択名・採点処理は未変更。生成スクリプトとnpm testは実行環境なしのため未実施。Workで再生成・検証が必要。

@@ -1346,6 +1346,202 @@ for (const [name, info] of Object.entries({
   specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>r.url!=='https://www.maruzenpcy.co.jp/productguide/list/cosmetics/'),...info.refs]};
 }
 
+// S0001: 第2〜4組の復元・承認済み案（対象限定）。
+for (const name of ["イチョウエキス","ウコンエキス","エーデルワイスエキス","オウゴンエキス","カキタンニン","ガゴメエキス","カミツレエキス","カンフル","酵母エキス","ザクロ果実エキス","シャクヤクエキス","ショウガエキス"]) maruzenReviewed.add(name);
+for (const [name, info] of Object.entries({
+  "イチョウエキス": {
+    "use": "整肌",
+    "refs": [
+      {
+        "label": "COSMILE Europe：GINKGO BILOBA LEAF EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/5858/ginkgo-biloba-leaf-extract/"
+      }
+    ]
+  },
+  "ウコンエキス": {
+    "use": "整肌",
+    "refs": [
+      {
+        "label": "一丸ファルコス：ウコン根茎エキスの名称・基原",
+        "url": "https://www.ichimaru.co.jp/cosmetics/149"
+      },
+      {
+        "label": "COSMILE Europe：CURCUMA LONGA RHIZOME EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/3977/curcuma-longa-rhizome-extract/"
+      }
+    ]
+  },
+  "エーデルワイスエキス": {
+    "use": "整肌",
+    "summary": "エーデルワイスという植物から得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：LEONTOPODIUM ALPINUM EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/8222/leontopodium-alpinum-extract/"
+      }
+    ]
+  },
+  "オウゴンエキス": {
+    "use": "保湿・整肌・収れん",
+    "refs": [
+      {
+        "label": "COSMILE Europe：SCUTELLARIA BAICALENSIS ROOT EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/14265/scutellaria-baicalensis-root-extract/"
+      }
+    ]
+  },
+  "カキタンニン": {
+    "use": "消臭",
+    "summary": "カキに由来するポリフェノールの一種です。悪臭成分と結合する性質を利用して、ニオイを抑える目的で使われます。",
+    "refs": [
+      {
+        "label": "リリース科学工業：カキタンニンの消臭作用",
+        "url": "https://www.rilis.co.jp/products/about-pancil.php"
+      }
+    ]
+  },
+  "ガゴメエキス": {
+    "use": "エモリエント",
+    "summary": "ガゴメ昆布から得られるエキスです。肌をやわらかくなめらかに保つ目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：KJELLMANIELLA CRASSIFOLIA EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/7713/kjellmaniella-crassifolia-extract/"
+      },
+      {
+        "label": "韓国化粧品協会：ガゴメエキスの名称・用途",
+        "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=7389"
+      }
+    ]
+  },
+  "カミツレエキス": {
+    "use": "整肌・着香",
+    "summary": "カミツレ（ジャーマンカモミール）の花から得られるエキスです。肌をすこやかに整えたり、香りを与えたりする目的で使われます。",
+    "refs": [
+      {
+        "label": "一丸ファルコス：カミツレの名称対応",
+        "url": "https://www.ichimaru.co.jp/dev/cosmetics/material_detail.php?material_id=29"
+      },
+      {
+        "label": "COSMILE Europe：CHAMOMILLA RECUTITA FLOWER EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/3041/chamomilla-recutita-flower-extract/"
+      }
+    ]
+  },
+  "カンフル": {
+    "use": "着香",
+    "summary": "樟脳とも呼ばれる、特徴的な香りを持つ成分です。化粧品に香りを与える目的などで使われます。",
+    "replaceGroupRefs": true,
+    "refs": [
+      {
+        "label": "COSMILE Europe：CAMPHOR",
+        "url": "https://cosmileeurope.eu/inci/detail/2509/camphor/"
+      }
+    ]
+  },
+  "キハダ樹皮エキス": {
+    "use": "整肌",
+    "summary": "キハダの樹皮から得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：PHELLODENDRON AMURENSE BARK EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/11544/phellodendron-amurense-bark-extract/"
+      }
+    ]
+  },
+  "クララ根エキス": {
+    "use": "整肌",
+    "summary": "マメ科の植物であるクララの根から得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：SOPHORA ANGUSTIFOLIA ROOT EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/15251/sophora-angustifolia-root-extract/"
+      }
+    ]
+  },
+  "酵母エキス": {
+    "use": "保湿・整肌・皮膚保護",
+    "summary": "酵母や酵母による発酵に由来する原料です。肌のうるおいを保つ、肌をすこやかに整える、肌を保護するなどの目的で配合されます。",
+    "note": "酵母エキス（1）、（3）、（4）は、自己消化、加水分解、抽出などの製法が異なる原料です。原料の種類によって含有成分や用途が異なります。",
+    "replaceGroupRefs": true,
+    "refs": [
+      {
+        "label": "COSMILE Europe：YEAST EXTRACT（整肌・皮膚保護）",
+        "url": "https://cosmileeurope.eu/inci/detail/23047/yeast-extract/"
+      },
+      {
+        "label": "日本化粧品工業会：医薬部外品の酵母エキスの原料定義（PDF33ページ）",
+        "url": "https://www.jcia.org/user/common/download/business/ingredients/qdlnl.pdf#page=33"
+      },
+      {
+        "label": "DHC：酵母エキス（1）の保湿用途",
+        "url": "https://www.dhc.co.jp/contents/cosmetics/page_lp_2509dryskin_202601.html"
+      },
+      {
+        "label": "一丸ファルコス：酵母エキス（3）を含むイーストリキッド B の原料情報",
+        "url": "https://www.ichimaru.co.jp/cosmetics/10"
+      },
+      {
+        "label": "一丸ファルコス：酵母エキス（4）を含むイーストリキッド ZB の原料情報",
+        "url": "https://www.ichimaru.co.jp/dev/cosmetics/22"
+      }
+    ]
+  },
+  "ザクロ果実エキス": {
+    "use": "整肌",
+    "summary": "ザクロの果実から得られるエキスです。肌をすこやかに整える目的で使われます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：PUNICA GRANATUM FRUIT EXTRACT",
+        "url": "https://cosmileeurope.eu/inci/detail/13420/punica-granatum-fruit-extract/"
+      }
+    ]
+  },
+  "シャクヤクエキス": {
+    "use": "保湿・整肌・皮膚保護・酸化防止・使用感の調整",
+    "summary": "シャクヤクの根や花などから得られるエキスです。抽出部位や製法によって含まれる成分や配合目的が異なります。根のエキスは主に保湿や整肌に、花のエキスは保湿、皮膚保護、酸化防止、使用感の調整などに用いられます。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：PAEONIA ALBIFLORA ROOT EXTRACT（根の整肌）",
+        "url": "https://cosmileeurope.eu/inci/detail/10079/paeonia-albiflora-root-extract/"
+      },
+      {
+        "label": "COSMILE Europe：PAEONIA LACTIFLORA FLOWER EXTRACT（花の酸化防止・皮膚保護）",
+        "url": "https://cosmileeurope.eu/inci/detail/22435/paeonia-lactiflora-flower-extract/"
+      },
+      {
+        "label": "COSMILE Europe：PAEONIA ALBIFLORA FLOWER EXTRACT（花の使用感の調整）",
+        "url": "https://cosmileeurope.eu/inci/detail/10078/paeonia-albiflora-flower-extract/"
+      },
+      {
+        "label": "シー・アクト：シャクヤク花エキスの保湿用途",
+        "url": "https://www.seaact.com/product/cosmetic/peony/"
+      },
+      {
+        "label": "資生堂：シャクヤクエキスを含む保湿成分の配合例",
+        "url": "https://www.shiseido.co.jp/elixir/promotion/intense-moisture-lotion/"
+      }
+    ]
+  },
+  "ショウガエキス": {
+    "use": "保湿・整肌・着香・使用感の調整・抗菌",
+    "summary": "ショウガの根茎から得られるエキスです。ショウガ根エキスは、肌をすこやかに整える、香りを付ける、使用感を整えるなどの目的で配合され、抗菌性を利用した化粧品にも用いられます。一方、医薬部外品の表示名称である水溶性ショウキョウエキス（K）は、肌のうるおいやハリを保つための保湿成分として配合される例があります。",
+    "refs": [
+      {
+        "label": "COSMILE Europe：ZINGIBER OFFICINALE ROOT EXTRACT（整肌・着香・使用感の調整、抗菌性を利用した配合例）",
+        "url": "https://cosmileeurope.eu/inci/detail/17161/zingiber-officinale-root-extract/"
+      },
+      {
+        "label": "花王：水溶性ショウキョウエキス（K）の保湿用途（キュレル）",
+        "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/"
+      }
+    ]
+  }
+})) {
+  const prior = specific[name] || {};
+  specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>!(maruzenReviewed.has(name)&&r.url==="https://www.maruzenpcy.co.jp/productguide/list/cosmetics/")&&!info.refs.some(next=>next.url===r.url)),...info.refs]};
+}
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],
