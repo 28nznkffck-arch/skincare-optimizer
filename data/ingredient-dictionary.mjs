@@ -1604,6 +1604,390 @@ for (const [name, info] of Object.entries({
   specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>r.url!=="https://www.maruzenpcy.co.jp/productguide/list/cosmetics/"&&!info.refs.some(next=>next.url===r.url)),...info.refs]};
 }
 
+// S0001: 2026-12-16 承認済み①〜㉔の再精査。原料機能と製品の配合目的を区別する。
+for (const [name, info] of Object.entries({
+  "アシタバエキス": {
+    "use": "保湿・整肌・バリア機能ケア・エイジングケア・抗炎症・抗酸化・抗菌",
+    "summary": "アシタバの葉や茎から得られるエキスです。肌のうるおいを保つ、肌を整える、バリア機能を維持するなどの目的で使われます。原料資料では抗炎症、抗酸化、抗菌作用のほか、肌の弾力に関係するエラスターゼの阻害作用や抗糖化作用も紹介され、エイジングケアに用いられます。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：アシタバの名称対応・保湿（カタログ2ページ）",
+        "url": "https://www.yakken.jp/common/190423.pdf#page=2"
+      },
+      {
+        "label": "カネダ：アシタバ抽出液BGの機能",
+        "url": "https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/97"
+      },
+      {
+        "label": "香栄興業：アシタバ抽出液の原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      },
+      {
+        "label": "COSMILE Europe：アシタバ葉／茎エキスの用途",
+        "url": "https://cosmileeurope.eu/inci/detail/1041/angelica-keiskei-leaf-stem-extract/"
+      }
+    ]
+  },
+  "アスナロエキス": {
+    "use": "保湿・整肌",
+    "summary": "アスナロに由来する植物エキスです。肌のうるおいを保ち、肌をすこやかに整える目的で使われます。アスナロ抽出物にはシワ形成抑制などに関する研究や特許出願もありますが、市販原料と同一の規格とは限りません。",
+    "refs": [
+      {
+        "label": "花王：キュレル エイジングケアシリーズ フェイスジェルクリームのアスナロエキス保湿用途",
+        "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334527/"
+      },
+      {
+        "label": "特許第3919250号：アスナロ抽出物のシワ形成抑制研究",
+        "url": "https://patents.google.com/patent/JP3919250B2/ja"
+      }
+    ]
+  },
+  "アセンヤクエキス": {
+    "use": "収れん・保湿・皮膚保護・抗酸化・抗菌・美白・エイジングケア・皮脂ケア",
+    "summary": "アカネ科の植物であるガンビールノキの葉や若枝に由来するエキスで、カテキンやタンニンを含みます。肌を引き締めるほか、グリセリンと組み合わせて保湿や皮膚保護を目的に配合される例があります。抗酸化、抗菌、抗糖化、ヒアルロン酸の産生促進や分解抑制、コラーゲンの分解抑制、皮脂に関係する酵素の阻害作用などが報告されています。メラニンの表皮細胞への取り込みを抑える作用を利用した美白関連原料としても紹介されています。",
+    "refs": [
+      {
+        "label": "香栄興業：アセンヤク抽出液の原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      },
+      {
+        "label": "丸善製薬提供：アセンヤクエキスのメラニン取り込み抑制",
+        "url": "https://www.e-expo.net/materials/016293/0042/index.html"
+      },
+      {
+        "label": "資生堂：HAKU メラノディープモイスチャーの複合保湿保護用途",
+        "url": "https://www.shiseido.co.jp/sw/onlinestore/products/798301.html"
+      }
+    ]
+  },
+  "アルピニアカツマダイ種子エキス": {
+    "use": "保湿・整肌・美白・くすみケア・クマケア",
+    "summary": "ショウガ科の植物であるアルピニアカツマダイの種子から得られるエキスです。保湿や整肌のほか、美白、くすみ、クマのケアを目的とした原料として紹介されています。メラニン生成を抑える仕組みに関する研究が行われています。医薬部外品用原料のアルピニアホワイトは保湿成分として配合される例があります。原料の美白関連機能は美白有効成分としての承認を意味しません。",
+    "refs": [
+      {
+        "label": "マツモト交商：アルピニアホワイトの名称・美白・くすみ・くまケア",
+        "url": "https://matsumoto-trd.com/material/materialdetail.php?materialid=1211"
+      },
+      {
+        "label": "ロート製薬：メラノCC 薬用しみ集中対策美容液のうるおい成分",
+        "url": "https://jp.rohto.com/melanocc/essence/"
+      },
+      {
+        "label": "ロート製薬：メラノCC 美白ジェルの保湿用途と表示名称",
+        "url": "https://jp.rohto.com/melanocc/gel/"
+      }
+    ]
+  },
+  "アロエエキス": {
+    "use": "保湿・整肌",
+    "refs": [
+      {
+        "label": "丸善製薬提供：和ism〈沖縄アロエベラ〉の保湿・名称対応",
+        "url": "https://www.e-expo.net/materials/016293/0166/index.html"
+      }
+    ]
+  },
+  "アンズ果汁": {
+    "use": "保湿・収れん",
+    "summary": "アンズの果実を搾って得られる果汁です。肌のうるおいを保つほか、肌を引き締める目的にも使われます。ヒアルロン酸の産生を促進する作用が研究されている原料もあります。",
+    "refs": [
+      {
+        "label": "日油：アンズ果汁PHの保湿用途・外原規対応・ヒアルロン酸産生研究",
+        "url": "https://www.nof.co.jp/contents/cosmeticlounge/material/apricotph.html"
+      },
+      {
+        "label": "香栄興業：Hormo Fruit Apricotの保湿・収れん作用",
+        "url": "https://www.koei-pcf.co.jp/products/cosme/cosme07.html"
+      }
+    ]
+  },
+  "イチョウエキス": {
+    "use": "保湿・整肌・収れん・抗酸化・抗菌・エイジングケア",
+    "summary": "イチョウの葉から得られるエキスです。肌のうるおいを保ち、肌をすこやかに整えたり、引き締めたりする目的で使われます。抗酸化、抗菌、抗糖化、抗アレルギー作用や、ヒアルロン酸の分解を抑える作用が原料資料に紹介されており、エイジングケアや頭皮ケアにも用いられます。",
+    "refs": [
+      {
+        "label": "香栄興業：イチョウ抽出液 BG-50の機能・名称対応",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      },
+      {
+        "label": "常磐植物化学研究所：イチョウETエキスの外原規・名称対応",
+        "url": "https://www.tokiwaph.co.jp/ginkgo/"
+      },
+      {
+        "label": "資生堂：エリクシール アドバンスドのイチョウ葉エキスを含む複合保湿成分",
+        "url": "https://www.shiseido.co.jp/elixir/advanced/products/lotion-emulsion/"
+      }
+    ]
+  },
+  "ウコンエキス": {
+    "use": "保湿・整肌・抗酸化・エイジングケア",
+    "summary": "ショウガ科の植物であるウコンの根茎から得られるエキスです。保湿や整肌の目的で使われます。抗酸化作用のほか、肌の弾力に関係するエラスチンやコラーゲンなどの分解酵素を阻害する作用が原料資料で報告されており、エイジングケアにも用いられます。化粧品・医薬部外品で複合保湿成分として配合される例があります。",
+    "refs": [
+      {
+        "label": "日油：熱帯ウコンエキスBGの名称対応・抗酸化・酵素阻害研究",
+        "url": "https://www.nof.co.jp/contents/cosmeticlounge/material/turmericbg.html"
+      },
+      {
+        "label": "資生堂：エリクシール アドバンスドのウコン根茎エキスを含む複合保湿成分",
+        "url": "https://www.shiseido.co.jp/elixir/advanced/products/lotion-emulsion/"
+      },
+      {
+        "label": "資生堂：リバイタル スキンハイドレーターのウコンエキスを含む複合保湿成分",
+        "url": "https://www.shiseido.co.jp/revital/products/skin_hydrator/"
+      }
+    ]
+  },
+  "エーデルワイスエキス": {
+    "use": "保湿・整肌・皮膚保護・バリア機能ケア・抗酸化・抗炎症・エイジングケア",
+    "summary": "エーデルワイスの花や葉、地上部などから得られるエキスです。保湿や整肌、肌の保護を目的に使われます。花・葉のエキスには皮膚のバリア機能を支える作用、抗酸化、抗炎症、抗糖化、コラーゲン産生促進などが報告されています。小ジワや頭皮・毛髪のケアに関する研究も行われています。医薬部外品のエーデルワイスエキスは複合保湿成分として配合される例があります。",
+    "refs": [
+      {
+        "label": "dsm-firmenich：ALPAFLOR EDELWEISS CBの機能・研究",
+        "url": "https://www.dsm-firmenich.com/en/businesses/perfumery-beauty/beauty-care/products/alpaflor-edelweiss.html"
+      },
+      {
+        "label": "資生堂提供：リバイタルの複合保湿成分",
+        "url": "https://prtimes.jp/main/html/rd/p/000001571.000005794.html"
+      }
+    ]
+  },
+  "オウゴンエキス": {
+    "use": "保湿・整肌・収れん・肌荒れ防止・抗炎症・抗菌・抗酸化・エイジングケア・環境ストレスケア",
+    "summary": "シソ科の植物であるコガネバナの根から得られるエキスです。バイカリンやバイカレインなどのフラボノイドを含み、保湿、整肌、収れん、肌荒れ防止などを目的に配合されます。抗炎症、抗菌、抗アレルギー、抗酸化、抗糖化作用や、ヒアルロン酸の分解を抑える作用も報告されています。エイジングケアや大気汚染などの環境ストレスに着目した原料にも使われます。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：オウゴンエキスの化粧品・医薬部外品用途",
+        "url": "https://www.yakken.jp/genryou/genryou3.html"
+      },
+      {
+        "label": "香栄興業：オウゴン抽出液 BG-50の原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      }
+    ]
+  },
+  "カキタンニン": {
+    "use": "消臭・抗菌",
+    "summary": "カキの果実に由来するポリフェノールの一種で、縮合型タンニンと呼ばれる成分です。悪臭成分と結合する性質を利用し、体臭などのニオイを抑える目的で使われます。抗菌作用もあり、デオドラント製品などに配合されます。",
+    "refs": [
+      {
+        "label": "マツモト交商：パンシルBA-210-1の消臭・抗菌・原料規格",
+        "url": "https://matsumoto-trd.com/material/materialdetail.php?materialid=1484"
+      }
+    ]
+  },
+  "ガゴメエキス": {
+    "use": "保湿・エモリエント",
+    "summary": "ガゴメ昆布から得られるエキスです。フコイダンなどの多糖類を含み、肌のうるおいを保ち、やわらかくなめらかに整える目的で使われます。ロート製薬ではエラスリッチという名称でも使用されています。",
+    "refs": [
+      {
+        "label": "北国生活社：ガゴメ昆布エキスの原料名称・保湿用途",
+        "url": "https://www.northlife.co.jp/products/861"
+      },
+      {
+        "label": "ロート製薬：オバジXのエラスリッチの名称・保湿用途",
+        "url": "https://www.obagi.co.jp/derma-powerx/"
+      }
+    ]
+  },
+  "カミツレエキス": {
+    "use": "保湿・整肌・着香・収れん・抗炎症・抗酸化・血行促進・エイジングケア・美白",
+    "summary": "カミツレ（ジャーマンカモミール）の花から得られるエキスです。保湿、整肌、収れん、着香などを目的に使われます。抗炎症、抗酸化、抗糖化、血行促進作用のほか、コラーゲンの産生促進やヒアルロン酸の分解を抑える作用が報告され、敏感肌やエイジングケア向けの原料にも用いられます。医薬部外品のカモミラエキス（1）に対応する原料にはシミ抑制を目的としたものもあります。美白有効成分カモミラETとは区別します。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：カモミラエキス（1）の名称対応・保湿・収れん等（カタログ3ページ）",
+        "url": "https://www.yakken.jp/common/190423.pdf#page=3"
+      },
+      {
+        "label": "テクノーブル：VERカミツレの名称・敏感肌ケア",
+        "url": "https://technoble.co.jp/catalog/products/detail/142"
+      },
+      {
+        "label": "香栄興業：オーガニックカミツレエキス BG-50の原料機能",
+        "url": "https://www.koei-pcf.co.jp/products/cosme/cosme01.html"
+      }
+    ]
+  },
+  "カンフル": {
+    "use": "着香・清涼感の付与",
+    "summary": "樟脳とも呼ばれる、特徴的な香りを持つ成分です。香りや清涼感を与える目的で配合されます。医薬品ではかゆみを緩和する成分としても使われますが、化粧品の効能とは異なります。",
+    "refs": [
+      {
+        "label": "ロート製薬：dl-カンフルの作用（医薬品成分辞典）",
+        "url": "https://jp.rohto.com/learn-more/bodyguide/dictionary/dl-camphor/"
+      }
+    ]
+  },
+  "キハダ樹皮エキス": {
+    "use": "整肌・収れん・肌荒れ防止・抗炎症・抗菌・抗酸化・エイジングケア・環境ストレスケア",
+    "summary": "キハダなどの樹皮から得られるエキスです。ベルベリンなどを含み、肌をすこやかに整える、引き締める、肌荒れを防ぐ目的で使われます。抗炎症、抗菌、抗酸化、抗糖化作用や、ヒアルロン酸の分解を抑える作用が報告されています。紫外線吸収や創傷治癒促進に関する原料の研究もあり、大気汚染などの環境ストレスに着目した原料にも用いられます。日焼け止めの紫外線防御成分とは区別します。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：オウバクエキスの化粧品・医薬部外品用途",
+        "url": "https://www.yakken.jp/genryou/genryou4.html"
+      },
+      {
+        "label": "香栄興業：オウバク抽出液 BGの名称・原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      }
+    ]
+  },
+  "クララ根エキス": {
+    "use": "保湿・整肌・美白・血行促進・抗菌・バリア機能ケア・エイジングケア・皮脂ケア・頭皮ケア",
+    "summary": "マメ科の植物であるクララの根から得られるエキスです。保湿、整肌、美白、血行促進、抗菌などを目的に使われます。肌の天然保湿因子や細胞間脂質の形成促進、コラーゲン産生促進、抗糖化、皮脂に関係する酵素の阻害作用などが報告されています。バリア機能ケアやエイジングケア、頭皮ケアにも用いられます。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：クララエキス（1）の名称・用途（カタログ4ページ）",
+        "url": "https://yakken.jp/common/231128-2.pdf#page=4"
+      },
+      {
+        "label": "香栄興業：クララ抽出液 BG-50の名称・原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      }
+    ]
+  },
+  "グリチルレチン酸ステアリル": {
+    "use": "肌荒れ防止・整肌・抗炎症・抗酸化・エイジングケア・美白（SW）",
+    "summary": "甘草由来のグリチルレチン酸をステアリルアルコールと結合させた油溶性の成分です。抗炎症作用を持ち、肌荒れ防止や敏感肌のケアに用いられます。抗アレルギー、抗酸化、シワに関する作用も報告されています。グリチルレチン酸ステアリルSWは、美白と肌荒れ防止の両方の効能について承認を取得した医薬部外品の有効成分です。通常のグリチルレチン酸ステアリルに美白の承認をそのまま当てはめるものではありません。グリチルリチン酸ジカリウムとは別の成分です。",
+    "refs": [
+      {
+        "label": "JC皮膚科学研究所：PyuNaX STGの原料機能",
+        "url": "https://jc-dermalabo.jp/products_material/pyunax-stg/"
+      },
+      {
+        "label": "コーセー：グリチルレチン酸ステアリルSWの美白・肌荒れ防止効能承認",
+        "url": "https://koseholdings.co.jp/ja/kose/news/8259/"
+      }
+    ]
+  },
+  "クレソンエキス": {
+    "use": "保湿・整肌・ハリケア・エイジングケア・頭皮頭髪ケア",
+    "summary": "クレソン（オランダガラシ）の葉や茎、全草などから得られるエキスです。保湿や整肌を目的に配合されます。肌のハリに関係するⅢ型コラーゲンの産生を促進する作用が報告されており、エイジングケアにも用いられます。頭皮や毛髪のケアを目的として開発された原料もあります。",
+    "refs": [
+      {
+        "label": "一丸ファルコス：バージョンアップの名称・頭皮頭髪ケア",
+        "url": "https://www.ichimaru.co.jp/cosmetics/348"
+      },
+      {
+        "label": "一丸ファルコス：毛髪ケア原料開発研究",
+        "url": "https://www.ichimaru.co.jp/research/story/240"
+      },
+      {
+        "label": "資生堂：Ⅲ型コラーゲンと肌のハリの研究",
+        "url": "https://corp.shiseido.com/jp/news/detail.html?n=00000000002422"
+      },
+      {
+        "label": "資生堂：エリクシール アドバンスドのオランダガラシ葉／茎エキスを含む複合保湿成分",
+        "url": "https://www.shiseido.co.jp/elixir/advanced/products/lotion-emulsion/"
+      },
+      {
+        "label": "資生堂：エリクシール ザ セラムの複合保湿成分",
+        "url": "https://www.shiseido.co.jp/sw/onlinestore/campaign/elixir/s/serum/index.html"
+      }
+    ]
+  },
+  "酵母エキス": {
+    "use": "保湿・整肌・皮膚保護・抗酸化・抗炎症・抗菌・エイジングケア",
+    "summary": "酵母に由来する原料です。肌のうるおいを保つ、肌を整える、肌を保護するなどの目的で使われます。医薬部外品の酵母エキス（1）、（3）、（4）は製法や含有成分が異なります。（1）に該当する原料には、エラスチンの合成促進によるシワ・たるみケアや、抗酸化、抗炎症、抗菌作用を持つものもあります。化粧品表示名が加水分解酵母やスーパーオキシドジスムターゼに対応する原料もあります。",
+    "refs": [
+      {
+        "label": "テクノーブル：桜花雪-Wの酵母エキス（1）名称対応・エラスチン合成促進",
+        "url": "https://technoble.co.jp/catalog/products/detail/149"
+      },
+      {
+        "label": "木村産業：SODエキスの名称・原料機能",
+        "url": "https://www.kimsco.co.jp/cosmetics/"
+      }
+    ]
+  },
+  "ザクロ果実エキス": {
+    "use": "保湿・整肌・抗酸化・エイジングケア・ハリケア",
+    "summary": "ザクロの果実から得られるエキスです。肌のうるおいを保ち、肌をすこやかに整える目的で使われます。抗酸化作用やコラーゲンの分解酵素を阻害する作用を持つ原料もあり、肌のハリやエイジングケアを目的として配合されます。ザクロ果皮エキスやザクロ種子油とは区別します。",
+    "refs": [
+      {
+        "label": "クローダジャパン：Amiporine ERの保湿・エイジングケア",
+        "url": "https://note.com/croda_japan/n/n5f7b67222529"
+      },
+      {
+        "label": "マツモト交商：ザクロ果実抽出液Bの原料機能",
+        "url": "https://matsumoto-trd.com/material/materialdetail.php?materialid=1906"
+      }
+    ]
+  },
+  "シャクヤクエキス": {
+    "use": "保湿・整肌・皮膚保護・収れん・抗炎症・抗菌・抗酸化・酸化防止・美白・くすみケア・血行促進・皮脂ケア・バリア機能ケア・エイジングケア・使用感の調整",
+    "summary": "シャクヤクの根や花から得られるエキスです。根のエキスは保湿、整肌、収れん、美白などを目的に使われ、抗炎症、抗菌、抗酸化、血行促進、抗糖化、皮脂に関係する酵素の阻害作用が報告されています。花のエキスは保湿、皮膚保護、酸化防止、使用感の調整などに使われ、バリア機能に関係する因子やコラーゲンの産生促進、くすみや色素沈着に関する研究も行われています。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：シャクヤク根エキスと医薬部外品名の対応・用途（カタログ6ページ）",
+        "url": "https://www.yakken.jp/common/190423.pdf#page=6"
+      },
+      {
+        "label": "香栄興業：シャクヤク抽出液 BG-50の原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      },
+      {
+        "label": "シー・アクト：シャクヤク花エキスの保湿・バリア機能・透明感に関する試験",
+        "url": "https://www.seaact.com/product/cosmetic/peony/"
+      }
+    ]
+  },
+  "ショウガエキス": {
+    "use": "保湿・整肌・着香・使用感の調整・抗菌・血行促進・エイジングケア・皮脂ケア・頭皮ケア",
+    "summary": "ショウガの根茎から得られるエキスです。ショウガ根エキスは肌を整える、香りや使用感を調整する、抗菌などの目的で用いられます。ショウガ根茎由来の原料には、血行促進、コラーゲンの産生促進、エラスチンの分解抑制、抗糖化、皮脂や頭皮のケアに関係する作用が報告されているものもあります。医薬部外品の水溶性ショウキョウエキス（K）は肌のうるおいやハリを保つための保湿成分として配合される例があります。ショウキョウチンキ等の研究結果が水溶性原料にもそのまま当てはまるとは限りません。",
+    "refs": [
+      {
+        "label": "ヤマダ薬研：ショウガ由来原料の用途（カタログ6ページ）",
+        "url": "https://www.yakken.jp/common/190423.pdf#page=6"
+      },
+      {
+        "label": "香栄興業：ショウキョウチンキの原料機能",
+        "url": "https://koei-pcf.co.jp/products/cosme/cosme02.html"
+      }
+    ]
+  },
+  "ジンギベルプルプレウム根エキス": {
+    "use": "保湿・整肌・抗菌・血行促進・エイジングケア",
+    "summary": "ショウガ科の植物であるジンギベルプルプレウムの根に由来するエキスです。ジンギベルカスムナルという学名でも知られています。保湿や整肌を目的に使われ、抗菌、血行促進、コラーゲンやエラスチンの産生を支える作用も紹介されています。医薬部外品ではグリセリンと組み合わせた保湿成分として配合される例があります。",
+    "refs": [
+      {
+        "label": "英国王立植物園キュー：Zingiber cassumunar と Zingiber purpureum の異名関係",
+        "url": "https://powo.science.kew.org/taxon/798323-1"
+      },
+      {
+        "label": "COSMILE Europe：ZINGIBER CASSUMUNAR ROOT EXTRACTの用途・背景説明",
+        "url": "https://cosmileeurope.eu/inci/detail/17154/zingiber-cassumunar-root-extract/"
+      },
+      {
+        "label": "資生堂：リバイタル ローションEXの名称対応・複合保湿用途",
+        "url": "https://www.shiseido.co.jp/sw/onlinestore/products/001001.html"
+      }
+    ]
+  },
+  "スターフルーツ葉エキス": {
+    "use": "保湿・整肌・エイジングケア・ハリケア・美白関連ケア",
+    "summary": "スターフルーツ（ゴレンシ）の葉から得られるエキスです。保湿や整肌を目的に配合されます。コラーゲンの産生促進や分解抑制、エラスチンの分解酵素を阻害する作用が原料の研究で報告されており、肌のハリやエイジングケアに関連します。糖化や色素沈着に関する研究も行われています。",
+    "refs": [
+      {
+        "label": "丸善製薬：コラーゲン産生促進・分解酵素阻害の研究（特許第4658348号）",
+        "url": "https://patents.google.com/patent/JP4658348B2/ja"
+      },
+      {
+        "label": "特許第6054700号：スターフルーツ葉抽出液BG30の脱糖化研究",
+        "url": "https://patents.google.com/patent/JP6054700B2/ja"
+      },
+      {
+        "label": "特開2022-58065：スターフルーツ葉抽出液BG30の色素沈着に関する研究",
+        "url": "https://patents.google.com/patent/JP2022058065A/ja"
+      }
+    ]
+  }
+})) {
+  maruzenReviewed.add(name);
+  const prior = specific[name] || {};
+  const obsolete = r => (name === 'アシタバエキス' && r.url === 'https://cosmileeurope.eu/inci/detail/1040/angelica-keiskei-extract/') || /co-op\.ne\.jp|orbis\.co\.jp\/small\/1161031/.test(r.url || '');
+  specific[name] = {...prior,...info,refs:[...(prior.refs||[]).filter(r=>!obsolete(r)&&!info.refs.some(next=>next.url===r.url)),...info.refs]};
+}
+
 const stableIds=new Map([
   ['アラントイン','allantoin'],['グリチルリチン酸ジカリウム','glycyrrhizate'],['グリチルレチン酸ステアリル','glycyrrhetinate'],
   ['ナイアシンアミド','niacinamide'],['レチノール','retinol'],['トラネキサム酸','tranexamic'],
