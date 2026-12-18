@@ -1,131 +1,24 @@
 ﻿"成分ID","成分名","提出バッチ","提出時番号","調査状態","審査状態","反映状態","主な用途","説明本文","補足","研究欄","出典・根拠・採否","問題点","保留事項","移行確認状態","メモ"
-"ingredient-8891fb1c7e8b","ユーカリ葉油","DOT-20261217-01","1","調査記録あり","修正付き採用候補（未反映）","未反映","香り・整肌・清涼感・エモリエント（製品での配合例を含む）","ユーカリの葉から得られる精油です。香りをつけたり、肌をすこやかに整えたりする目的で使われます。清涼感を与える成分や、肌を柔らかく保つエモリエント剤として配合される例もあります。","清涼剤・エモリエント剤は登録商品の配合目的として確認。葉エキスとは異なる。医薬部外品の殺菌有効成分とは区別する。","","現行出典・根拠箇所・処置案：
-  - [コープ化粧品](https://www.co-op.ne.jp/cosmetics/element/detail.html?CD=8003041)（取得済み）：成分名「l-メントール」。対象成分が異なるため削除。
-  - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「ユーカリ葉エキス」の行。葉の抽出物で、葉油の同定・用途を裏付けないため削除。
-  - [毛穴撫子 男の子用 重曹泡洗顔](https://www.ishizawa-lab.co.jp/keana_otokonoko/wash.html)（取得済み、男性版DB・JAN 4992440036328）：配合目的表「ユーカリ葉油｜着香剤、清涼剤」。製品限定の根拠として維持。
-  - [メンズアクネバリア 薬用ウォッシュ](https://www.ishizawa-lab.co.jp/mens_acne/wash.html)（取得済み、男性版DB・JAN 4992440014784）：配合目的表「ユーカリ油｜エモリエント剤」。製品限定の根拠として維持。
-追加出典・根拠箇所：
-  - [香栄興業・精油一覧](https://www.koei-pcf.co.jp/products/cosme/cosme10.html)（取得済み）：「ユーカリ油／ユーカリ葉油／EUCALYPTUS GLOBULUS LEAF OIL」。名称対応。
-  - [COSMILE・同INCI](https://cosmileeurope.eu/inci/detail/5516/eucalyptus-globulus-leaf-oil/)（取得済み）：機能欄「FRAGRANCE」「SKIN CONDITIONING」。このINCIの用途。別種のユーカリ油には広げない。
-- 反映指示：主な用途は「香り・整肌・清涼感・エモリエント（製品での配合例を含む）」。葉から得る精油で葉エキスとは別。登録済みの[毛穴撫子 男の子用 重曹泡洗顔](https://www.ishizawa-lab.co.jp/keana_otokonoko/wash.html)（JAN4992440036328）の着香剤・清涼剤、[メンズアクネバリア 薬用ウォッシュ](https://www.ishizawa-lab.co.jp/mens_acne/wash.html)（JAN4992440014784）のエモリエント剤を本文に反映し、特定商品の配合目的と明記。[COSMILE](https://cosmileeurope.eu/inci/detail/5516/eucalyptus-globulus-leaf-oil/)と[香栄興業 精油一覧](https://www.koei-pcf.co.jp/products/cosme/cosme10.html)は用途・名称対応の根拠。別成分のl-メントールを説明するコープ資料と葉エキスの丸善資料は削除。別種の精油や薬用殺菌効能へ一般化しない。
-- 再審査結果：前回の審査案を維持。","解説の出典2件とも葉油を扱っていない。既存の商品資料は個別製品の用途まで。","なし。","審査指示と最新案の整合確認要","審査反映指示（未反映箇所の確認用）：主な用途は「香り・整肌・清涼感・エモリエント（製品での配合例を含む）」。葉から得る精油で葉エキスとは別。登録済みの[毛穴撫子 男の子用 重曹泡洗顔](https://www.ishizawa-lab.co.jp/keana_otokonoko/wash.html)（JAN4992440036328）の着香剤・清涼剤、[メンズアクネバリア 薬用ウォッシュ](https://www.ishizawa-lab.co.jp/mens_acne/wash.html)（JAN4992440014784）のエモリエント剤を本文に反映し、特定商品の配合目的と明記。[COSMILE](https://cosmileeurope.eu/inci/detail/5516/eucalyptus-globulus-leaf-oil/)と[香栄興業 精油一覧](https://www.koei-pcf.co.jp/products/cosme/cosme10.html)は用途・名称対応の根拠。別成分のl-メントールを説明するコープ資料と葉エキスの丸善資料は削除。別種の精油や薬用殺菌効能へ一般化しない。
-
-一次提出原文（移行検証用）：
-- **審査状態：未審査**
-- **現行の主な用途：** 香り
-- **現行本文：** ユーカリの葉から得られる精油です。主に香りなどの目的に使われ、ユーカリのエキスとは別の原料です。
-- **現行補足：** なし。
-- **現行出典・根拠箇所・処置案：**
-  - [コープ化粧品](https://www.co-op.ne.jp/cosmetics/element/detail.html?CD=8003041)（取得済み）：成分名「l-メントール」。対象成分が異なるため削除。
-  - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「ユーカリ葉エキス」の行。葉の抽出物で、葉油の同定・用途を裏付けないため削除。
-  - [毛穴撫子 男の子用 重曹泡洗顔](https://www.ishizawa-lab.co.jp/keana_otokonoko/wash.html)（取得済み、男性版DB・JAN 4992440036328）：配合目的表「ユーカリ葉油｜着香剤、清涼剤」。製品限定の根拠として維持。
-  - [メンズアクネバリア 薬用ウォッシュ](https://www.ishizawa-lab.co.jp/mens_acne/wash.html)（取得済み、男性版DB・JAN 4992440014784）：配合目的表「ユーカリ油｜エモリエント剤」。製品限定の根拠として維持。
-- **問題点：** 解説の出典2件とも葉油を扱っていない。既存の商品資料は個別製品の用途まで。
-- **主な用途案：** 香り・整肌
-- **本文案：** ユーカリの葉から得られる精油です。化粧品に香りをつけたり、肌をすこやかに整えたりする目的で使われます。ユーカリ葉エキスとは別の原料です。
-- **補足案：** 製品によって配合目的は異なります。ユーカリ葉油を着香剤・清涼剤とする洗顔料や、ユーカリ油をエモリエント剤とする薬用洗顔料があります。
-- **追加出典・根拠箇所：**
-  - [香栄興業・精油一覧](https://www.koei-pcf.co.jp/products/cosme/cosme10.html)（取得済み）：「ユーカリ油／ユーカリ葉油／EUCALYPTUS GLOBULUS LEAF OIL」。名称対応。
-  - [COSMILE・同INCI](https://cosmileeurope.eu/inci/detail/5516/eucalyptus-globulus-leaf-oil/)（取得済み）：機能欄「FRAGRANCE」「SKIN CONDITIONING」。このINCIの用途。別種のユーカリ油には広げない。
-- **判断保留：** なし。
-
-独立審査原文（移行検証用）：
-- 審査：修正付き採用候補（未反映）
-- 一次提出の主な用途案：香り・整肌
-- 反映指示：主な用途は「香り・整肌・清涼感・エモリエント（製品での配合例を含む）」。葉から得る精油で葉エキスとは別。登録済みの[毛穴撫子 男の子用 重曹泡洗顔](https://www.ishizawa-lab.co.jp/keana_otokonoko/wash.html)（JAN4992440036328）の着香剤・清涼剤、[メンズアクネバリア 薬用ウォッシュ](https://www.ishizawa-lab.co.jp/mens_acne/wash.html)（JAN4992440014784）のエモリエント剤を本文に反映し、特定商品の配合目的と明記。[COSMILE](https://cosmileeurope.eu/inci/detail/5516/eucalyptus-globulus-leaf-oil/)と[香栄興業 精油一覧](https://www.koei-pcf.co.jp/products/cosme/cosme10.html)は用途・名称対応の根拠。別成分のl-メントールを説明するコープ資料と葉エキスの丸善資料は削除。別種の精油や薬用殺菌効能へ一般化しない。
-- 再審査結果：前回の審査案を維持。
-- 本文案：ユーカリの葉から得られる精油です。香りをつけたり、肌をすこやかに整えたりする目的で使われます。清涼感を与える成分や、肌を柔らかく保つエモリエント剤として配合される例もあります。
-- 補足：清涼剤・エモリエント剤は登録商品の配合目的として確認。葉エキスとは異なる。医薬部外品の殺菌有効成分とは区別する。"
-"ingredient-023cc7bd3ec2","ツボクサエキス","DOT-20261217-01","2","調査記録あり","修正付き採用候補（未反映）","未反映","保湿・整肌・洗浄・使用感の調整／肌荒れケア・抗炎症・バリア機能ケア・美白・ハリ・エイジングケア（原料資料）","セリ科の植物であるツボクサから得られるエキスで、CICA（シカ）とも呼ばれます。肌のうるおいを保ち、肌をなめらかに整え、不快感を和らげる目的などで使われます。アジアチコシドやマデカッソシドを含む原料もあり、炎症に関わる作用、角層のバリア機能、コラーゲン合成、美白やエイジングケアに着目した原料が開発されています。全草エキスには洗浄や使用感を調整する用途もあります。","全草・葉・葉／茎の用途を区別する。日本化粧品工業会の2026-09-30通知では新しいツボクサエキスは全草、旧コード551788の定義は葉・茎で、旧表示名称は2029-09-30削除予定。旧表示から全草由来と断定しない。葉／茎エキスの保湿を全草・葉に一律に広げない。","","現行出典・根拠箇所・処置案：
-  - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「セキセツソウ抽出液BG70」行は葉・茎エキスの名称と混合原料の構成まで。用途の根拠にならないため、汎用出典と研究欄の定型文を削除。
-  - [suisai ビューティクリア グリーン パウダーウォッシュ](https://www.kao-kirei.com/ja/item/kbb/suisai/4973167593868/)（取得済み、女性版DB・JAN 4973167593868）：注記※3で「ツボクサ葉／茎エキス」を保湿成分と明記。製品例として維持。
-  - [オバジ アクティブベース クリアクレンジング](https://jp.rohto.com/obagi/ab-cleansing)（商品ページ取得済み、女性版DB・JAN 4987241144754）：[別画面の成分表示](https://jp.rohto.com/seib/seib?kw=144754)の「ツボクサ葉エキス」は配合確認のみ。配合例として維持。
-追加出典・根拠箇所：
-  - [日本化粧品工業会・表示名称の通知](https://www.jcia.org/user/common/download/business/guideline/ingredientlabelling/20260930_IngredientLabelling_Standard-5.pdf#page=1)（取得済み）：p.1、項目1〜3。旧表示と部位別の表示名称の対応。
-  - COSMILE（取得済み）：[全草](https://cosmileeurope.eu/inci/detail/2805/centella-asiatica-extract/)・[葉](https://cosmileeurope.eu/inci/detail/2807/centella-asiatica-leaf-extract/)は機能欄「SKIN CONDITIONING」。[葉／茎](https://cosmileeurope.eu/inci/detail/30326/centella-asiatica-leaf-stem-extract/)は「Preserves skin moisture」。
-- 補足：全草・葉・葉／茎の用途を区別する。日本化粧品工業会の2026-09-30通知では新しいツボクサエキスは全草、旧コード551788の定義は葉・茎で、旧表示名称は2029-09-30削除予定。旧表示から全草由来と断定しない。葉／茎エキスの保湿を全草・葉に一律に広げない。
-- 出典・処置：
-  - [日本化粧品工業会 表示名称通知](https://www.jcia.org/user/common/download/business/guideline/ingredientlabelling/20260930_IngredientLabelling_Standard-5.pdf#page=1)：PDF1ページ画像確認。名称変更・部位対応の根拠として維持。
-  - [COSMILE 全草](https://cosmileeurope.eu/inci/detail/2805/centella-asiatica-extract/)：SKIN CONDITIONING、SMOOTHING、SOOTHING、CLEANSING、TONIC。[葉](https://cosmileeurope.eu/inci/detail/2807/centella-asiatica-leaf-extract/)：整肌。[葉／茎](https://cosmileeurope.eu/inci/detail/30326/centella-asiatica-leaf-stem-extract/)：保湿。部位別に維持。
-  - [カネダ セキセツソウ抽出液BG70](https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/223)：美白・抗老化の原料資料として追加。
-  - [ヘテロサイド原料技術資料](https://cosme.arysta-hns.jp/wp-content/uploads/2013/03/6c8f1dd7ee163196dc7d2ed958c6428a.pdf)：ツボクサ葉エキスの精製原料。アジアチコシド・マデカッソシドを高濃度に含む原料の炎症関連物質、コラーゲン合成、フィラグリン、保湿・抗シワ・バリア機能に関する研究を追加。具体的な試験条件・数値は原文照合の範囲で記載し、精製原料の結果を一般のツボクサエキスや完成品へ転用しない。
-  - [丸善製薬 原料一覧](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)：削除予定だった資料を名称対応（医薬部外品名ツボクサエキス・センテラエキスと葉／茎エキス）の根拠として維持。用途出典・汎用研究定型文としては使用しない。
-  - 一次提出のsuisai（JAN4973167593868）の保湿用途は維持。オバジ アクティブベース クリアクレンジング（JAN4987241144754）は配合例のみ。旧別画面未取得の記録は保持し、同一商品の公式通販の成分表示を代替根拠とする場合はURL・成分名を照合して記録する。","共通見出しでは全草・葉・葉と茎の違いが分からず、保湿がすべてに当てはまるように読める。","旧表示商品の使用部位の特定、および全草・葉への保湿の一般化。
-旧表示商品の実際の抽出部位、一般化できる保湿作用の範囲、日本の薬用美白・抗炎症有効成分としての承認、個別原料の試験詳細。研究・原料用途と医薬部外品の承認効能を区別。","審査指示と最新案の整合確認要","一次提出原文（移行検証用）：
-- **審査状態：未審査**
-- **現行の主な用途：** 保湿・整肌
-- **現行本文：** ツボクサから得る保湿・整肌原料です。CICAの呼び方でも知られ、肌をすこやかに整える目的で配合されます。
-- **現行補足：** 葉・茎などの部位や抽出方法によって原料は異なります。出典・研究欄には原料メーカー資料に関する定型文あり。
-- **現行出典・根拠箇所・処置案：**
-  - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「セキセツソウ抽出液BG70」行は葉・茎エキスの名称と混合原料の構成まで。用途の根拠にならないため、汎用出典と研究欄の定型文を削除。
-  - [suisai ビューティクリア グリーン パウダーウォッシュ](https://www.kao-kirei.com/ja/item/kbb/suisai/4973167593868/)（取得済み、女性版DB・JAN 4973167593868）：注記※3で「ツボクサ葉／茎エキス」を保湿成分と明記。製品例として維持。
-  - [オバジ アクティブベース クリアクレンジング](https://jp.rohto.com/obagi/ab-cleansing)（商品ページ取得済み、女性版DB・JAN 4987241144754）：[別画面の成分表示](https://jp.rohto.com/seib/seib?kw=144754)の「ツボクサ葉エキス」は配合確認のみ。配合例として維持。
-- **問題点：** 共通見出しでは全草・葉・葉と茎の違いが分からず、保湿がすべてに当てはまるように読める。
-- **主な用途案：** 整肌・保湿（葉／茎エキス）
-- **本文案：** ツボクサから得られるエキスです。全草や葉のエキスは肌をすこやかに整える目的で、葉と茎のエキスは肌のうるおいを保つ目的で使われます。
-- **補足案：** 全草、葉、葉と茎では使う部位が異なります。旧表示の「ツボクサエキス」には葉・茎のエキスもあるため、表示名だけで全草とは判断できません。
-- **追加出典・根拠箇所：**
-  - [日本化粧品工業会・表示名称の通知](https://www.jcia.org/user/common/download/business/guideline/ingredientlabelling/20260930_IngredientLabelling_Standard-5.pdf#page=1)（取得済み）：p.1、項目1〜3。旧表示と部位別の表示名称の対応。
-  - COSMILE（取得済み）：[全草](https://cosmileeurope.eu/inci/detail/2805/centella-asiatica-extract/)・[葉](https://cosmileeurope.eu/inci/detail/2807/centella-asiatica-leaf-extract/)は機能欄「SKIN CONDITIONING」。[葉／茎](https://cosmileeurope.eu/inci/detail/30326/centella-asiatica-leaf-stem-extract/)は「Preserves skin moisture」。
-- **判断保留：** 旧表示商品の使用部位の特定、および全草・葉への保湿の一般化。
-
-独立審査原文（移行検証用）：
-- 審査：修正付き採用候補（未反映）
-- 一次提出の主な用途案：整肌・保湿（葉／茎エキス）
-- 再審査の主な用途案：保湿・整肌・洗浄・使用感の調整／肌荒れケア・抗炎症・バリア機能ケア・美白・ハリ・エイジングケア（原料資料）
-- 本文案：セリ科の植物であるツボクサから得られるエキスで、CICA（シカ）とも呼ばれます。肌のうるおいを保ち、肌をなめらかに整え、不快感を和らげる目的などで使われます。アジアチコシドやマデカッソシドを含む原料もあり、炎症に関わる作用、角層のバリア機能、コラーゲン合成、美白やエイジングケアに着目した原料が開発されています。全草エキスには洗浄や使用感を調整する用途もあります。
-- 補足：全草・葉・葉／茎の用途を区別する。日本化粧品工業会の2026-09-30通知では新しいツボクサエキスは全草、旧コード551788の定義は葉・茎で、旧表示名称は2029-09-30削除予定。旧表示から全草由来と断定しない。葉／茎エキスの保湿を全草・葉に一律に広げない。
-- 出典・処置：
-  - [日本化粧品工業会 表示名称通知](https://www.jcia.org/user/common/download/business/guideline/ingredientlabelling/20260930_IngredientLabelling_Standard-5.pdf#page=1)：PDF1ページ画像確認。名称変更・部位対応の根拠として維持。
-  - [COSMILE 全草](https://cosmileeurope.eu/inci/detail/2805/centella-asiatica-extract/)：SKIN CONDITIONING、SMOOTHING、SOOTHING、CLEANSING、TONIC。[葉](https://cosmileeurope.eu/inci/detail/2807/centella-asiatica-leaf-extract/)：整肌。[葉／茎](https://cosmileeurope.eu/inci/detail/30326/centella-asiatica-leaf-stem-extract/)：保湿。部位別に維持。
-  - [カネダ セキセツソウ抽出液BG70](https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/223)：美白・抗老化の原料資料として追加。
-  - [ヘテロサイド原料技術資料](https://cosme.arysta-hns.jp/wp-content/uploads/2013/03/6c8f1dd7ee163196dc7d2ed958c6428a.pdf)：ツボクサ葉エキスの精製原料。アジアチコシド・マデカッソシドを高濃度に含む原料の炎症関連物質、コラーゲン合成、フィラグリン、保湿・抗シワ・バリア機能に関する研究を追加。具体的な試験条件・数値は原文照合の範囲で記載し、精製原料の結果を一般のツボクサエキスや完成品へ転用しない。
-  - [丸善製薬 原料一覧](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)：削除予定だった資料を名称対応（医薬部外品名ツボクサエキス・センテラエキスと葉／茎エキス）の根拠として維持。用途出典・汎用研究定型文としては使用しない。
-  - 一次提出のsuisai（JAN4973167593868）の保湿用途は維持。オバジ アクティブベース クリアクレンジング（JAN4987241144754）は配合例のみ。旧別画面未取得の記録は保持し、同一商品の公式通販の成分表示を代替根拠とする場合はURL・成分名を照合して記録する。
-- 保留：旧表示商品の実際の抽出部位、一般化できる保湿作用の範囲、日本の薬用美白・抗炎症有効成分としての承認、個別原料の試験詳細。研究・原料用途と医薬部外品の承認効能を区別。"
-"ingredient-f8db10ac9abe","ブクリョウエキス","DOT-20261217-01","3","調査記録あり","修正付き採用候補（未反映）","未反映","保湿・整肌・収れん（菌核エキス）","マツホドという菌類から得られるエキスです。肌のうるおいを保ち、肌をすこやかに整える目的で使われます。菌核（菌糸が集まって固まった部分）から得られるエキスには、肌を引き締める収れん用途もあります。","植物ではなく菌類由来。菌核以外への収れんの一般化は保留。保湿は特定原料・登録商品の配合目的として確認。雪肌精の美白有効成分とは区別。","","現行出典・根拠箇所・処置案：
-  - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「ブクリョウ抽出液」行の `Poria Cocos Sclerotium Extract` は菌核エキスの名称対応。ラベルをその範囲に限定して維持し、研究欄の定型文は削除。
-  - [DEW タンタンコンクドロップα](https://www.kao-kirei.com/ja/item/kbb/dew/4973167022726/)（取得済み、女性版DB・JAN 4973167022726）：「ブクリョウタケエキス」を含む複数成分を保湿として紹介。配合例のみ維持。
-  - [薬用 雪肌精 乳液 エクセレント](https://sekkisei.jp/site/blue/g/gMEEM/)（取得済み、女性版DB・JAN 4971710201581）：「ブクリョウエキス（保湿）」。全成分欄ではその他の成分。製品限定の保湿の根拠として維持。
-追加出典・根拠箇所：
-  - [一丸ファルコス](https://www.ichimaru.co.jp/cosmetics/146)（取得済み）：表示名称・INCI欄「ブクリョウタケエキス／Poria Cocos Extract」。
-  - COSMILE（取得済み）：[抽出物](https://cosmileeurope.eu/inci/detail/12573/poria-cocos-extract/)の機能欄「SKIN CONDITIONING」、[菌核抽出物](https://cosmileeurope.eu/inci/detail/12576/poria-cocos-sclerotium-extract/)の機能欄「ADSTRINGENT」。
-  - [韓国化粧品協会](https://kcia.or.kr/cid/search/ingd_view.php?no=18372)（取得済み）：「起源・定義」欄。菌類の菌核由来を確認。
-- 出典・処置：
-  - [COSMILE 抽出物](https://cosmileeurope.eu/inci/detail/12573/poria-cocos-extract/)：整肌、[菌核抽出物](https://cosmileeurope.eu/inci/detail/12576/poria-cocos-sclerotium-extract/)：収れん。維持。
-  - [韓国化粧品工業協会](https://kcia.or.kr/cid/search/ingd_view.php?no=18372)：菌核由来・収れん。維持。
-  - [カネダ 原料一覧](https://cosmetic-material-database.custhelp.com/app/answers/list/page/56)：丸善製薬のブクリョウ抽出液の保湿作用を確認した原料資料として追加。原料行・対象名称に限定。
-  - [薬用雪肌精乳液エクセレント](https://sekkisei.jp/site/blue/g/gMEEM/)（JAN4971710201581）：保湿目的。DEW（JAN4973167022726）は複合保湿の配合例。丸善資料は名称対応に限定。研究定型文削除。","植物由来と読めるが菌類由来。現行の原料一覧は用途を裏付けず、保湿の根拠は個別製品に限られる。","菌核に限定しないエキスへの収れんの一般化。","審査指示と最新案の整合確認要","一次提出原文（移行検証用）：
-- **審査状態：未審査**
-- **現行の主な用途：** 保湿・整肌
-- **現行本文：** 植物などから得られる保湿・整肌原料です。うるおいを補い、肌をすこやかに整える目的などで使われます。抽出部位や方法によって原料の性質は異なります。
-- **現行補足：** 本文外の個別補足なし。出典・研究欄に原料メーカー資料に関する定型文あり。
-- **現行出典・根拠箇所・処置案：**
-  - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「ブクリョウ抽出液」行の `Poria Cocos Sclerotium Extract` は菌核エキスの名称対応。ラベルをその範囲に限定して維持し、研究欄の定型文は削除。
-  - [DEW タンタンコンクドロップα](https://www.kao-kirei.com/ja/item/kbb/dew/4973167022726/)（取得済み、女性版DB・JAN 4973167022726）：「ブクリョウタケエキス」を含む複数成分を保湿として紹介。配合例のみ維持。
-  - [薬用 雪肌精 乳液 エクセレント](https://sekkisei.jp/site/blue/g/gMEEM/)（取得済み、女性版DB・JAN 4971710201581）：「ブクリョウエキス（保湿）」。全成分欄ではその他の成分。製品限定の保湿の根拠として維持。
-- **問題点：** 植物由来と読めるが菌類由来。現行の原料一覧は用途を裏付けず、保湿の根拠は個別製品に限られる。
-- **主な用途案：** 整肌・収れん（菌核エキス）・保湿（製品での配合例）
-- **本文案：** マツホドという菌類から得られるエキスです。肌を整える目的で使われ、菌核（菌糸が固まった部分）から得たエキスには、肌を引き締める用途もあります。薬用乳液で保湿成分として使われる例もあります。
-- **補足案：** 雪肌精の保湿は当該製品での配合目的です。製品の美白効能とは別です。
-- **追加出典・根拠箇所：**
-  - [一丸ファルコス](https://www.ichimaru.co.jp/cosmetics/146)（取得済み）：表示名称・INCI欄「ブクリョウタケエキス／Poria Cocos Extract」。
-  - COSMILE（取得済み）：[抽出物](https://cosmileeurope.eu/inci/detail/12573/poria-cocos-extract/)の機能欄「SKIN CONDITIONING」、[菌核抽出物](https://cosmileeurope.eu/inci/detail/12576/poria-cocos-sclerotium-extract/)の機能欄「ADSTRINGENT」。
-  - [韓国化粧品協会](https://kcia.or.kr/cid/search/ingd_view.php?no=18372)（取得済み）：「起源・定義」欄。菌類の菌核由来を確認。
-- **判断保留：** 菌核に限定しないエキスへの収れんの一般化。
-
-独立審査原文（移行検証用）：
-- 審査：修正付き採用候補（未反映）
-- 一次提出の主な用途案：整肌・収れん（菌核エキス）・保湿（製品での配合例）
-- 再審査の主な用途案：保湿・整肌・収れん（菌核エキス）
-- 本文案：マツホドという菌類から得られるエキスです。肌のうるおいを保ち、肌をすこやかに整える目的で使われます。菌核（菌糸が集まって固まった部分）から得られるエキスには、肌を引き締める収れん用途もあります。
-- 補足：植物ではなく菌類由来。菌核以外への収れんの一般化は保留。保湿は特定原料・登録商品の配合目的として確認。雪肌精の美白有効成分とは区別。
-- 出典・処置：
-  - [COSMILE 抽出物](https://cosmileeurope.eu/inci/detail/12573/poria-cocos-extract/)：整肌、[菌核抽出物](https://cosmileeurope.eu/inci/detail/12576/poria-cocos-sclerotium-extract/)：収れん。維持。
-  - [韓国化粧品工業協会](https://kcia.or.kr/cid/search/ingd_view.php?no=18372)：菌核由来・収れん。維持。
-  - [カネダ 原料一覧](https://cosmetic-material-database.custhelp.com/app/answers/list/page/56)：丸善製薬のブクリョウ抽出液の保湿作用を確認した原料資料として追加。原料行・対象名称に限定。
-  - [薬用雪肌精乳液エクセレント](https://sekkisei.jp/site/blue/g/gMEEM/)（JAN4971710201581）：保湿目的。DEW（JAN4973167022726）は複合保湿の配合例。丸善資料は名称対応に限定。研究定型文削除。
-  - 一丸ファルコス資料は再審査時に直接取得不能。必要な定義・名称根拠は丸善製薬と韓国化粧品工業協会等で代替できるため、未取得資料に依存しない。"
+"ingredient-8891fb1c7e8b","ユーカリ葉油","DOT-20261217-01","1","調査記録あり","修正付き採用候補（未反映）","未反映","香り・整肌・清涼感・エモリエント（製品での配合例を含む）","ユーカリの葉から得られる精油です。香りをつけたり、肌をすこやかに整えたりする目的で使われます。清涼感を与える成分や、肌を柔らかく保つエモリエント剤として配合される例もあります。","清涼剤・エモリエント剤は登録商品の配合目的として確認。葉エキスとは異なる。医薬部外品の殺菌有効成分とは区別する。","","COSMILE｜https://cosmileeurope.eu/inci/detail/5516/eucalyptus-globulus-leaf-oil/｜機能欄：香り・整肌
+香栄興業｜https://www.koei-pcf.co.jp/products/cosme/cosme10.html｜精油一覧：名称対応
+石澤研究所 毛穴撫子 男の子用 重曹泡洗顔｜https://www.ishizawa-lab.co.jp/keana_otokonoko/wash.html｜配合目的表：着香剤・清涼剤（男性DB JAN4992440036328）
+石澤研究所 メンズアクネバリア 薬用ウォッシュ｜https://www.ishizawa-lab.co.jp/mens_acne/wash.html｜配合目的表：エモリエント剤（男性DB JAN4992440014784）","解説の出典2件とも葉油を扱っていない。既存の商品資料は個別製品の用途まで。","なし","移行照合済み（既存審査記録）","コープのメントール資料、丸善の葉エキス資料は別成分のため除外。"
+"ingredient-023cc7bd3ec2","ツボクサエキス","DOT-20261217-01","2","調査記録あり","修正付き採用候補（未反映）","未反映","保湿・整肌・洗浄・使用感の調整／肌荒れケア・抗炎症・バリア機能ケア・美白・ハリ・エイジングケア（原料資料）","セリ科の植物であるツボクサから得られるエキスで、CICA（シカ）とも呼ばれます。肌のうるおいを保ち、肌をなめらかに整え、不快感を和らげる目的などで使われます。アジアチコシドやマデカッソシドを含む原料もあり、炎症に関わる作用、角層のバリア機能、コラーゲン合成、美白やエイジングケアに着目した原料が開発されています。全草エキスには洗浄や使用感を調整する用途もあります。","全草・葉・葉／茎の用途を区別する。日本化粧品工業会の2026-09-30通知では新しいツボクサエキスは全草、旧コード551788の定義は葉・茎で、旧表示名称は2029-09-30削除予定。旧表示から全草由来と断定しない。葉／茎エキスの保湿を全草・葉に一律に広げない。","","日本化粧品工業会｜https://www.jcia.org/user/common/download/business/guideline/ingredientlabelling/20260930_IngredientLabelling_Standard-5.pdf#page=1｜名称変更・部位対応
+COSMILE 全草｜https://cosmileeurope.eu/inci/detail/2805/centella-asiatica-extract/｜整肌・平滑化・鎮静・洗浄・使用感
+COSMILE 葉｜https://cosmileeurope.eu/inci/detail/2807/centella-asiatica-leaf-extract/｜整肌
+COSMILE 葉／茎｜https://cosmileeurope.eu/inci/detail/30326/centella-asiatica-leaf-stem-extract/｜保湿
+カネダ セキセツソウ抽出液BG70｜https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/223｜特定原料の美白・抗老化
+ヘテロサイド技術資料｜https://cosme.arysta-hns.jp/wp-content/uploads/2013/03/6c8f1dd7ee163196dc7d2ed958c6428a.pdf｜精製葉エキスの炎症関連物質・コラーゲン合成・フィラグリン・保湿・抗シワ・バリア研究
+丸善製薬｜https://www.maruzenpcy.co.jp/productguide/list/cosmetics/｜原料一覧：名称対応のみ
+suisai グリーン パウダーウォッシュ｜https://www.kao-kirei.com/ja/item/kbb/suisai/4973167593868/｜注記※3：葉／茎エキスの保湿（女性DB JAN4973167593868）
+オバジ アクティブベース クリアクレンジング｜https://jp.rohto.com/obagi/ab-cleansing｜配合例のみ（女性DB JAN4987241144754、公式成分別画面の再取得未確認）","共通見出しでは全草・葉・葉と茎の違いが分からず、保湿がすべてに当てはまるように読める。","旧表示商品の抽出部位、全草・葉への保湿の一般化、日本の薬用有効成分としての承認、個別原料の試験詳細、オバジ公式成分表示の再取得。","移行照合済み（既存審査記録）","丸善資料は名称対応に限定。"
+"ingredient-f8db10ac9abe","ブクリョウエキス","DOT-20261217-01","3","調査記録あり","修正付き採用候補（未反映）","未反映","保湿・整肌・収れん（菌核エキス）","マツホドという菌類から得られるエキスです。肌のうるおいを保ち、肌をすこやかに整える目的で使われます。菌核（菌糸が集まって固まった部分）から得られるエキスには、肌を引き締める収れん用途もあります。","植物ではなく菌類由来。菌核以外への収れんの一般化は保留。保湿は特定原料・登録商品の配合目的として確認。雪肌精の美白有効成分とは区別。","","COSMILE 抽出物｜https://cosmileeurope.eu/inci/detail/12573/poria-cocos-extract/｜整肌
+COSMILE 菌核抽出物｜https://cosmileeurope.eu/inci/detail/12576/poria-cocos-sclerotium-extract/｜収れん
+韓国化粧品工業協会｜https://kcia.or.kr/cid/search/ingd_view.php?no=18372｜起源・定義：菌核由来
+カネダ 原料一覧｜https://cosmetic-material-database.custhelp.com/app/answers/list/page/56｜丸善ブクリョウ抽出液の保湿
+丸善製薬｜https://www.maruzenpcy.co.jp/productguide/list/cosmetics/｜名称対応
+薬用雪肌精乳液エクセレント｜https://sekkisei.jp/site/blue/g/gMEEM/｜保湿（女性DB JAN4971710201581）
+DEW タンタンコンクドロップα｜https://www.kao-kirei.com/ja/item/kbb/dew/4973167022726/｜複合保湿の配合例（女性DB JAN4973167022726）","植物由来と読めるが菌類由来。現行の原料一覧は用途を裏付けず、保湿の根拠は個別製品に限られる。","菌核以外への収れんの一般化。","移行照合済み（既存審査記録）","一丸ファルコス資料は再取得不能のため依存しない。"
 "ingredient-1c79dd06c8e8","ローヤルゼリーエキス","DOT-20261217-01","4","調査記録あり","修正付き採用候補（未反映）","未反映","保湿・整肌・エイジングケア／抗菌・皮脂ケア（原料資料）","ミツバチが分泌するローヤルゼリーから得られるエキスです。肌のうるおいを保ち、肌をすこやかに整える目的や、年齢に応じたお手入れに使われます。抗菌や皮脂分泌の調節に着目した原料もあります。ローヤルゼリーエキスを配合した美容液では、角層水分量の増加がヒトを対象とした試験で報告されています。","加水分解ローヤルゼリーエキスは別成分。香栄興業資料に免疫増強作用も記載されるが、詳細条件が確認できないため人の肌の免疫機能増強や治療効果を断定しない。","","現行出典・根拠箇所・処置案：
   - [丸善製薬](https://www.maruzenpcy.co.jp/productguide/list/cosmetics/)（取得済み）：「ローヤルゼリー抽出液-J」行の `Royal Jelly Extract` は名称対応。加水分解品との区別に限って維持し、用途を示すかのような研究欄の定型文は削除。
   - [ビオレ メイクも落とせる洗顔料 つるすべ美肌](https://www.kao-kirei.com/ja/item/khg/biore/4901301246769/)（取得済み、女性版DB・JAN 4901301246769）：「保湿成分」の記載は複数成分をまとめたもの。配合例として維持。
