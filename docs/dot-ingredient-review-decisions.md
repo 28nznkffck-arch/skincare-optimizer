@@ -7,6 +7,7 @@
 - 一次提出の固定参照：[提出台帳（基点 6a4220279643）](https://github.com/28nznkffck-arch/skincare-optimizer/blob/6a4220279643b383c6d1f731a2b17b146d8ec65a/docs/dot-ingredient-review-proposals.md)
 - 品質基準：[成分解説の品質基準](https://github.com/28nznkffck-arch/skincare-optimizer/blob/6a4220279643b383c6d1f731a2b17b146d8ec65a/docs/ingredient-guide.md#成分解説の品質基準2026-12-16)
 - これは審査結果・反映指示の記録であり、成分データへの反映済みを意味しない。一次提出台帳の過去記録は改変しない。
+- 2026-12-18 ユーザー指示による出典選定の補足：商品DBに未登録の化粧品メーカー（原料メーカー・供給元ではない企業）の一般成分辞典・FAQ・宣伝ページも用途根拠として採用しない。原料メーカーの対象原料技術資料、公的機関・業界団体・学術文献を優先する。個別化粧品は従来どおり登録商品で当該成分の用途を明示した場合に限る。配合例と用途を区別し、代替根拠がない用途は保留。今回の訂正はバッチ22・25に適用し、他バッチの出典適格性は反映前に点検する。
 - 審査は全60成分の提出内容と主要根拠を照合したもの。全資料の全文・全商品成分表示・全研究の独立確認は未完了。一次提出の未取得事項や原料規格の不明点は、下記で明示して代替根拠を確保したもの以外は残す。
 - 下記「一次案採用」は確認範囲の採用候補としての指示。用途・本文・補足・研究・出典の処置をセットで参照すること。未確認の出典を取得済みとしたり、薬用効能・複合原料・研究を単独成分の一般効能としたりしない。
 - 反映時は元の成分ID、名称・選択・採点・商品DBを維持し、現在の元データを照合して編集後に guide:build、guide:check、npm test を実行する。生成とテストが通るまでは反映済みにしない。
@@ -494,15 +495,15 @@
 ### 97. エーデルワイスエキス — `ingredient-d04c5dcfd562`
 
 - 審査：修正付き採用候補（未反映）。
-- 最終用途案：整肌・皮膚保護・保湿（複合保湿成分例・花葉原料資料）／バリア機能ケア・抗酸化・抗炎症・肌荒れケア・抗糖化・ハリ・小ジワ・たるみケア・大気汚染対策（原料研究）。エイジングケアはこれらを包括する表現として本文に残す。
+- 最終用途案：整肌・保湿（複合保湿成分例・花葉原料資料）／皮膚保護・バリア機能ケア・抗酸化・抗炎症・肌荒れケア・抗糖化・ハリ・小ジワ・たるみケア・大気汚染対策（原料研究）。エイジングケアはこれらを包括する表現として本文に残す。
 - 本文：一次案を基礎に、花・葉の特定原料で大気汚染物質による細胞への負荷からの保護に関する試験も報告されている旨を加える。保湿を複合保湿成分の配合例だけに限定しない（原料メーカーの保湿・表皮保護関連記載あり）。機序・実際の製品効能・医薬部外品の承認効能を区別。
-- 一次案の[部位指定なしCOSMILE](https://cosmileeurope.eu/inci/detail/8222/leontopodium-alpinum-extract/)・[花葉COSMILE](https://cosmileeurope.eu/inci/detail/8224/leontopodium-alpinum-flower-leaf-extract/)は整肌・部位差、[クラランス成分辞典](https://www.clarins.jp/ingredients/ingredient-organic-edelweiss-extract.html)は整肌・皮膚保護、[外原規2021 p.662](https://www.mhlw.go.jp/content/000839905.pdf#page=662)の検索取得本文は地上部・70%エタノール抽出・グリセリン混液の規格を裏付ける。[カネダの展開URL](https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/1333/~/%E3%82%A8%E3%83%BC%E3%83%87%E3%83%AB%E3%83%AF%E3%82%A4%E3%82%B9-cb%28alpaflor%C2%AE-edelweiss-cb%29) 16–23行で花葉抽出物・グリセリン・水・クエン酸及びIL-5、ヒアルロニダーゼ等の原料訴求を確認。部位・製法の違う原料は同一と断定しない。
-- [dsm-firmenich原料概要](https://www.dsm-firmenich.com/en/businesses/perfumery-beauty/beauty-care/products/alpaflor-edelweiss.html)に加え、同社の[2021技術パンフレット p.5](https://www.dsm.com/content/dam/protected/personal-care/en_US/organic-extracts/organic-extracts_distributor/alpaflor-edelweiss-cb_brochure_2021-10.pdf#page=5)及び[詳細プレゼン p.23、36–37、46](https://www.dsm.com/content/dam/protected/personal-care/en_US/organic-extracts/organic-extracts_distributor/alpaflor-edelweiss-cb_master-presentation_2021-10.pdf#page=23)を直接取得し追加。一次案で未確定だった条件を補完する。
+- 一次案の[部位指定なしCOSMILE](https://cosmileeurope.eu/inci/detail/8222/leontopodium-alpinum-extract/)・[花葉COSMILE](https://cosmileeurope.eu/inci/detail/8224/leontopodium-alpinum-flower-leaf-extract/)は整肌・部位差、[外原規2021 p.662](https://www.mhlw.go.jp/content/000839905.pdf#page=662)の検索取得本文は地上部・70%エタノール抽出・グリセリン混液の規格を裏付ける。[カネダの展開URL](https://cosmetic-material-database.custhelp.com/app/answers/detail/a_id/1333/~/%E3%82%A8%E3%83%BC%E3%83%87%E3%83%AB%E3%83%AF%E3%82%A4%E3%82%B9-cb%28alpaflor%C2%AE-edelweiss-cb%29) 16–23行で花葉抽出物・グリセリン・水・クエン酸及びIL-5、ヒアルロニダーゼ等の原料訴求を確認。部位・製法の違う原料は同一と断定しない。
+- [dsm-firmenich原料概要](https://www.dsm-firmenich.com/en/businesses/perfumery-beauty/beauty-care/products/alpaflor-edelweiss.html)に加え、同社の[2021技術パンフレット p.5](https://www.dsm.com/content/dam/protected/personal-care/en_US/organic-extracts/organic-extracts_distributor/alpaflor-edelweiss-cb_brochure_2021-10.pdf#page=5)及び[詳細プレゼン p.23、36–37、46](https://www.dsm.com/content/dam/protected/personal-care/en_US/organic-extracts/organic-extracts_distributor/alpaflor-edelweiss-cb_master-presentation_2021-10.pdf#page=23)を直接取得し追加。一次案で未確定だった条件を補完する。2026-12-18訂正：男女商品DBにクラランスの登録が確認できないため、同社成分辞典を用途出典から除外。一次案の出典維持指示より本訂正を優先する。整肌はCOSMILE、皮膚保護はdsm-firmenich原料概要27行および同社技術資料のバリア機能・外的ストレスに関する特定原料の研究に限定する。
   - p.23／パンフレットp.5：女性66名（33名×2群）、二重盲検、原料混合物3%配合エマルションとプラセボ、全顔1日2回28日。顔21地点のAGEs蛍光、専門家によるシワの評価。眉間のシワ・全顔のAGEs等で対照との差を報告。上唇シワはp<0.10であり通常の5%有意水準での差を断定しない。顔面色マッピングはAGEs評価で、色素沈着や美白の直接試験ではない。原料3%は乾燥エキス3%ではない。
   - [p.46](https://www.dsm.com/content/dam/protected/personal-care/en_US/organic-extracts/organic-extracts_distributor/alpaflor-edelweiss-cb_master-presentation_2021-10.pdf#page=46)：肌の敏感さについて女性48名（24名×2群、30〜52歳）、3%原料配合乳液とプラセボで二重盲検・全顔1日2回28日。刺激感や肌状態を評価した別試験。数値・統計の詳細は全項目を再評価していない。
   - [p.36–37](https://www.dsm.com/content/dam/protected/personal-care/en_US/organic-extracts/organic-extracts_distributor/alpaflor-edelweiss-cb_master-presentation_2021-10.pdf#page=36)：ヒト表皮角化細胞に都市粉じん抽出物で負荷を与える基礎試験。エーデルワイス原料処置で細胞生存率・IL-8を評価し、濃度別の保護傾向を報告。大気汚染対策の原料研究用途を追加する。人の肌の汚染物質遮断・UV防御性能は意味しない。p.40以降の菌を載せた3D皮膚モデルは皮膚タンパク質・炎症指標の評価で、常在菌の改善を独立用途にしない。
 - 旧[PR TIMES](https://prtimes.jp/main/html/rd/p/000001571.000005794.html)は直接取得不能のため[資生堂自身の2019年公式発表PDF p.2](https://corp.shiseido.com/jp/newsimg/2821_q1l86_jp.pdf#page=2)に差し替え。ローション・エマルジョンのフォトプロテクト コンプレックスの4成分（保湿）を確認。現行[ローション I a](https://www.shiseido.co.jp/sw/onlinestore/products/F27001.html) JAN4909978980405、[エマルジョン I a](https://www.shiseido.co.jp/sw/onlinestore/products/F27601.html) JAN4909978980481、公式成分・名称変更・JANを確認。4MSKとトラネキサム酸の薬用効能は本成分に帰属させない。
-- 追加調査保留：ハーバー成分辞典[花抽出物](https://www.haba.co.jp/info/CHSfIngredientDetail.jsp?INGREDIENT_NO=90&igdtlidx=3&igidx=0)は検索取得本文で美白等を記載するが直接取得不能。アザレ[成分辞典](https://www.azare.jp/products/dictionary/01/)は検索取得でチロシナーゼ阻害、美白、抗菌、防腐等の訴求がある一方、直接取得の本文に成分説明が表示されなかった。原料・条件の特定も不足。候補とし、これらの用途は現時点で追加しない。カルス培養抽出物の論文（PMID32098197）は別原料のため不採用。ヒトでの全試験の条件・原料規格一致・独立追試は未確定。
+- 追加調査保留：ハーバー成分辞典[花抽出物](https://www.haba.co.jp/info/CHSfIngredientDetail.jsp?INGREDIENT_NO=90&igdtlidx=3&igidx=0)は検索取得本文で美白等を記載するが直接取得不能。アザレ[成分辞典](https://www.azare.jp/products/dictionary/01/)は検索取得でチロシナーゼ阻害、美白、抗菌、防腐等の訴求がある一方、直接取得の本文に成分説明が表示されなかった。原料・条件の特定も不足。取得候補の記録に限り、これらの資料・用途は採用しない。未登録化粧品メーカーの成分解説は今後も用途出典としない。カルス培養抽出物の論文（PMID32098197）は別原料のため不採用。ヒトでの全試験の条件・原料規格一致・独立追試は未確定。
 
 ## バッチ DOT-20261218-23
 
@@ -542,13 +543,16 @@
 ### 100. エタノール — `ingredient-37dfe310565b`
 
 - 審査：修正付き採用候補（未反映）。
-- 最終用途案：溶剤・可溶化・清涼感（使用感の調整）・清浄（ふき取り）・収れん・抗菌・防腐・消泡・粘度調整。香料を溶かす働きは溶剤・可溶化の本文に記載、製品への賦香自体とは区別する。
-- 本文：エタノールは揮発しやすいアルコールの一種です。水に溶けにくい成分や香料を溶かし、蒸発するときの清涼感やさっぱりした使用感を与えます。ふき取り化粧水では皮脂や汚れを落としやすくする目的、肌を引き締める目的にも使われます。また、微生物の増殖を抑えて製品の品質を保ったり、泡立ちや粘度を調整したりする目的でも使われます。抗菌・防腐の働きは濃度や処方によって異なります。
+- 最終用途案：溶剤・可溶化・清涼感（使用感の調整）・清浄（余分な皮脂の除去）・収れん・抗菌・防腐・消泡・粘度調整。香料を溶かす働きは溶剤・可溶化の本文に記載、製品への賦香自体とは区別する。
+- 本文：エタノールは揮発しやすいアルコールの一種です。水に溶けにくい成分や香料を溶かし、蒸発するときの清涼感やさっぱりした使用感を与えます。化粧水では余分な皮脂を取り除く目的や、肌を引き締める目的にも使われます。また、微生物の増殖を抑えて製品の品質を保ったり、泡立ちや粘度を調整したりする目的でも使われます。抗菌・防腐の働きは濃度や処方によって異なります。
 - [COSMILE ALCOHOL](https://cosmileeurope.eu/inci/detail/590/alcohol/) 30–75行で収れん・消泡・抗菌・香料機能・溶剤・粘度調整、背景に清涼感と製品の防腐補助・防腐作用。花王[化粧品Q&A](https://www.kao.com/jp/cosmetics_qa/detail/18088/) 111行で水に溶けにくい成分の溶解と清涼感。一次案の用途は根拠に対応する。
-- 追加：[ハウスオブローゼの成分FAQ](https://www.houseofrose.co.jp/contact/faq/list/about/material) 57–72行のアルコールの主な効用②で、ふき取り化粧水で皮脂・汚れ・色素を除去しやすくする清浄用途が明記。⑤は溶解目的。個別商品ではない成分解説でありDB登録要件対象外。同ページの安全性に関する広い保証・製品濃度の一般化は採用しない。
+- 2026-12-18訂正：ハウス オブ ローゼの一般FAQはユーザー指示により用途出典から除外（男女商品DBで同社の登録なし）。旧審査の採用判断を撤回。旧記録は[訂正前コミット](https://github.com/28nznkffck-arch/skincare-optimizer/blob/6c2687314c1b56fced28005c9e2b196b69123335/docs/dot-ingredient-review-decisions.md#バッチ-dot-20261218-25)で参照可能。
+- 代替出典（2026-12-18取得）：Melanie Smith, “Toners and Astringents,” in Draelos & Thaman (eds.), *Cosmetic Formulation of Skin Care Products*, 2006, p.72 Table 3。[書籍掲載情報](https://www.routledge.com/Cosmetic-Formulation-of-Skin-Care-Products/Draelos-Thaman/p/book/9780429135972)、[本文PDF p.97（書籍p.72）](https://farabipharma.ir/wp-content/uploads/2017/07/Cosmetic-Formulation-of-Skin-Care-Products.pdf#page=97) 4428–4432、4458–4469行取得。脂性肌向け化粧水の処方例でエタノール20%の機能に「oil removal」を明示。著者はMary Kay所属だが企業の一般FAQではなく専門出版社の編集書籍の処方技術章。出版社本文は直接取得不能のため別サイト掲載PDFで確認。処方例の配合率は一般推奨濃度ではない。清浄用途は余分な皮脂の除去に限定。
+- 補強：[嶋田ら2014 日本化粧品技術者会誌48(4)306–311](https://www.jstage.jst.go.jp/article/sccj/48/4/48_306/_article/-char/ja)、[原著PDF p.2 Table 1](https://www.jstage.jst.go.jp/article/sccj/48/4/48_306/_pdf#page=2)および結果。マンダム技術開発センターによる研究で、エタノール25%・界面活性剤0.1%を含む試作拭き取りシートで、ドライシートとの比較等により皮脂除去を評価。エタノールだけを除いた液との比較ではないため、単独の寄与・完成品の効果は断定しない。個別販売商品ではなく学術研究の試作処方。
+- 補強：[Saint-Leger & Cohen 1985, Br J Dermatol 113(5):551–557（PMID4063191）](https://pubmed.ncbi.nlm.nih.gov/4063191/)要旨：皮脂分泌測定前の額の脱脂に70%エタノール水溶液を使用。[Cameraら2010, J Lipid Res 51(11):3377–3388](https://pmc.ncbi.nlm.nih.gov/articles/PMC2952580/) Methods / Sebum collection（88行付近）：12名の額の皮脂採取前にエタノール水溶液を含ませたガーゼで清拭。研究前処置であり、化粧品の配合濃度・日常使用を推奨する根拠ではない。
 - [外原規2021 エタノール p.619](https://www.mhlw.go.jp/content/000839905.pdf#page=619)、[無水エタノール p.2842](https://www.mhlw.go.jp/content/000839905.pdf#page=2842)の検索取得された規格本文で15℃、95.0〜96.9vol%、99.5vol%以上を確認。一次案の正体・原料規格差の説明は妥当。[厚労省2021 Q&A Q16](https://www.mhlw.go.jp/web/t_doc?dataId=00tc5775&dataType=1&pageNo=1) は外原規の本質・基原中の「エタノール」が無水エタノール・変性アルコールを包括することを記載。規格の含有率と一般的な表示名や最終製品濃度は別。抽出工程の溶媒として使う例は原料製造の用途で、最終製品の配合目的と混同しない。医薬品の経皮浸透促進・消毒効果、恒久的な毛穴縮小を一般化しない。
 - [ソフィーナ iP 深層化粧液](https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301472762/) JAN4901301472762、[角層トーニングセラム](https://www.kao-kirei.com/ja/item/kbb/sofina-ip/4901301460264/) JAN4901301460264の公式成分欄（248、284行）でその他の成分と確認。配合例維持。承認効能は別有効成分、エタノールの個別用途は明記なし。
-- 部分留保：製品の濃度・防腐効果・各作用の効果量は不明。専用研究欄の新設は不要。個別製品や医薬品の効果を一般化せず、清浄用途を補う。
+- 部分留保：製品の濃度・防腐効果・各作用の効果量は不明。専用研究欄の新設は不要。個別製品や医薬品の効果を一般化せず、処方技術文献に基づき清浄（余分な皮脂の除去）を補う。
 
 
 ## 審査の集計と次工程
