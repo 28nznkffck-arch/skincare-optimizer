@@ -2785,3 +2785,43 @@
 - 今回対象ID：ingredient-37dfe310565b。未審査、重複なし。
 - 次回開始：索引101番 エチドロン酸（ingredient-b28d34e482e2）。
 - 専用提出台帳のみ変更。
+
+
+## バッチ DOT-20261218-26
+
+- 調査・資料取得日：2026-12-18
+- 調査開始時main：6c2687314c1b56fced28005c9e2b196b69123335
+- 提出基点：6c2687314c1b56fced28005c9e2b196b69123335
+- 品質基準：docs/ingredient-guide.md 2026-12-16版（blob c33426d108d153bbf3e4205514531ec5d788e818）
+
+### 101. エチドロン酸 — `ingredient-b28d34e482e2`
+
+- 審査状態：未審査
+- 調査結果：修正案あり（一部判断保留）
+- 現行用途：pH調整・緩衝など
+- 現行本文：エチドロン酸とナトリウム塩・カリウム塩などを、選択用にまとめています。製品のpHや品質を整える目的などで使われます。
+- 現行補足：酸と塩ではpH・溶解性・用途が異なります。中和度と処方による違いを同一視せず、エステル類は含めません。表示名例：エチドロン酸／エチドロン酸４Ｎａ／エチドロン酸4Na／ヒドロキシエタンジホスホン酸液。独立研究欄なし。
+- 現行全出典（2件取得成功）：
+  1. [花王 ニベア クリアビューティー洗顔料 とてもしっとり美肌](https://www.kao-kirei.com/ja/item/khg/nivea/4901301335456/) 商品説明71–75行、成分・素材228行、JAN290行。原文「エチドロン酸」。女性版catalog/products.csv登録名「クリアビューティー洗顔料 とてもしっとり美肌」、ブランド ニベア、JAN 4901301335456、130g、公式JAN・容量・URL・成分一致。個別用途明示なし。
+  2. [花王 ニベア クリアビューティー洗顔料 くすみクリア美肌](https://www.kao-kirei.com/ja/item/khg/nivea/4901301348616/) 商品説明71–75行、成分・素材228行、JAN290行。原文「エチドロン酸」。女性版catalog/products.csv登録名「クリアビューティー洗顔料 くすみクリア美肌」、ブランド ニベア、JAN 4901301348616、130g、公式JAN・容量・URL・成分一致。個別用途明示なし。両JANは男性版catalog-men/products.csvに該当なし。保湿・くすみ洗浄は製品全体の説明であり当該成分に帰属させない。
+- 問題点：代表的なキレート作用が欠落。pH調整・緩衝を主用途とする直接根拠が現行出典にも追加取得資料にもない。酸と塩で用途差がある。
+- 修正後用途案：製品の品質保持（金属イオン封鎖）・乳化安定化（4Na）・粘度調整（4Na）・香料の補助（酸）。
+- 修正後本文案：エチドロン酸は金属イオンと結びつく性質を持つ有機ジホスホン酸です。化粧品中の微量金属による変色、変臭、沈殿などを抑え、製品の品質を保つキレート剤として使われます。四ナトリウム塩は乳化状態や粘度の調整にも使われ、酸型には香料の補助成分としての用途もあります。
+- 修正後補足案：酸型はINCI Etidronic Acid、CAS 2809-21-4、1-ヒドロキシエチリデン-1,1-ジホスホン酸。四ナトリウム塩はTetrasodium Etidronate、四カリウム塩はTetrapotassium Etidronate。医薬部外品のヒドロキシエタンジホスホン酸液は酸型の水溶液、同四ナトリウム液は四ナトリウム塩の水溶液。選択用の統合であり、酸・塩・水溶液の規格やpHを同一視しない。香料補助は香りそのものを付与する意味ではない。金属による酸化の抑制は製品の品質保持であり、肌への抗酸化作用や防腐剤としての機能を意味しない。医薬品・歯科用途は転用しない。
+- 維持：1・2（登録商品の配合例のみ）。削除する出典なし。
+- 追加：[COSMILE ETIDRONIC ACID](https://cosmileeurope.eu/inci/detail/5507/etidronic-acid/) Name / description、Function(s)：「CHELATING」「FRAGRANCE FUNCTIONAL」。酸型の名称・キレート・香料補助。
+- 追加：[COSMILE TETRASODIUM ETIDRONATE](https://cosmileeurope.eu/inci/detail/16077/tetrasodium-etidronate/) 同欄：「CHELATING」「EMULSION STABILISING」「VISCOSITY CONTROLLING」。四ナトリウム塩固有の用途。
+- 追加：[COSMILE TETRAPOTASSIUM ETIDRONATE](https://cosmileeurope.eu/inci/detail/16070/tetrapotassium-etidronate/) 同欄：「Tetrapotassium Salt」「CHELATING」。現行本文に含むカリウム塩の根拠。
+- 追加：[NITE 化粧品の構成成分情報表](https://www.nite.go.jp/data/000103622.pdf#page=48) PDF p.48（印刷44頁）、12.キレート剤。原文「微量の金属イオンを不活性化する物質が金属イオン封鎖剤」。表にエチドロン酸、別名、CAS 2809-21-4を掲載。品質保持機構と名称の根拠。
+- 追加：[マツモト交商 キレストPH-210SD](https://matsumoto-trd.com/material/materialdetail.php?materialid=21) 特徴・基本情報：「酸性側でも安定なキレート剤」。エチドロン酸＋水、ETIDRONIC ACID＋WATER、外原規名ヒドロキシエタンジホスホン酸液。酸性側で機能することはpH調整用途の証明ではない。
+- 追加：[マツモト交商 キレストPH-214SD](https://matsumoto-trd.com/material/materialdetail.php?materialid=22) 特徴・基本情報：「キレート効果の強いタイプで、Na中和品」。エチドロン酸4Na＋水、TETRASODIUM ETIDRONATE＋WATER、外原規名ヒドロキシエタンジホスホン酸四ナトリウム液。両資料は原料カタログで商品DB条件対象外。
+- 追加：[厚生労働省 医薬部外品添加物リスト改正](https://www.mhlw.go.jp/web/t_doc?dataId=00tc7231&dataType=1&pageNo=1) 連番1678・1679、成分コード540075・540076、規格コード51、英名「1-Hydroxyethane-1,1-diphosphonic Acid Solution」「Tetrasodium 1-Hydroxyethane-1,1-diphosphonate Solution」。名称・規格区分の根拠であり用途・承認効能の根拠ではない。
+- 判断保留事項：現行全出典取得済み。pH調整・緩衝の直接根拠は今回確認できず主用途から外す案とするが、用途不存在とは断定しない。外原規各条の定量・純度規格本文は未取得のため数値を記載せず、完全確認には算入しない。
+
+### 進捗集計
+
+- 全成分数958。今回調査1、修正案1、修正不要0、部分判断保留1（修正案と重複）、完全確認0。
+- 調査記録あり累計106/958、修正案累計105、修正不要累計1、完全確認済み累計43/958。
+- 今回対象ID：ingredient-b28d34e482e2。未審査、重複なし。
+- 次回開始：索引102番 エチルグルコシド（ingredient-dfa90cc9ac74）。
+- 専用提出台帳のみ変更。
