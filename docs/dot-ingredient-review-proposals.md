@@ -2862,3 +2862,42 @@
 - 今回対象ID：ingredient-dfa90cc9ac74。未審査、重複なし。
 - 次回開始：索引103番 エチルセルロース（ingredient-6f4885814bae）。
 - 専用提出台帳のみ変更。
+
+
+## バッチ DOT-20261218-28
+
+- 調査・資料取得日：2026-12-18
+- 調査開始時main：114b709a870d7b9dbec50837c1827d9c21a5f9ce
+- 品質基準：docs/ingredient-guide.md 2026-12-16版（blob c33426d108d153bbf3e4205514531ec5d788e818）
+
+### 103. エチルセルロース — `ingredient-6f4885814bae`
+
+- 審査状態：未審査
+- 調査結果：修正案あり（一部判断保留）
+- 現行用途：皮膜形成・粘度調整
+- 現行本文：植物の繊維を構成するセルロースに、エチル基を付けて加工した成分です。塗った部分に薄い膜を作ったり、製品の粘りを調整したりするために使われます。
+- 現行補足・研究欄：なし。
+- 現行全出典（4件取得成功）：
+  1. [COSMILE ETHYLCELLULOSE](https://cosmileeurope.eu/inci/detail/5430/ethylcellulose/) Name / description、Function(s)、Origin、25–50行。原文「Cellulose, Ethyl Ether」「BINDING」「FILM FORMING」「FRAGRANCE FUNCTIONAL」「VISCOSITY CONTROLLING」。粉末結合、連続皮膜、香料の補助、粘度調整。植物由来。
+  2. [FAO/WHO JECFA Monographs 13](https://www.fao.org/fileadmin/user_upload/agns/pdf/JECFA_Monograph_13.pdf#page=14) 印刷p.3–4、PDF14–15ページ、DEFINITION、IDENTIFICATION、187–209行。「Ethyl ether of cellulose, prepared from wood pulp or cotton」。CAS 9004-57-3、乾燥物エトキシ基44–50%、水・グリセリン・PGにほぼ不溶、置換度により有機溶媒への溶解性が異なる。食品規格の定義・性状のみ採用。食品用途・ADIを化粧品に転用しない。原料への抗酸化剤添加許容は本成分自体の抗酸化作用ではない。
+  3. [suisai ビューティクリア ブラックスクラブウォッシュ](https://www.kao-kirei.com/ja/item/kbb/suisai/4973167531198/) 成分・素材294行「エチルセルロース」。女性版catalog/products.csv、ブランドsuisai、登録商品名ビューティクリア ブラックスクラブウォッシュ、JAN4973167531198、130g、公式URLと成分一致。個別用途記載なし。
+  4. [アクアレーベル ブライトニングクリアフォーム](https://www.shiseido.co.jp/sw/onlinestore/products/016901.html) 詳細情報183行「エチルセルロース」、190行JAN4901872374366、130g。女性版catalog/products.csv、ブランドアクアレーベル、登録商品名ブライトニングクリアフォーム、JAN・容量・URL・成分一致。個別用途記載なし。両JANは男性版catalog-men/products.csvに該当なし。
+- 問題点：COSMILEの結合・香料補助が欠落。耐水性皮膜、原料保護・放出調整の具体的用途、規格差の補足がない。
+- 修正後用途案：皮膜形成・耐水性向上・粘度調整・粉末の結合・香料の安定化／基剤・配合成分の保護／放出調整（原料による）。
+- 修正後本文案：木材パルプや綿などのセルロースの一部をエチル化した高分子成分です。肌に膜を作り、日焼け止めなどの耐水性を高めたり、製品の粘りを調整したり、粉末をまとめたりするために使われます。香料を安定させる補助成分としても使われます。原料の種類によっては、水に弱い配合成分を保護したり、成分が放出される速さを調整したりする用途もあります。
+- 修正後補足案：INCI Ethylcellulose、CAS 9004-57-3、医薬部外品名エチルセルロース（成分コード102258）。水にほとんど溶けず、エチル化の程度や分子量によって溶解性・粘度が異なる。JECFA食品規格のエトキシ基44–50%と日本薬局方の44–51%は別規格であり、化粧品原料すべての規格とはしない。耐水性向上は紫外線吸収・散乱作用とは異なる。香料の補助は自身の芳香付与ではない。配合例の洗浄・角質除去・透明感を個別成分の作用としない。
+- 研究欄案：臨床効能の追加なし。原料メーカーの物性・処方用途として記載。
+- 維持：現行4件すべて。1は化粧品用途、2は定義・性状、3・4は配合例。削除なし。
+- 追加：[Dow ETHOCEL Technical Handbook](https://cms-ic.chempoint.com/IndustrialCellulosics/media/IndustrialCellulosics/ETHOCEL-Technical-Handbook.pdf?ext=.pdf%2FETHOCEL+Technical+Handbook#page=22) p.5–7、8、22、6.1 Personal Care、851–853行。原文「fragrance stabilizer」「water-resistant film formers」「controlled release of oily actives」「improve stability of an active」。耐水性、香料安定化、成分保護、放出調整、粘度調整。微粒子FP等の原料差を明示。医薬錠剤の試験を外用臨床効果に転用しない。
+- 追加：[国立医薬品食品衛生研究所 日本薬局方名称DB](https://jpdb.nihs.go.jp/jp/DetailList_ja?keyword=Ethylcellulose&rs=False&submit=%E8%A9%B3%E7%B4%B0%E6%A4%9C%E7%B4%A2%28%E8%8B%B1%E5%90%8D%29) Ethylcellulose検索結果「本品は部分的にO－エチル化したセルロースである」。CAS、乾燥物エトキシ基44.0–51.0%、粘度表示。名称・規格の根拠。
+- 追加：[厚生労働省 パーマネント・ウェーブ用剤添加物リスト](https://www.mhlw.go.jp/web/t_doc?dataId=00tc6215&dataType=1&pageNo=1) 連番0178、エチルセルロース、102258、51、Ethylcellulose、外原規2021。名称対応のみ。スキンケア用途・承認効能の根拠ではない。
+- 参考確認：[一丸ファルコス CP顆粒＜白＞](https://www.ichimaru.co.jp/cosmetics/321) 基本情報：セルロース、エチルセルロース／Cellulose、Ethylcellulose。スクラブ剤は複合原料の作用なので単独の角質除去用途として採用しない。
+- 判断保留事項：外原規2021各条PDF https://www.mhlw.go.jp/content/000839905.pdf は取得失敗。名称は添加物リストで確認済みだが外原規各条の定量・純度規格は未確認。完全確認に算入しない。
+
+### 進捗集計
+
+- 全成分数958。今回調査1、修正案1、修正不要0、部分判断保留1（修正案と重複）、完全確認0。
+- 調査記録あり累計108/958、修正案累計107、修正不要累計1、完全確認済み累計43/958。
+- 今回対象ID：ingredient-6f4885814bae。未審査、重複なし。
+- 次回開始：索引104番 エチルパラベン（ingredient-ef39dd5588ce）。
+- 専用提出台帳のみ変更。
