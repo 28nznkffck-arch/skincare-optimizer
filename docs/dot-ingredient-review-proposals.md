@@ -2709,3 +2709,42 @@
 - 今回対象ID：ingredient-e0abf90b1f83。未審査、重複なし。
 - 次回開始：索引99番 エゴマ油（ingredient-c13fbb04f278）。
 - 専用提出台帳のみ変更。
+
+
+## バッチ DOT-20261218-24
+
+- 調査・資料取得日：2026-12-18
+- 調査開始時main：0fde4f015e62c283d2c73175766097909371d251
+- 提出基点：0fde4f015e62c283d2c73175766097909371d251
+- 品質基準：docs/ingredient-guide.md 2026-12-16版（blob c33426d108d153bbf3e4205514531ec5d788e818）
+
+### 99. エゴマ油 — `ingredient-c13fbb04f278`
+
+- 審査状態：未審査
+- 調査結果：修正案あり（一部判断保留）
+- 現行用途：油分を補う・整肌
+- 現行本文：エゴマの種子から得られる油です。化粧品では肌表面に油分を補い、肌をすこやかに整える目的で使われます。
+- 現行補足：葉エキスなど、種子から得る油ではない原料とは別です。独立研究欄なし。
+- 現行全出典（5件取得成功）：
+  1. [CIR Safety Assessment of Plant-Derived Fatty Acid Oils](https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf) PDF p.1 Abstract/Introduction、p.3 Table 1、p.67 Conclusion対象一覧。原文「skin conditioning, occlusive, emollient, and moisturizing properties」「Perilla ocymoides seed oil (perilla)」。植物油群の一般的機能・評価対象への収載を裏付けるが、エゴマ油単独の臨床試験ではない。表8 p.43の塗料等の工業用途は対象外。
+  2. [COSMILE PERILLA OCYMOIDES SEED OIL](https://cosmileeurope.eu/inci/detail/11461/perilla-ocymoides-seed-oil/) Used plant parts / Function(s) 29–44行：「Seeds (kernels)」「SKIN CONDITIONING」。種子由来・整肌の直接根拠。
+  3. [COSMILE PERILLA OCYMOIDES LEAF EXTRACT](https://cosmileeurope.eu/inci/detail/11458/perilla-ocymoides-leaf-extract/) 29–44行：葉の溶媒抽出物、TONIC。別原料の区別のみ、種子油の用途には転用しない。
+  4. [雪肌精 モイストリペア ミルク](https://sekkisei.jp/site/clearwellness/g/gMTBL/) 商品特徴193–201行、全成分208–212行。エゴマ油はその他の成分、有効成分はグリチルリチン酸ジカリウム。個別用途の明記なし。女性版catalog/products.csv登録名「雪肌精 クリアウェルネス モイストリペア ミルク」、JAN 4971710565287、100mL、URL・容量・成分一致。
+  5. [雪肌精 モイストリペア クリーム](https://sekkisei.jp/site/clearwellness/g/gMTBM/) 商品特徴189–202行、全成分209–212行。オイル群のシールド効果の説明はあるがエゴマ油個別の用途は明示なし。その他の成分として配合。女性版catalog/products.csv登録名「雪肌精 クリアウェルネス モイストリペア クリーム」、JAN 4971710581621、40g、URL・容量・成分一致。両商品とも男性版に該当URLなし。JANはDB値であり公式ページ本文での独立確認なし。
+- 問題点：保湿・エモリエントの明示不足。既存COSMILEのINCIは国内原料メーカーではシソ種子油と対応しており、部外品エゴマ油との規格同一性を断定できない。商品出典ラベルにブランド重複。
+- 修正後用途案：保湿・エモリエント（油分を補う）・整肌。
+- 修正後本文案：エゴマの種子から得られる植物油です。α-リノレン酸などの不飽和脂肪酸を含みます。肌に油分を補い、柔らかく保ち、水分の蒸発を抑える油剤として使われます。葉の抽出物やゴマ種子油とは異なります。
+- 修正後補足案：医薬部外品原料規格2021のエゴマ油（Perilla Oil）はPerilla frutescens var. frutescens（var. japonica）の種子油。酸価0.2以下、けん化価187–197、ヨウ素価180–210等の規格を持つ。太田油脂の精製えごま油は圧搾・精製品で、表示名シソ種子油、INCI Perilla Ocymoides Seed Oil、リノレン酸60.5%（当該原料測定値）。コムズライヴリはエゴマ油にPerilla Frutescens Seed Oilを対応させる。これらの資料は種子油としての共通性を示すが、各規格・品種・INCIの完全同一性は未確認。脂肪酸比率は原料による。CIRの油剤一般の機能と個別製品の効能を区別し、抗炎症・美白等は直接根拠がないため追加しない。登録商品の肌荒れ防止有効成分は別成分。
+- 維持：1（油剤群一般の機能、評価対象）、2（種子油の整肌、名称差を明示）、3（葉との区別）、4・5（配合例、ブランド重複を訂正）。削除なし。
+- 追加：[厚生労働省 医薬部外品原料規格2021](https://www.mhlw.go.jp/content/000839905.pdf#page=613) 規格各条エゴマ油、PDF p.613、原文「種子より得られる油脂」。名称・基原・規格の根拠。用途・承認効能の根拠ではない。
+- 追加：[太田油脂 精製えごま油](https://ota-oil.co.jp/business/cosmetic-materials/perilla/) 24–79行、用途・配合目的「保湿クリーム」、脂肪酸組成、表示名称・INCI。種子油の保湿用途と名称差を裏付ける。酸化安定性の測定値は製品の酸化防止作用ではない。
+- 追加：[コムズライヴリ エゴマ油](https://komuzu.co.jp/material/%E3%82%A8%E3%82%B4%E3%83%9E%E6%B2%B9) 33–51行、名称欄「エゴマ油」「PERILLA FRUTESCENS SEED OIL」。名称対応の補助資料のみ。食品向け用途や部外品名称欄のダッシュを公的規格不存在の根拠としない。
+- 判断保留事項：現行全出典取得済み。Perilla Ocymoides Seed OilとPerilla Frutescens Seed Oilの公的な名称対応・規格の完全同一性は未確定。確認済みの種子油の一般機能・保湿用途を提案し、完全確認には算入しない。
+
+### 進捗集計
+
+- 全成分数958。今回調査1、修正案1、修正不要0、部分判断保留1（修正案と重複）、完全確認0。
+- 調査記録あり累計104/958、修正案累計103、修正不要累計1、完全確認済み累計42/958。
+- 今回対象ID：ingredient-c13fbb04f278。未審査、重複なし。
+- 次回開始：索引100番 エタノール（ingredient-37dfe310565b）。
+- 専用提出台帳のみ変更。
