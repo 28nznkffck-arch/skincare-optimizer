@@ -2941,3 +2941,45 @@
 - 今回対象ID：ingredient-ef39dd5588ce。未審査。
 - 次回開始：索引105番 エチルヘキサン酸セチル（ingredient-a9b473876d4a）。
 - 専用提出台帳のみ変更。
+
+
+## バッチ DOT-20261218-30
+
+- 提出日：2026-12-18 JST（中断再開）。
+- 調査開始時・再開時・提出直前の main：`51a5f6a3cd1978542266cb12ba815de4b6be65d0`。
+- 参照基準：[成分解説の品質基準（2026-12-16）](ingredient-guide.md#成分解説の品質基準2026-12-16) blob c33426d108d153bbf3e4205514531ec5d788e818。
+- 対象1成分。取得・確認日2026-12-18 JST。前回調査結果を再利用し、未確認事項を追加照合。
+
+### 105. エチルヘキサン酸セチル — `ingredient-a9b473876d4a`
+
+- 審査状態：未審査
+- 調査結果：修正案あり（部分判断保留）。
+- 現行の主な用途：油分を補う・感触調整・クレンジングの基剤
+- 現行本文：油性の成分です。乳液などのなめらかさやのびを調整したり、クレンジングでメイクをなじませたりするために使われます。
+- 現行補足：部外品で使われる「オクタン酸セチル」は、2-エチルヘキサン酸セチルの旧規格名です。研究欄独立記載なし。
+- 現行全出典・処置：
+  - [ちふれ 濃厚保湿クリーム](https://www.chifure.co.jp/products/moisturecream/2632)：全成分・分量表示「油性エモリエント成分｜エチルヘキサン酸セチル｜8.10%」。取得済みだが男女DBに商品名・URL・本体JAN4974972263212・詰替JAN4974972263311の一致登録なし。用途出典から削除。一般用途はCOSMILEで代替。
+  - [ナショナル美松](https://nationalmimatsu.co.jp/product-details-ester4.html)：前回取得時に対象成分の記載を確認できず。削除提案。
+  - [山桂産業](https://www.yamakei.jp/product/ryupara/)：前回取得結果はミネラルオイルの表示名資料。別成分につき削除。
+  - [厚生労働省 旧名と新名](https://www.mhlw.go.jp/web/t_doc?dataId=00tb3089&dataType=1&pageNo=1)：前回確認した旧規格名対応を維持。今回取得した外原規各条で補強。
+  - [ケアセラAP 高保湿バリアスキンバーム](https://jp.rohto.com/carecera/balm)：女性版 catalog/products.csv、JAN4987241195220、24g、DB配合成分に対象名あり。前回商品ページで対象名未確認。DB記録の[公式成分表示](https://jp.rohto.com/seib/seib?kw=195220)は今回取得不可。現行配合例は保留し、確認できるまで公開出典から外す案。用途根拠にはしない。
+  - [オバジ アクティブベース クリアクレンジング](https://jp.rohto.com/obagi/ab-cleansing)：女性版 catalog/products.csv、JAN4987241144754、156mL、DB配合成分に対象名あり。前回商品ページで対象名未確認。DB記録の[公式成分表示](https://jp.rohto.com/seib/seib?kw=144754)は今回取得不可。配合例保留、確認できるまで公開出典から外す案。用途根拠にはしない。
+- 問題点：対象外資料、未登録商品、公式成分表示未取得の配合例。エステル油の定義とエモリエント作用が本文に不足。
+- 主な用途案：エモリエント（油分を補う）・使用感調整・クレンジングの基剤・顔料の分散補助
+- 本文案：セタノールと2-エチルヘキサン酸から作られるエステル油です。肌を柔らかく滑らかに整えるほか、油っぽさの少ない軽い使用感に調整するために配合されます。乳液やクリーム、クレンジングなどに使われ、原料によっては日焼け止めなどで顔料を均一に分散させる補助にも利用できます。
+- 補足案：INCI名はCetyl Ethylhexanoate。医薬部外品原料名は2-エチルヘキサン酸セチル、旧規格名はオクタン酸セチルです。顔料分散性は原料CEHの技術資料に基づき、紫外線防御作用そのものを意味しません。原料の由来は製造元によって異なります。
+- 研究欄案：追加なし。
+- 追加出典（取得済み）：
+  - [COSMILE Europe](https://cosmileeurope.eu/inci/detail/2989/cetyl-ethylhexanoate/) Substance information、Function(s)：Cetyl alcohol、2-ethylhexanoic acid、原文「SKIN CONDITIONING - EMOLLIENT」「Softens and smoothens the skin」。Originはanimal/synthetic/plant。一般用途・名称・由来の根拠。
+  - [高級アルコール工業 CEH](https://www.kak.co.jp/product/plant_petroleum_derived_ester/item_6) 製品情報：化粧品名、医薬部外品名、INCI、液状、25℃粘度10mPa・s、脂肪酸石油系・アルコール植物系。[英語公式ページ](https://www.hai-global.com/product/vegetable_and_petroleum_based_esters/item_6) Features/Application：「Low viscosity oil with light and non-oily feeling.」「Cleansing」「Milk / Cream / Serum」「Suncare」。使用感・製品用途の根拠。
+  - [高級アルコール工業 CEH Technical Data Sheet](https://media.knowde.com/image/upload/v1636434923/production/Collateral/281968/CEH_Technical_Data_Sheet.pdf#page=1) p.1、2021-03-12作成、メーカー作成資料の第三者ホスト版。Remarks「Good dispersibility with pigments.」、ApplicationにCleansing、Sun Care等。顔料分散補助を追加。原料CEHの性質に限定し、UV吸収・散乱作用を主張しない。
+  - [厚生労働省 医薬部外品原料規格2021](https://www.mhlw.go.jp/content/000839905.pdf#page=631) PDF p.631、2－エチルヘキサン酸セチル各条：Cetyl 2-Ethylhexanoate、オクタン酸セチル、「主として２－エチルヘキサン酸とセタノールのエステル」、C24H48O2、368.64、無色～微黄色液、けん化価135～165（4時間）。名称・構造・性状の根拠。用途や承認効能の根拠ではない。
+- 判断保留：ロート2商品の公式成分表示は取得不可。DB登録と保存成分は確認したが今回の公式原文再確認は未完了。前回のカナダ保健省資料は今回URL・原文の回収ができていないため追加出典には採用せず、CAS番号の記載も見送る。メイクとのなじみの直接試験は未確認のため、クレンジング基剤という用途に限定。完全確認に算入しない。
+
+### 進捗集計
+
+- 全成分数958。今回調査1、修正案1、修正不要0、部分判断保留1（修正案と重複）、完全確認0。
+- 調査記録あり累計110/958、修正案累計109、修正不要累計1、完全確認済み累計43/958。
+- 今回対象ID：ingredient-a9b473876d4a。未審査。
+- 次回開始：索引106番 エチルヘキサン酸セテアリル（ingredient-5ef3d82bfeea）。未着手。
+- 専用提出台帳のみ変更。
