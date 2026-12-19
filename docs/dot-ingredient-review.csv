@@ -3578,3 +3578,12 @@ Bフードサイエンス https://rd.bfsci.co.jp/cosme_lineup/hsh/ ｜原料定�
 資生堂 https://www.shiseido.co.jp/sw/onlinestore/products/H42401.html ｜対象名の記載を確認できず削除。
 花王 https://www.kao-kirei.com/ja/item/khg/nivea/4901301394996/ ｜235行：全成分表示のみ。用途出典から削除。
 花王 https://www.kao-kirei.com/ja/item/khg/nivea/4901301430205/ ｜229行：全成分表示のみ。用途出典から削除。取得日2026-12-19。"
+"ingredient-b3c4553e675f","加水分解卵殻膜","DOT-20261219-104","179","修正案あり","未審査","未反映","保湿・整肌・製品の保水","卵の硬い殻ではなく、その内側にある薄い膜を加水分解して得られる原料です。肌のうるおいを保ち、肌をすこやかに整える目的で使われます。化粧品自体の水分を保持する用途もあります。","原料の製法や性状は製品によって異なります。","キユーピーの特定原料EMlasticでは、1％水溶液と精製水を上腕に朝晩2回塗布し、4週間後の肌水分量増加を報告。0.1％・1％水溶液の前腕塗布8週間後に超音波測定によるコラーゲン密度増加も報告。毛髪のハリに関する試験も掲載。メーカー試験であり、一般成分や完成品の効果を保証しない。試験人数等の詳細は公開本文から確認できない。","キユーピー https://www.kewpie.co.jp/finechemical/egg/em-p.html ｜120–126、157–182行：加水分解による水溶化、肌水分試験、コラーゲン密度・毛髪試験。維持。
+キユーピー規格書 https://www.kewpie.co.jp/finechemical/pdf/egg/fc_EMlastic_specification.pdf ｜PDF1頁6–7、26行：鶏卵殻膜のアルカリ加水分解、化粧品表示名称。追加。
+COSMILE Europe https://cosmileeurope.eu/inci/detail/18710/hydrolyzed-egg-shell-membrane/ ｜21–36行：INCI、HUMECTANT（製品の保水）、SKIN CONDITIONING（整肌）。追加。取得日2026-12-19。","現行保湿用途は原料試験で裏付け可能。整肌・製品保水を追加し、個別完成品依存の表現を修正。","特定原料のコラーゲン密度・毛髪試験を一般的なシワ改善や毛髪用途へ外挿しない。","移行対象外（CSV直接提出）","不採用・削除資料（確認日2026-12-19）：
+アルマード https://www.almado.jp/news/pdf/250822_pr_almado_ODEMODE_skinvveilfoundation_newproduct.pdf#page=4 ｜PDF3頁100行、4頁126行：その他の成分、保湿成分と明記。ただしオーディモード 薬用スキンヴェールファンデーションは女性・男性DBに登録確認できず削除。
+ロート https://jp.rohto.com/seib/seib?kw=132973 ｜取得不可、該当箇所確認不能、削除。
+ロート https://jp.rohto.com/seib/seib?kw=133192 ｜取得不可、該当箇所確認不能、削除。
+ロート https://jp.rohto.com/50megumi/milk ｜商品ページ取得済み、対象成分名の本文検索一致なし。女性DB登録JAN4987241132973、配合記録あり、公式資料で成分別用途確認不能のため削除。
+ロート https://jp.rohto.com/50megumi/cream ｜商品ページ取得済み、対象成分名の本文検索一致なし。女性DB登録JAN4987241133192、公式資料で成分別用途確認不能のため削除。
+登録外メーカー一般解説・個別完成品は採用せず。"
