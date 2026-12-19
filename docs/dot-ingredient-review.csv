@@ -3660,3 +3660,8 @@ CIR確定報告 https://www.cir-safety.org/sites/default/files/cerami032015rep.p
 ロート https://jp.rohto.com/50megumi/milk ｜245–254行：対象成分の個別用途明示なし。削除。
 肌ラボの公式商品資料は女性版DBのJAN・成分を照合し採用。
 登録外メーカー一般解説は採用せず。"
+"ingredient-420b8f0fae63","カムカムエキス","DOT-20261219-116","191","修正案あり","未審査","未反映","保湿・整肌・美白ケア・ハリケア（果実エキスの原料用途）","果樹カムカムに由来する抽出物です。化粧品では肌のうるおいを保つ目的で使われます。果肉由来の抽出物には整肌用途があり、果実エキスの原料供給元では美白ケアやハリケア向けの用途も紹介されています。","カムカムエキスの表示だけでは抽出部位や規格を特定できません。果実エキスの例はMYRCIARIA DUBIA FRUIT EXTRACT。ビタミンC（アスコルビン酸）そのものとは区別します。","","COSMILE Europe https://cosmileeurope.eu/inci/detail/9219/myrciaria-dubia-fruit-extract/ ｜21–44行：カムカム果肉の溶媒抽出物、整肌。維持。
+COSMILE Europe https://cosmileeurope.eu/inci/detail/1234/ascorbic-acid/ ｜21–25行：アスコルビン酸とビタミンCの名称対応。維持。
+石澤研究所 https://www.ishizawa-lab.co.jp/mens_acne/wash.html ｜346行：カムカムエキス＝保湿剤。男性版catalog-men/products.csv、JAN4992440014784、薬用ウォッシュ100g、登録済み。維持。
+石澤研究所 https://www.ishizawa-lab.co.jp/mens_acne/lotion.html ｜336行：カムカムエキス＝保湿剤。男性版catalog-men/products.csv、JAN4992440014791、薬用ローション120mL、登録済み。維持。
+GSIクレオス https://kosyohin.gsi.co.jp/ja/material/material-5992648523598792736.html ｜15、24–25行：カムカムとミルシアリアデュビア果実エキスの対応、化粧品原料、保湿・メラニン生成抑制・ハリケアの紹介。追加。取得日2026-12-19。","保湿の根拠を登録済み男性版商品に変更。果実エキスの整肌と原料供給元の美白・ハリケア用途を区別して追加。","医薬部外品表示カムカムエキスの原料規格・抽出部位と果実エキスの厳密な同一性は未確認。原料供給元の公開資料では試験条件不明。美白承認効能や単独成分の臨床効果として扱わない。","移行対象外（CSV直接提出）","不採用資料（確認日2026-12-19）：アルビオン https://albion.co.jp/site/g/gAAAORC/ ｜132、145行：保湿成分として明示されるが、リンクル＆ホワイト マスクの商品DB登録を確認できないため削除。男性版DBの石澤研究所2商品の商品名・容量・JAN・公式URL・成分を照合。登録外メーカー一般解説は採用せず。"
