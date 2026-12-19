@@ -3423,3 +3423,10 @@ https://patents.google.com/patent/JP6815066B2/ja 除外提案：90–94行に黄
 https://patents.google.com/patent/JP2006008559A/ja 維持：82行に有色顔料、表2・表3にベンガラ0.5、黄酸化鉄2.0、黒酸化鉄0.2質量％のファンデーション処方例。市販製品の効能ではない。
 https://www.shiseido.co.jp/sw/onlinestore/products/G79201.html 除外：196–203行、その他の成分に黄酸化鉄、JAN4909978164485、用途明示なし。
 https://www.shiseido.co.jp/sw/onlinestore/products/H76903.html 除外：243–250行、その他の成分に黄酸化鉄、JAN4909978214906、用途明示なし。","用途・本文は維持。CI番号を補足し、重複する根拠と用途明示のない個別商品を整理。DB照合：[[""4909978164485 掲載中 アクアレーベル スペシャルジェルクリーム EX (ブライトニング)"",""4909978214906 掲載中 エリクシール レチノパワー リンクルクリーム ba S (15g)""],[]]","個別商品の黄酸化鉄の具体的用途は未確認。","移行対象外（CSV直接提出）","品質基準2026-12-16版。既存6資料取得、3維持・3除外提案、新規追加なし。"
+"ingredient-51f567f6e852","オウレンエキス","DOT-20261219-53","128","修正案あり","未審査","未反映","整肌・抗菌（根茎エキス）","キンポウゲ科のオウレンなどに由来する植物エキスです。根のエキスは肌を整える目的で、オウレンの根茎のエキスは整肌や微生物の増殖を抑える目的で用いられます。","医薬部外品のオウレンエキスはオウレン又は同属植物の根茎の抽出物。化粧品のオウレン根エキスと根茎エキスは抽出部位・規格を区別する。精油・種子油・培養細胞由来原料は別。","","2026-12-19取得。PMDA https://www.pmda.go.jp/files/000240227.pdf#page=768 追加：オウレンエキス規格の定義、同属植物の根茎、水・BG・エタノール抽出。
+COSMILE https://cosmileeurope.eu/es/inci/ingrediente/3810/coptis-japonica-root-extract/ 追加：根、ACONDICIONADOR DE PIEL（整肌）。
+COSMILE https://cosmileeurope.eu/inci/detail/3809/coptis-japonica-rhizome-extract/ 追加：Root stock、ANTIMICROBIAL、SKIN CONDITIONING。
+丸善製薬 https://www.maruzenpcy.co.jp/productguide/list/cosmetics/ 追加：オウレン抽出液-J、BG30の化粧品表示・部外品表示対応（根茎）。
+https://sekkisei.jp/site/blue/g/gMTEA/ 除外：214–216行は由来のみ、260行は全成分、用途明示なし。
+https://maison.kose.co.jp/site/onebykose/g/gMUSE/ 除外：74–75行はその他の成分、47–48行の複合成分との対応不明。
+一丸ファルコス https://www.ichimaru.co.jp/cosmetics/150 参考：同属Coptis chinensis根茎の部外品名称対応、開発コンセプトのみのため作用根拠には不採用。","現行本文の葉・花・果実の記載は対象表示名と不一致。保湿の直接根拠不足、抗菌は根茎に限定。商品DB名称照合：[[""4971710272697 掲載中 雪肌精 雪肌精 アイ クリーム N"",""4971710278521 掲載中 ONE BY KOSÉ ONE BY KOSÉ バランシング チューナー""],[]]","保湿は複合原料の分類資料しか確認できず単独用途として保留。根と根茎の同一視を避ける。個別商品のJANは公式本文で未確認。","移行対象外（CSV直接提出）","品質基準2026-12-16版。既存2資料取得・除外、4資料追加。"
