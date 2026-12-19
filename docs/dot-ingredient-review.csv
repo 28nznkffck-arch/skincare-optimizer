@@ -3636,3 +3636,8 @@ Evonik https://www.evonik.com/en/products/cs/pr_52045008.html ｜dermosoft GMCY 
 第一三共ヘルスケア https://online.daiichisankyo-hc.co.jp/shop/g/g670465/ ｜290行：全成分表示のみ、対象成分の個別用途なし。削除。
 資生堂 https://www.shiseido.co.jp/sw/onlinestore/products/H64001.html ｜103–110行：完成品説明と温泉水の用途、165行：全成分表示。対象成分の個別用途なし。削除。
 個別製品を採用しないためDB照合省略。登録外メーカー一般解説は採用せず。"
+"ingredient-33aa4e8d7b0e","カプロオイルスフィンゴシン","DOT-20261219-112","187","修正案あり","未審査","未反映","保湿・整肌・毛髪コンディショニング","脂質の構成成分の一つであるスフィンゴシンに、炭素数6の脂肪酸であるカプロン酸を結びつけたセラミドの一種です。肌のうるおいを保ち、肌や髪の状態を整えるために使われます。","フィトスフィンゴシンを使うカプロオイルフィトスフィンゴシンとは別成分です。","","COSMILE Europe https://cosmileeurope.eu/inci/detail/2565/caprooyl-sphingosine/ ｜21–42行：カプロン酸、毛髪コンディショニング、整肌。維持。
+CIR査読済み確定報告 https://journals.sagepub.com/doi/full/10.1177/1091581820958692 ｜表1、161–175行：カプロン酸とスフィンゴシンの反応生成物、フィトスフィンゴシンとの区別、セラミドの定義。維持。
+CIR確定報告 https://www.cir-safety.org/sites/default/files/cerami032015rep.pdf#page=16 ｜PDF16頁523–528行：両成分の定義。維持。
+ロート https://jp.rohto.com/carecera/body-milk ｜244–256行：JAN4987241155620、対象成分をうるおい成分として明記。女性版catalog/products.csv登録済み、ケアセラ APフェイス＆ボディ乳液200mL。維持。
+ロート https://jp.rohto.com/carecera/milk ｜241–254行：JAN4987241195206、うるおい成分8種の注釈に対象成分明記。女性版catalog/products.csv登録済み、ケアセラAP 高保湿先行バリア乳液130mL。維持。取得日2026-12-19。","現行定義・用途は妥当。登録済み個別製品の公式資料に明記された保湿目的を追加。","複数のセラミドを含む製品全体のバリア機能への効果を対象成分単独の効果として断定しない。","移行対象外（CSV直接提出）","不採用資料（確認日2026-12-19）：ロート https://jp.rohto.com/seib/seib?kw=155620 および https://jp.rohto.com/seib/seib?kw=195206 ｜直接取得不可。用途根拠として削除。対応する公式商品ページで用途を確認済み。女性版DBのJAN・商品名・容量・配合成分を照合。男性版に同JANなし。登録外メーカー一般解説は採用せず。"
