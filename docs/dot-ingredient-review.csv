@@ -3606,3 +3606,10 @@ CIR査読済み安全性評価 https://static1.squarespace.com/static/5b904ffd25
 COSMILE Europe https://cosmileeurope.eu/inci/detail/2549/canola-oil/ ｜21–36行：ナタネ種子油由来、SKIN CONDITIONING、SKIN CONDITIONING - EMOLLIENT。維持。
 COSMILE Europe https://cosmileeurope.eu/inci/detail/6588/hydrogenated-canola-oil/ ｜21–24行：水素添加処理の定義。維持（加工の区別のみ）。
 花王 https://www.kao-kirei.com/ja/item/khg/nivea/4901301043764/ ｜80・86行：ベジタブルオイルの保湿目的とカノラ油の名称対応、246行：全成分表示。維持。女性版catalog/products.csv登録済み、ニベアソフト スキンケアクリーム チューブ50g、JAN4901301043764。取得日2026-12-19。","現行用途は妥当だが、既存出典に明記された保湿・整肌用途を追加し、種子由来と低エルカ酸の定義を明確化する。","水添カノラ油の粘度調整用途は本成分へ転用しない。個別製品の保湿目的は確認済みだが、完成品の効果や程度を成分単独へ外挿しない。","移行対象外（CSV直接提出）","既存4資料すべて取得・維持。新規出典・不採用資料なし。個別製品は女性版DBのJAN・商品名・公式URL・配合成分で照合、男性版には同JANなし。登録外メーカー一般解説は採用せず。"
+"ingredient-27911848458b","カフェイン","DOT-20261219-108","183","修正案あり","未審査","未反映","整肌・香料・目元の引き締めケア","コーヒー豆や茶葉などに含まれる有機化合物で、合成原料もあります。化粧品では肌をすこやかに保つ整肌目的や香料として使われ、目元の肌を引き締める目的のクリームにも配合されます。飲んだときの作用がそのまま肌に塗ったときに得られるわけではありません。","目元の引き締めは配合目的であり、クマやむくみの改善を保証するものではありません。","カフェイン3％・ビタミンK1％を含むエミュー油基剤のアイパッドを健康な女性11名に4週間使用した単盲検左右比較試験ではクマ・シワの改善が報告されたが、複合処方と水の比較でカフェイン単独の寄与は不明。PMID 25625116。","COSMILE Europe https://cosmileeurope.eu/inci/detail/2351/caffeine/ ｜21–42行：FRAGRANCE、SKIN CONDITIONING、植物・合成由来。51–53行：目元の引き締め目的のクリーム等への使用。維持。
+EFSA https://www.efsa.europa.eu/en/corporate/pub/efsaexplainscaffeine150527 ｜直接取得不可だが検索取得本文の冒頭にコーヒー豆・茶葉等に含まれる化合物、経口摂取時の作用を明記。維持（定義のみ）。同機関PDF https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/efsaexplainscaffeine150527.pdf#page=1 のWhat is caffeine?でも確認。
+原著 https://pubmed.ncbi.nlm.nih.gov/25625116/ ｜Abstract Materials and Methods、Results、Conclusions：11名、単盲検、4週間、複合処方によるクマ・シワ改善。追加（研究欄のみ）。取得日2026-12-19。","現行用途に香料と目元の引き締め目的を追加。個別商品資料は用途の裏付けにならないため除外。","クマ・むくみ・育毛・セルライト改善の一般的効能は確立したものとして記載しない。カフェイン単独の効果は未確定。","移行対象外（CSV直接提出）","不採用・削除資料（確認日2026-12-19）：
+ロート https://jp.rohto.com/seib/seib?kw=199457 ｜直接取得不可、該当箇所確認不能。削除。
+資生堂 https://www.shiseido.co.jp/sw/onlinestore/products/G42102.html ｜139–146行：製品説明、240行：全成分表示。カフェインの個別用途明示なし。削除。
+ロート https://jp.rohto.com/mens-oxy/wash-perfect ｜237–252行：成分表示への案内、製品説明、他成分の用途。カフェインの個別用途明示なし。削除。
+個別製品を採用しないためDB照合省略。登録外メーカー一般解説は採用せず。"
