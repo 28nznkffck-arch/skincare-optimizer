@@ -3602,3 +3602,7 @@ CIR査読済み安全性評価 https://static1.squarespace.com/static/5b904ffd25
 ロート https://jp.rohto.com/50megumi/cream ｜ページ取得済み、カニナバラの本文検索一致なし、個別用途確認不能。削除。
 バイオイル https://www.bio-oil.com/jp/ja/products/SCON/information ｜14–38行：完成品の効果、45–47行：全成分表示。対象成分の個別用途なし。削除。
 個別商品を採用しないためDB照合は省略。登録外メーカー一般解説は採用せず。"
+"ingredient-c2fc56938ba6","カノラ油","DOT-20261219-107","182","修正案あり","未審査","未反映","保湿・油分を補う・肌をやわらかく保つ・整肌","エルカ酸の含有量が少ないナタネの種子から得られる油です。化粧品では肌表面に油分を補い、うるおいを保ち、肌をやわらかくなめらかに整えるために使われます。","水添カノラ油は水素添加処理をした油で、加工が異なります。","","CIR査読済み安全性評価 https://static1.squarespace.com/static/5b904ffd25bf02d259d1a6b1/t/5f10822d741f581f61ad8d56/1594917430204/CIR-Sclerocarya_Birrea_Seed_Oil.pdf ｜PDF1頁10–28行：植物油一般の整肌・閉塞・エモリエント・保湿用途、PDF2頁122行：表1対象成分、PDF5頁409–413行：低エルカ酸ナタネ油の定義。維持。
+COSMILE Europe https://cosmileeurope.eu/inci/detail/2549/canola-oil/ ｜21–36行：ナタネ種子油由来、SKIN CONDITIONING、SKIN CONDITIONING - EMOLLIENT。維持。
+COSMILE Europe https://cosmileeurope.eu/inci/detail/6588/hydrogenated-canola-oil/ ｜21–24行：水素添加処理の定義。維持（加工の区別のみ）。
+花王 https://www.kao-kirei.com/ja/item/khg/nivea/4901301043764/ ｜80・86行：ベジタブルオイルの保湿目的とカノラ油の名称対応、246行：全成分表示。維持。女性版catalog/products.csv登録済み、ニベアソフト スキンケアクリーム チューブ50g、JAN4901301043764。取得日2026-12-19。","現行用途は妥当だが、既存出典に明記された保湿・整肌用途を追加し、種子由来と低エルカ酸の定義を明確化する。","水添カノラ油の粘度調整用途は本成分へ転用しない。個別製品の保湿目的は確認済みだが、完成品の効果や程度を成分単独へ外挿しない。","移行対象外（CSV直接提出）","既存4資料すべて取得・維持。新規出典・不採用資料なし。個別製品は女性版DBのJAN・商品名・公式URL・配合成分で照合、男性版には同JANなし。登録外メーカー一般解説は採用せず。"
