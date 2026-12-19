@@ -3623,3 +3623,11 @@ Evonik原料資料 dermosoft Octiol https://www.evonik.com/en/products/cs/pr_520
 ロート https://jp.rohto.com/resta/#lotion2 ｜641–678行：ローションⅡの製品説明、他成分の記載。対象成分の個別用途明示なし。削除。
 ロート https://jp.rohto.com/resta/#cleansing_gel ｜457–497行：クレンジングジェルの製品説明・使用方法。対象成分の個別用途明示なし。削除。
 個別製品を採用しないためDB照合は省略。登録外化粧品メーカーの一般解説・FAQは採用せず。"
+"ingredient-1435bc930a59","カプリルヒドロキサム酸","DOT-20261219-110","185","修正案あり","未審査","未反映","キレート（金属イオンの捕捉）・製品の品質保持（防腐補助）","カプリル酸に対応するヒドロキサム酸です。金属イオンを捕まえて、化粧品の安定性や見た目への影響を抑えるために用いられます。また、微生物の増殖を抑え、特に酵母やカビによる製品の劣化を防ぐ目的にも使われます。","INCI名はCaprylhydroxamic Acid、化学名はN-ヒドロキシオクタンアミド（CAS 7377-03-9）です。防腐補助の働きは処方やpHによって異なります。","","COSMILE Europe https://cosmileeurope.eu/inci/detail/2579/caprylhydroxamic-acid/ ｜21–34行：キレート、金属イオン捕捉による安定性・外観の維持。維持。
+AICIS https://cdnservices.industrialchemicals.gov.au/statements/EVA00022%20-%20Evaluation%20Statement%20-%2022%20December%202022.pdf#page=10 ｜p.10 Chemical identity：化学名・INCI・CAS・構造・金属錯体形成による品質保持、p.11 Introduction and use：防腐用途の報告。維持。
+Cosphatec https://cosphatec.com/en/products/cosphaderm-cha/ ｜製品説明、Benefits、INCI、Functions、CAS No.：カプリル酸のヒドロキサム酸誘導体、キレート、抗微生物作用（特に酵母・カビ）、防腐補助、金属による酸化の抑制。追加。取得日2026-12-19。","現行の定義・キレート用途は妥当。原料資料と公的評価に基づき製品の品質保持（防腐補助）を追加。個別製品資料4件は用途の裏付けとして除外。","製品の防腐補助と法令上の防腐剤区分は区別する。肌の殺菌・治療効果や単独での防腐性能を保証しない。","移行対象外（CSV直接提出）","不採用・削除資料（確認日2026-12-19）：
+ロート https://jp.rohto.com/seib/seib?kw=127054 ｜取得不可、用途確認不能。削除。
+ロート https://jp.rohto.com/seib/seib?kw=167012 ｜3–4行：全成分表示のみ、対象成分の用途明示なし。削除。
+ロート https://jp.rohto.com/hadalabo/gokujun-milk/ ｜商品説明ページ、対象成分名の一致なし、個別用途確認不能。削除。
+ロート https://jp.rohto.com/hadalabo/gokujun-premium-lotion/ ｜商品説明ページ、対象成分名の一致なし、個別用途確認不能。削除。
+個別製品を採用しないためDB照合省略。登録外メーカー一般解説は採用せず。提出時番号は前回184の次の185、実際の索引位置は183（ID照合で未調査と確認）。"
