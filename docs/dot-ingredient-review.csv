@@ -3647,3 +3647,8 @@ Lucas Meyer Cosmetics https://www.lucasmeyercosmetics.com/en/Solutions/Products/
 ロート https://jp.rohto.com/obagi/x-cleansing ｜商品ページ全文でカプロオイルの文字列なし。個別用途確認不能。削除。
 ロート https://jp.rohto.com/obagi/x-wash ｜商品ページ全文でカプロオイルの文字列なし。個別用途確認不能。削除。
 個別製品を採用しないためDB照合省略。登録外メーカー一般解説は採用せず。"
+"ingredient-25b9f2fccf86","カプロオイルフィトスフィンゴシン","DOT-20261219-114","189","修正案あり","未審査","未反映","保湿・整肌・毛髪コンディショニング","フィトスフィンゴシンに炭素数6の脂肪酸であるカプロン酸を結びつけたセラミドの一種です。肌のうるおいを保ち、肌や髪の状態を整える目的で使われます。","スフィンゴシンを使うカプロオイルスフィンゴシンとは別成分です。","","COSMILE Europe https://cosmileeurope.eu/inci/detail/2564/caprooyl-phytosphingosine/ ｜21–42行：カプロン酸、整肌・毛髪コンディショニング。維持。
+CIR査読済み確定報告 https://journals.sagepub.com/doi/full/10.1177/1091581820958692 ｜表1、161–171行：カプロン酸とフィトスフィンゴシンの反応生成物、スフィンゴシンとの区別、セラミドの定義。維持。
+CIR確定報告 https://www.cir-safety.org/sites/default/files/cerami032015rep.pdf#page=16 ｜PDF16頁523–528行：両成分の定義。維持。
+ロート https://jp.rohto.com/carecera/body-milk ｜244–256行：JAN4987241155620、注釈＊＊で対象成分をうるおい成分と明記。女性版catalog/products.csv登録済み、ケアセラ APフェイス＆ボディ乳液200mL。維持。
+ロート https://jp.rohto.com/carecera/milk ｜241–254行：JAN4987241195206、うるおい成分8種の注釈＊に対象成分明記。女性版catalog/products.csv登録済み、ケアセラAP 高保湿先行バリア乳液130mL。維持。取得日2026-12-19。","現行定義・用途は妥当。登録済み個別製品の公式資料に明記された保湿目的を追加。","複数のセラミドを含む製品全体のバリア機能への効果を対象成分単独の効果として断定しない。","移行対象外（CSV直接提出）","不採用資料（確認日2026-12-19）：ロート https://jp.rohto.com/seib/seib?kw=155620 および https://jp.rohto.com/seib/seib?kw=195206 ｜直接取得不可。用途根拠として削除。対応する公式商品ページで用途確認済み。女性版DBのJAN・商品名・容量・配合成分を照合。登録外メーカー一般解説は採用せず。"
