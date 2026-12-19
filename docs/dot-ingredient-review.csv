@@ -3467,3 +3467,7 @@ Hallstar https://www.hallstarbeauty.com/product/olivem-1000/ ｜INCI、Features 
 CIR論文 https://journals.sagepub.com/doi/full/10.1177/1091581819871877 ：Table 1、ソルビタンエステルの定義・機能。
 COSMILE Europe https://cosmileeurope.eu/inci/detail/15312/sorbitan-olivate/ ：Substance information、Function(s)、乳化用途。
 不二化成 https://fuji-kasei-database.com/materials/olivem-900/ ：表示名称とINCIの一致、共乳化剤、無機UVフィルター・粉末の分散改善。全資料2026-12-19取得。","現行の定義・乳化用途は妥当。原料資料で確認できる分散用途を原料例として追加。","ソルビット表記との同一性は品質基準に従い保留。","移行対象外（CSV直接提出）","既存CIR資料2件維持。個別化粧品を根拠にしていない。分散用途はOlivem 900の資料に限定し、紫外線防御成分そのものとは扱わない。"
+"ingredient-fdc1e2a8d322","オリーブ油脂肪酸ソルビット","DOT-20261219-66","141","修正案あり","未審査","未反映","用途の確認中","医薬部外品の成分表示にあるオリーブ油脂肪酸セトステアリル・オリーブ油脂肪酸ソルビット混合物の構成成分です。単独の配合目的は確認中です。","ソルビタンとの同一性は未確認のため、表示原文のソルビットを維持します。","","ロート製薬 https://jp.rohto.com/50megumi/premium-milk および https://jp.rohto.com/50megumi/whitening-milk ：登録製品の表示確認用、用途根拠には不採用。公式通販 https://www.shop.rohto.co.jp/category/skincare/care/latex/171484.html?cgid=latex のその他の成分欄に混合名を確認。
+ミキ薬局 https://miki-ph.jp/tabe_info/tabe07/2024/9695 34行：混合物の乳化用途を記載するがDB未登録製品のため除外。
+マツモト交商 https://matsumoto-trd.com/material/materialdetail.php?materialid=244 29–48行：ソルビタン型の乳化原料、部外品規格名空欄のため対象との同一性・用途根拠には不採用。
+山田養蜂場 https://www.3838.com/inc/item/10500/material.html ：混合物の整肌目的の記載、DB未登録のため不採用。取得日2026-12-19。","現行用途は混合乳化剤の構成成分、本文も乳化剤と断定しているが既存出典はDB未登録製品。用途を確認中に戻し、配合表示から確認できる範囲に限定する。","単独の用途、ソルビタンとの同一性、原料規格の確認を保留。","移行対象外（CSV直接提出）","女性DB：50の恵 養潤液プレミアム JAN4987241171484、50の恵 シミ対策美白 養潤液 JAN4987241145485。男性DB該当なし。両DBにMikiluce、薬用RJホワイトサインの対象混合物登録なし。個別製品は配合表示確認のみ。"
