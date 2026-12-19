@@ -3473,3 +3473,5 @@ COSMILE Europe https://cosmileeurope.eu/inci/detail/15312/sorbitan-olivate/ ：S
 ミキ薬局 https://miki-ph.jp/tabe_info/tabe07/2024/9695 34行：混合物の乳化用途を記載するがDB未登録製品のため除外。
 マツモト交商 https://matsumoto-trd.com/material/materialdetail.php?materialid=244 29–48行：ソルビタン型の乳化原料、部外品規格名空欄のため対象との同一性・用途根拠には不採用。
 山田養蜂場 https://www.3838.com/inc/item/10500/material.html ：混合物の整肌目的の記載、DB未登録のため不採用。取得日2026-12-19。"
+"ingredient-cd1941c71ffb","オリーブ葉エキス","DOT-20261219-67","142","修正案あり","未審査","未反映","整肌・香り","オリーブの葉の成分を抽出したエキスです。肌の状態を整えるために使われ、製品に香りをつける用途もあります。果実から得るオリーブ油とは別の原料です。","","","COSMILE Europe：OLEA EUROPAEA LEAF EXTRACT https://cosmileeurope.eu/inci/detail/9694/olea-europaea-leaf-extract/ ｜29–48行 Used plant parts、Type of preparation、Function(s)：葉の溶媒抽出物、FRAGRANCE、SKIN CONDITIONING。
+COSMILE Europe：OLEA EUROPAEA FRUIT OIL https://cosmileeurope.eu/inci/detail/9687/olea-europaea-fruit-oil/ ｜29–36行 Used plant parts、Type of preparation：果肉由来の油。別原料との区別を裏付ける。両資料2026-12-19取得。","本文にある香り用途が主な用途欄に反映されていない。主な用途に香りを追加し本文は維持。","","移行対象外（CSV直接提出）","既存出典2件維持。追加資料不要。個別製品を根拠にしていない。"
